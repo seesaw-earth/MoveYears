@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en" data-title-en="MoveYears · 常动" data-title-zh="常动 MoveYears">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MoveYears · 常动</title>
+<script>(function(){var d=document.documentElement,l=null,explicit=false;d.classList.add('js');
+try{var p=new URLSearchParams(location.search).get('lang');if(p){l=/^zh/i.test(p)?'zh':'en';explicit=true;}}catch(e){}
+if(!l){try{l=localStorage.getItem('moveyears-lang');if(l)explicit=true;}catch(e){}}
+if(l!=='zh'&&l!=='en'){l=/^zh/i.test(navigator.language||'')?'zh':'en';}
+function apply(x){d.classList.toggle('zh',x==='zh');d.lang=x==='zh'?'zh-Hans':'en';
+ var t=d.getAttribute('data-title-'+x);if(t)document.title=t;}
+function links(x){var a=document.querySelectorAll('a.int');for(var i=0;i<a.length;i++){a[i].href=a[i].getAttribute('href').split('?')[0]+'?lang='+x;}}
+apply(l);
+window.mySetLang=function(){l=(l==='zh')?'en':'zh';apply(l);links(l);try{localStorage.setItem('moveyears-lang',l);}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){if(explicit)links(l);});})();</script>
+<meta name="description" content="MoveYears · 常动 — exercises to follow, the movement tests clinics use, and your own record over the years, private on your iPhone.">
+<meta name="theme-color" content="#FBF8F4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#161513" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MoveYears · 常动">
+<meta property="og:title" content="MoveYears · 常动">
+<meta property="og:description" content="MoveYears · 常动 — exercises to follow, the movement tests clinics use, and your own record over the years, private on your iPhone.">
+<meta property="og:url" content="https://seesaw-earth.github.io/MoveYears/">
+<meta property="og:image" content="https://seesaw-earth.github.io/MoveYears/icon.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>:root{color-scheme:light dark;
+ --paper:#FBF8F4;--card:#FFFFFF;--line:#E7DFD4;--ink:#3B332D;--muted:#645A51;
+ --accent:#B5360E;--accent-soft:#F9DCCC;--on-accent:#FFFFFF;
+ --checks:#3C3D86;--checks-soft:#DCDCF2;--records:#157171;--records-soft:#CDE7E3;
+ --warn-soft:#FBEBD9;
+ font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",Roboto,sans-serif}
+@media (prefers-color-scheme:dark){:root{
+ --paper:#161513;--card:#22201D;--line:#3A3631;--ink:#F3EDE6;--muted:#B5ACA2;
+ --accent:#EE6A3A;--accent-soft:#4A2617;--on-accent:#1A1512;
+ --checks:#9C99E6;--checks-soft:#2A2B57;--records:#4FB3AA;--records-soft:#123A36;
+ --warn-soft:#3A2A18}}
+*{box-sizing:border-box}
+html:not(.zh) .l-zh,html.zh .l-en{display:none!important}
+.lang{display:none}.js .lang{display:inline-block}
+body{margin:0;background:var(--paper);color:var(--ink);font-size:17px;line-height:1.65;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+a{color:inherit;text-underline-offset:3px;text-decoration-color:color-mix(in srgb,currentColor 45%,transparent)}
+a:hover{text-decoration-color:currentColor}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+header.site{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper) 92%,transparent);
+ -webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;gap:10px;height:62px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:1.08rem;white-space:nowrap}
+.brand img{width:32px;height:32px;border-radius:8px;display:block}
+.brand .cn{font-weight:600;color:var(--muted)}
+nav.site{margin-left:auto;display:flex;align-items:center;gap:2px}
+nav.site a{text-decoration:none;color:var(--muted);padding:6px 10px;border-radius:9px;font-size:.95rem;white-space:nowrap}
+nav.site a:hover{color:var(--ink)}
+nav.site a[aria-current=page]{color:var(--ink);background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+.lang{margin-left:6px;font:inherit;font-size:.88rem;color:var(--ink);background:var(--card);border:1px solid var(--line);
+ border-radius:999px;padding:4px 12px;cursor:pointer}
+.lang:hover{border-color:var(--muted)}
+@media (max-width:430px){.brand .cn{display:none}nav.site a{padding:6px 7px}}
+main{padding:8px 0 24px}
+h1{font-size:2.05rem;line-height:1.15;letter-spacing:-.01em;margin:38px 0 6px}
+h2{font-size:1.22rem;line-height:1.3;margin:38px 0 8px}
+h3{font-size:1.02rem;line-height:1.35;margin:22px 0 4px}
+p{margin:.55rem 0}
+ul{padding-left:1.25rem;margin:.55rem 0}li{margin:.3rem 0}
+.lede{color:var(--muted);margin:0 0 22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:16px 0}
+.card h2{margin-top:0}
+.note{color:var(--muted);font-size:.93rem}
+.glance ul{list-style:none;padding:0}
+.glance li{display:grid;grid-template-columns:28px 1fr;gap:6px;margin:.6rem 0}
+.glance li::before{content:"✓";display:grid;place-items:center;width:22px;height:22px;margin-top:3px;border-radius:50%;
+ background:var(--records-soft);color:var(--records);font-weight:700;font-size:.78rem}
+.label{display:inline-block;margin-top:6px;padding:3px 10px;border-radius:999px;background:var(--records-soft);color:var(--records);font-weight:600;font-size:.9rem}
+dl.perm{margin:10px 0}
+dl.perm dt{font-weight:700;margin-top:14px}
+dl.perm dd{margin:2px 0 0}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;border-radius:12px;padding:10px 16px;
+ background:var(--accent);color:var(--on-accent)}
+.btn.alt{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 4px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:10px 0;padding:0 18px}
+details summary{cursor:pointer;font-weight:600;padding:14px 0;list-style:none;display:flex;gap:10px;justify-content:space-between;align-items:center}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";color:var(--muted);font-weight:400;font-size:1.3rem;line-height:1}
+details[open] summary::after{content:"–"}
+details>div{padding:0 0 12px}
+.warn{background:var(--warn-soft);border-color:transparent}
+.hero{display:flex;gap:22px;align-items:center;margin:42px 0 8px}
+.hero img{width:96px;height:96px;border-radius:22px;box-shadow:0 6px 20px rgba(120,40,10,.18);flex:none}
+.hero h1{margin:0;font-size:2.5rem}
+.hero h1 .cn{font-weight:600;color:var(--muted);font-size:1.6rem;margin-left:.3em}
+.tag{font-size:1.22rem;font-weight:600;line-height:1.4;margin:14px 0 4px}
+@media (max-width:520px){.hero{flex-direction:column;align-items:flex-start;gap:14px}.hero img{width:80px;height:80px;border-radius:18px}}
+.part{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
+.chip{width:44px;height:44px;border-radius:13px;display:grid;place-items:center}
+.chip svg{width:24px;height:24px;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.part h2{margin:0 0 2px}
+.exercise h2{color:var(--accent)}.exercise .chip{background:var(--accent-soft)}.exercise svg{stroke:var(--accent)}
+.checks h2{color:var(--checks)}.checks .chip{background:var(--checks-soft)}.checks svg{stroke:var(--checks)}
+.records h2{color:var(--records)}.records .chip{background:var(--records-soft)}.records svg{stroke:var(--records)}
+footer.site{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 44px;color:var(--muted);font-size:.92rem}
+footer.site .links{display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:8px}
+code{font-size:.9em;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1px 5px}</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand int" href="index.html"><img src="icon.png" alt="" width="32" height="32"><span>MoveYears <span class="cn" lang="zh-Hans">常动</span></span></a>
+<nav class="site" aria-label="Site"><a class="int" href="support.html"><span class="l-en">Support</span><span class="l-zh">支持</span></a><a class="int" href="privacy.html"><span class="l-en">Privacy</span><span class="l-zh">隐私</span></a>
+<button class="lang" type="button" onclick="mySetLang()"><span class="l-en" lang="zh-Hans">中文</span><span class="l-zh" lang="en">English</span></button></nav>
+</div></header>
+<main class="wrap">
+<div class="l-en" lang="en">
+<div class="hero">
+  <img src="icon.png" alt="MoveYears app icon" width="96" height="96">
+  <div>
+    <h1>MoveYears<span class="cn" lang="zh-Hans">常动</span></h1>
+  </div>
+</div>
+<p class="tag">Understand how you move. Keep doing what you love.</p>
+<p class="lede">Exercises to follow, the movement tests clinics use, and your own record over the years — private on your iPhone. For adults of every age.</p>
+<div class="btns">
+  <a class="btn int" href="support.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.5h.01"/></svg>Support</a>
+  <a class="btn alt int" href="privacy.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/></svg>Privacy Policy</a>
+</div>
+
+<div class="card part exercise">
+  <div class="chip" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="4.5" r="2"/><path d="M5 9l7 2 7-2M12 11v5M8 21l4-5 4 5"/></svg></div>
+  <div>
+    <h2>Exercise</h2>
+    <p>Fifty movements for the neck, upper body and trunk, seated or standing, shown by a 3D figure you can turn, slow down and follow along with. Weekly plans, your own routines, and a stamp on each day you moved.</p>
+  </div>
+</div>
+
+<div class="card part checks">
+  <div class="chip" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6.5l1.6 1.6L8.5 5M4 12.5l1.6 1.6 2.9-3.1M4 18.5l1.6 1.6 2.9-3.1M12 7h8M12 13h8M12 19h8"/></svg></div>
+  <div>
+    <h2>Checks</h2>
+    <p>The movement tests doctors and physiotherapists use with older adults, step by step with spoken instructions: Timed Up and Go, chair stands, standing balance, a 4-metre walk and more. Safety questions come first, and every cut-off is shown with its published source.</p>
+  </div>
+</div>
+
+<div class="card part records">
+  <div class="chip" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4v16h16M7.5 15l3.5-4 3 2.5L19 8"/></svg></div>
+  <div>
+    <h2>Records</h2>
+    <p>Your videos and results over the months and years, so you compare with your own earlier self. A report for your doctor is ready as a PDF, a FHIR file and a CSV.</p>
+  </div>
+</div>
+
+<div class="card">
+  <h2>Private by design</h2>
+  <p>No account and no cloud service. Videos, results and questionnaires stay on your iPhone and leave it only when you share them. No ads, analytics or tracking. <a class="int" href="privacy.html">Read the Privacy Policy</a>.</p>
+</div>
+
+<div class="card warn">
+  <h2>Important</h2>
+  <p>MoveYears guides standard tests and compares results with published guidelines. It does not diagnose, is not a medical device and does not replace your doctor. In an emergency, call your local emergency number.</p>
+</div>
+
+<p class="note">MoveYears is free, open-source software under the GNU Affero General Public License v3.0. iPhone, iOS 17 or later · English, 简体中文, Español.</p>
+</div>
+<div class="l-zh" lang="zh-Hans">
+<div class="hero">
+  <img src="icon.png" alt="常动 App 图标" width="96" height="96">
+  <div>
+    <h1>常动<span class="cn" lang="en">MoveYears</span></h1>
+  </div>
+</div>
+<p class="tag">了解自己的运动能力，继续做自己喜欢的事情。</p>
+<p class="lede">跟着做的锻炼、诊所常用的运动功能测试，以及您自己多年的记录——全部私密地保存在您的 iPhone 上。适合各个年龄的成年人。</p>
+<div class="btns">
+  <a class="btn int" href="support.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.5h.01"/></svg>支持</a>
+  <a class="btn alt int" href="privacy.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/></svg>隐私政策</a>
+</div>
+
+<div class="card part exercise">
+  <div class="chip" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="4.5" r="2"/><path d="M5 9l7 2 7-2M12 11v5M8 21l4-5 4 5"/></svg></div>
+  <div>
+    <h2>锻炼</h2>
+    <p>五十个颈部、上肢和躯干动作，坐着或站着都能做，由可以转动、放慢的 3D 人物示范，您跟着一起做。有周计划和自己的动作组合，每天动过就盖一个章。</p>
+  </div>
+</div>
+
+<div class="card part checks">
+  <div class="chip" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6.5l1.6 1.6L8.5 5M4 12.5l1.6 1.6 2.9-3.1M4 18.5l1.6 1.6 2.9-3.1M12 7h8M12 13h8M12 19h8"/></svg></div>
+  <div>
+    <h2>检查项目</h2>
+    <p>医生和康复治疗师给老年人用的运动功能测试，一步一步有语音指导：计时起立行走测试、起坐测试、站立平衡、4 米步行等。每项测试前先回答安全问题，每个界值都注明公开发表的来源。</p>
+  </div>
+</div>
+
+<div class="card part records">
+  <div class="chip" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4v16h16M7.5 15l3.5-4 3 2.5L19 8"/></svg></div>
+  <div>
+    <h2>记录</h2>
+    <p>您跨越数月、数年的视频和结果，比较的对象是从前的自己。给医生的报告可导出为 PDF、FHIR 文件和 CSV。</p>
+  </div>
+</div>
+
+<div class="card">
+  <h2>从设计上保护隐私</h2>
+  <p>无需账号，没有云端服务。视频、结果和问卷只留在您的 iPhone 上，只有您自己分享时才会离开。没有广告、统计分析或跟踪。<a class="int" href="privacy.html">阅读隐私政策</a>。</p>
+</div>
+
+<div class="card warn">
+  <h2>重要提示</h2>
+  <p>常动指导标准测试，并把结果与公开发表的指南对照。它不做诊断，不是医疗器械，也不能代替医生。遇到紧急情况，请拨打当地急救电话。</p>
+</div>
+
+<p class="note">常动是免费的开源软件，采用 GNU Affero 通用公共许可证 v3.0（AGPL-3.0）。适用于 iOS 17 或更高版本的 iPhone · 支持 English、简体中文、Español。</p>
+</div>
+</main>
+<footer class="site"><div class="wrap">
+<div class="links">
+<a class="int" href="support.html"><span class="l-en">Support</span><span class="l-zh">支持</span></a>
+<a class="int" href="privacy.html"><span class="l-en">Privacy Policy</span><span class="l-zh">隐私政策</span></a>
+<a href="mailto:ziqing.shi@icloud.com">ziqing.shi@icloud.com</a>
+<a href="https://github.com/seesaw-earth/MoveWell"><span class="l-en">Source code</span><span class="l-zh">源代码</span></a>
+</div>
+<div><span class="l-en">MoveYears · 常动 is developed by Ziqing Shi.</span><span class="l-zh">常动 MoveYears 由 Ziqing Shi 开发。</span> © 2026 Ziqing Shi</div>
+</div></footer>
+</body>
+</html>

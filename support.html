@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en" data-title-en="Support — MoveYears" data-title-zh="支持 — 常动 MoveYears">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Support — MoveYears</title>
+<script>(function(){var d=document.documentElement,l=null,explicit=false;d.classList.add('js');
+try{var p=new URLSearchParams(location.search).get('lang');if(p){l=/^zh/i.test(p)?'zh':'en';explicit=true;}}catch(e){}
+if(!l){try{l=localStorage.getItem('moveyears-lang');if(l)explicit=true;}catch(e){}}
+if(l!=='zh'&&l!=='en'){l=/^zh/i.test(navigator.language||'')?'zh':'en';}
+function apply(x){d.classList.toggle('zh',x==='zh');d.lang=x==='zh'?'zh-Hans':'en';
+ var t=d.getAttribute('data-title-'+x);if(t)document.title=t;}
+function links(x){var a=document.querySelectorAll('a.int');for(var i=0;i<a.length;i++){a[i].href=a[i].getAttribute('href').split('?')[0]+'?lang='+x;}}
+apply(l);
+window.mySetLang=function(){l=(l==='zh')?'en':'zh';apply(l);links(l);try{localStorage.setItem('moveyears-lang',l);}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){if(explicit)links(l);});})();</script>
+<meta name="description" content="Help and contact for MoveYears · 常动 for iPhone.">
+<meta name="theme-color" content="#FBF8F4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#161513" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MoveYears · 常动">
+<meta property="og:title" content="Support — MoveYears">
+<meta property="og:description" content="Help and contact for MoveYears · 常动 for iPhone.">
+<meta property="og:url" content="https://seesaw-earth.github.io/MoveYears/support.html">
+<meta property="og:image" content="https://seesaw-earth.github.io/MoveYears/icon.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>:root{color-scheme:light dark;
+ --paper:#FBF8F4;--card:#FFFFFF;--line:#E7DFD4;--ink:#3B332D;--muted:#645A51;
+ --accent:#B5360E;--accent-soft:#F9DCCC;--on-accent:#FFFFFF;
+ --checks:#3C3D86;--checks-soft:#DCDCF2;--records:#157171;--records-soft:#CDE7E3;
+ --warn-soft:#FBEBD9;
+ font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",Roboto,sans-serif}
+@media (prefers-color-scheme:dark){:root{
+ --paper:#161513;--card:#22201D;--line:#3A3631;--ink:#F3EDE6;--muted:#B5ACA2;
+ --accent:#EE6A3A;--accent-soft:#4A2617;--on-accent:#1A1512;
+ --checks:#9C99E6;--checks-soft:#2A2B57;--records:#4FB3AA;--records-soft:#123A36;
+ --warn-soft:#3A2A18}}
+*{box-sizing:border-box}
+html:not(.zh) .l-zh,html.zh .l-en{display:none!important}
+.lang{display:none}.js .lang{display:inline-block}
+body{margin:0;background:var(--paper);color:var(--ink);font-size:17px;line-height:1.65;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+a{color:inherit;text-underline-offset:3px;text-decoration-color:color-mix(in srgb,currentColor 45%,transparent)}
+a:hover{text-decoration-color:currentColor}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+header.site{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper) 92%,transparent);
+ -webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;gap:10px;height:62px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:1.08rem;white-space:nowrap}
+.brand img{width:32px;height:32px;border-radius:8px;display:block}
+.brand .cn{font-weight:600;color:var(--muted)}
+nav.site{margin-left:auto;display:flex;align-items:center;gap:2px}
+nav.site a{text-decoration:none;color:var(--muted);padding:6px 10px;border-radius:9px;font-size:.95rem;white-space:nowrap}
+nav.site a:hover{color:var(--ink)}
+nav.site a[aria-current=page]{color:var(--ink);background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+.lang{margin-left:6px;font:inherit;font-size:.88rem;color:var(--ink);background:var(--card);border:1px solid var(--line);
+ border-radius:999px;padding:4px 12px;cursor:pointer}
+.lang:hover{border-color:var(--muted)}
+@media (max-width:430px){.brand .cn{display:none}nav.site a{padding:6px 7px}}
+main{padding:8px 0 24px}
+h1{font-size:2.05rem;line-height:1.15;letter-spacing:-.01em;margin:38px 0 6px}
+h2{font-size:1.22rem;line-height:1.3;margin:38px 0 8px}
+h3{font-size:1.02rem;line-height:1.35;margin:22px 0 4px}
+p{margin:.55rem 0}
+ul{padding-left:1.25rem;margin:.55rem 0}li{margin:.3rem 0}
+.lede{color:var(--muted);margin:0 0 22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:16px 0}
+.card h2{margin-top:0}
+.note{color:var(--muted);font-size:.93rem}
+.glance ul{list-style:none;padding:0}
+.glance li{display:grid;grid-template-columns:28px 1fr;gap:6px;margin:.6rem 0}
+.glance li::before{content:"✓";display:grid;place-items:center;width:22px;height:22px;margin-top:3px;border-radius:50%;
+ background:var(--records-soft);color:var(--records);font-weight:700;font-size:.78rem}
+.label{display:inline-block;margin-top:6px;padding:3px 10px;border-radius:999px;background:var(--records-soft);color:var(--records);font-weight:600;font-size:.9rem}
+dl.perm{margin:10px 0}
+dl.perm dt{font-weight:700;margin-top:14px}
+dl.perm dd{margin:2px 0 0}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;border-radius:12px;padding:10px 16px;
+ background:var(--accent);color:var(--on-accent)}
+.btn.alt{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 4px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:10px 0;padding:0 18px}
+details summary{cursor:pointer;font-weight:600;padding:14px 0;list-style:none;display:flex;gap:10px;justify-content:space-between;align-items:center}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";color:var(--muted);font-weight:400;font-size:1.3rem;line-height:1}
+details[open] summary::after{content:"–"}
+details>div{padding:0 0 12px}
+.warn{background:var(--warn-soft);border-color:transparent}
+.hero{display:flex;gap:22px;align-items:center;margin:42px 0 8px}
+.hero img{width:96px;height:96px;border-radius:22px;box-shadow:0 6px 20px rgba(120,40,10,.18);flex:none}
+.hero h1{margin:0;font-size:2.5rem}
+.hero h1 .cn{font-weight:600;color:var(--muted);font-size:1.6rem;margin-left:.3em}
+.tag{font-size:1.22rem;font-weight:600;line-height:1.4;margin:14px 0 4px}
+@media (max-width:520px){.hero{flex-direction:column;align-items:flex-start;gap:14px}.hero img{width:80px;height:80px;border-radius:18px}}
+.part{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
+.chip{width:44px;height:44px;border-radius:13px;display:grid;place-items:center}
+.chip svg{width:24px;height:24px;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.part h2{margin:0 0 2px}
+.exercise h2{color:var(--accent)}.exercise .chip{background:var(--accent-soft)}.exercise svg{stroke:var(--accent)}
+.checks h2{color:var(--checks)}.checks .chip{background:var(--checks-soft)}.checks svg{stroke:var(--checks)}
+.records h2{color:var(--records)}.records .chip{background:var(--records-soft)}.records svg{stroke:var(--records)}
+footer.site{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 44px;color:var(--muted);font-size:.92rem}
+footer.site .links{display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:8px}
+code{font-size:.9em;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1px 5px}</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand int" href="index.html"><img src="icon.png" alt="" width="32" height="32"><span>MoveYears <span class="cn" lang="zh-Hans">常动</span></span></a>
+<nav class="site" aria-label="Site"><a class="int" href="support.html" aria-current="page"><span class="l-en">Support</span><span class="l-zh">支持</span></a><a class="int" href="privacy.html"><span class="l-en">Privacy</span><span class="l-zh">隐私</span></a>
+<button class="lang" type="button" onclick="mySetLang()"><span class="l-en" lang="zh-Hans">中文</span><span class="l-zh" lang="en">English</span></button></nav>
+</div></header>
+<main class="wrap">
+<div class="l-en" lang="en">
+<h1>Support</h1>
+<p class="lede">Help with MoveYears · 常动 for iPhone.</p>
+
+<div class="card">
+  <h2>Contact us</h2>
+  <p>Questions, problems or ideas? Write to us by email.</p>
+  <div class="btns">
+    <a class="btn" href="mailto:ziqing.shi@icloud.com?subject=MoveYears%20support"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg>ziqing.shi@icloud.com</a>
+  </div>
+  <p class="note">Bug reports and feature requests can also go to the <a href="https://github.com/seesaw-earth/MoveWell/issues">public issue tracker on GitHub</a>. Please do not put videos, test results, medical records or other health information in a public issue.</p>
+</div>
+
+<h2>When you write about a problem</h2>
+<ul>
+  <li>the MoveYears version (shown in Settings), your iPhone model and iOS version;</li>
+  <li>which test or screen it was, what you expected and what happened;</li>
+  <li>a screenshot only if it shows no personal information.</li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+
+<details><summary>Do I need an account?</summary><div>
+  <p>No. There is no sign-up and no sign-in. Tests, exercises and video analysis run on your iPhone and do not need an internet connection.</p>
+</div></details>
+
+<details><summary>Where are my videos and results kept?</summary><div>
+  <p>Only on your iPhone, in MoveYears’ own storage. They are not uploaded, and they are excluded from iCloud and computer backups. Details are in the <a class="int" href="privacy.html">Privacy Policy</a>.</p>
+</div></details>
+
+<details><summary>How do I keep my records when I change iPhones?</summary><div>
+  <p>Because recordings and results are not in backups, they do not move to a new iPhone by themselves. Before you change phones or delete the app, export what you want to keep: the <em>Report for the doctor</em> (PDF, FHIR and CSV), videos with <em>Save to Photos</em>, or a whole folder with <em>Export for the Mac</em>.</p>
+</div></details>
+
+<details><summary>How do I delete my data?</summary><div>
+  <p>Open a video in <em>Records</em> and tap <em>Delete recording</em>, or open a test result and tap <em>Delete result</em>. Routines and weekly plans can be deleted in <em>Exercise</em>. To remove everything, delete MoveYears from your iPhone.</p>
+</div></details>
+
+<details><summary>Why does MoveYears ask for the camera, microphone or Photos?</summary><div>
+  <p><strong>Camera</strong> — to record tests and videos for your doctor, and to show you beside the exercise figure.<br>
+  <strong>Microphone</strong> — only when you do tests on your own with a TV, to hear the app’s start beep. Nothing is recorded.<br>
+  <strong>Photos</strong> — only to add a video or image you chose to save. The app never reads your photo library.</p>
+  <p>You can change these at any time in the iPhone’s Settings › Apps › MoveYears (on iOS 17: Settings › MoveYears).</p>
+</div></details>
+
+<details><summary>Is MoveYears a medical device?</summary><div>
+  <p>No. It guides the standard movement tests that doctors and physiotherapists use and compares your results with published guidelines, with the source of each shown in the app (Settings › About the results). It does not diagnose and does not replace your doctor.</p>
+</div></details>
+
+<details><summary>What are the “video estimates”?</summary><div>
+  <p>MoveYears also estimates some values from the video, such as the time of five chair stands or walking speed. These are experimental: they are shown next to the result measured the standard way and are never used for a result, score or risk level.</p>
+</div></details>
+
+<details><summary>Do I need someone with me for the tests?</summary><div>
+  <p>Guidelines ask for someone to stand by, so helper mode is the default, and every test starts with five safety questions. In the mode for doing tests on your own — the phone on a stand and the instructions on a TV — only tests that are safe to do alone are offered.</p>
+</div></details>
+
+<details><summary>Can I use Siri?</summary><div>
+  <p>Yes. Say “Hey Siri, start my exercise in MoveYears”. Seven shortcuts each open a part of the app, and nothing starts until you start it. Settings › Siri lists them all.</p>
+</div></details>
+
+<details><summary>What does MoveYears cost, and what does it need?</summary><div>
+  <p>MoveYears is free, with no ads and no in-app purchases. It needs an iPhone with iOS 17 or later and is available in English, Simplified Chinese and Spanish.</p>
+</div></details>
+
+<h2>In an emergency</h2>
+<div class="card warn">
+  <p>For a fall with injury, chest pain, sudden weakness, trouble speaking or other urgent symptoms, call your local emergency number (120 in mainland China, 911 in the US, 112 in Europe). In the app, Settings › <em>When to get help</em> lists warning signs and what to do after a fall.</p>
+</div>
+
+<h2>For clinicians and researchers</h2>
+<p>Every cut-off MoveYears uses is listed with its source in <a href="https://github.com/seesaw-earth/MoveWell/blob/main/MoveWell/Assessment/Resources/standards.json"><code>standards.json</code></a>. The clinical specification is in <a href="https://github.com/seesaw-earth/MoveWell/blob/main/MOVEWELL_SPEC.md"><code>MOVEWELL_SPEC.md</code></a> and the validation status in <a href="https://github.com/seesaw-earth/MoveWell/blob/main/VALIDATION.md"><code>VALIDATION.md</code></a>. Corrections and validation data are welcome.</p>
+
+<h2>Security and privacy reports</h2>
+<p>Please report a security or privacy issue by <a href="mailto:ziqing.shi@icloud.com?subject=MoveYears%20security">email</a>, not in a public issue.</p>
+</div>
+<div class="l-zh" lang="zh-Hans">
+<h1>支持</h1>
+<p class="lede">iPhone 版常动 MoveYears 的使用帮助。</p>
+
+<div class="card">
+  <h2>联系我们</h2>
+  <p>有问题、遇到故障或有建议？请发邮件给我们。</p>
+  <div class="btns">
+    <a class="btn" href="mailto:ziqing.shi@icloud.com?subject=MoveYears%20support"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg>ziqing.shi@icloud.com</a>
+  </div>
+  <p class="note">故障报告和功能建议也可以提交到 <a href="https://github.com/seesaw-earth/MoveWell/issues">GitHub 上的公开问题列表</a>。请不要在公开的问题里附上视频、测试结果、病历或其他健康信息。</p>
+</div>
+
+<h2>报告问题时请写明</h2>
+<ul>
+  <li>常动的版本号（在“设置”里可以看到）、iPhone 型号和 iOS 版本；</li>
+  <li>是哪项测试或哪个页面，您预期会怎样，实际发生了什么；</li>
+  <li>如需附截图，请确认截图里没有个人信息。</li>
+</ul>
+
+<h2>常见问题</h2>
+
+<details><summary>需要注册账号吗？</summary><div>
+  <p>不需要。没有注册，也没有登录。测试、锻炼和视频分析都在您的 iPhone 上运行，不需要联网。</p>
+</div></details>
+
+<details><summary>我的视频和结果保存在哪里？</summary><div>
+  <p>只保存在您的 iPhone 上、常动自己的存储空间里。它们不会上传，也不参与 iCloud 和电脑备份。详见<a class="int" href="privacy.html">隐私政策</a>。</p>
+</div></details>
+
+<details><summary>换新 iPhone 时，怎样保留我的记录？</summary><div>
+  <p>录像和结果不在备份里，所以不会自动转到新 iPhone。换手机或删除 App 前，请导出想保留的内容：<em>给医生的报告</em>（PDF、FHIR 和 CSV）、用<em>存储到“照片”</em>保存视频，或用<em>导出给 Mac</em> 导出整个文件夹。</p>
+</div></details>
+
+<details><summary>怎样删除我的数据？</summary><div>
+  <p>在<em>记录</em>里打开一段视频，轻点<em>删除录像</em>；或打开一个测试结果，轻点<em>删除结果</em>。动作组合和周计划可以在<em>锻炼</em>里删除。要删除全部数据，请从 iPhone 上删除常动。</p>
+</div></details>
+
+<details><summary>常动为什么要使用相机、麦克风或照片？</summary><div>
+  <p><strong>相机</strong>——录制测试和给医生看的视频，并在锻炼时把您显示在示范人物旁边。<br>
+  <strong>麦克风</strong>——只在您自己做测试并投到电视时使用，用来听 App 的开始提示音。不录音。<br>
+  <strong>照片</strong>——只用来存入您选择保存的视频或图片。App 从不读取您的照片图库。</p>
+  <p>您可以随时在 iPhone 的“设置 › App › 常动”中更改这些权限（iOS 17：“设置 › 常动”）。</p>
+</div></details>
+
+<details><summary>常动是医疗器械吗？</summary><div>
+  <p>不是。它指导医生和康复治疗师常用的标准运动功能测试，并把您的结果与公开发表的指南对照，每个结果都在 App 里注明来源（设置 › 关于结果）。它不做诊断，也不能代替医生。</p>
+</div></details>
+
+<details><summary>什么是“视频估计”？</summary><div>
+  <p>常动还会从视频里估计一些数值，例如 5 次起坐的用时或步行速度。这些估计是实验性的：它们显示在按标准方法测得的结果旁边，从不用于任何结果、评分或风险等级。</p>
+</div></details>
+
+<details><summary>做测试时需要有人在旁边吗？</summary><div>
+  <p>指南要求测试时有人在旁边守护，所以默认是有帮手的模式，而且每项测试开始前都要先回答五个安全问题。在“自己做，投到电视”模式里（手机放在支架上，电视显示说明），只提供自己做也安全的测试。</p>
+</div></details>
+
+<details><summary>可以用 Siri 吗？</summary><div>
+  <p>可以。说“嘿 Siri，用常动开始今天的锻炼”。七个快捷指令各自打开 App 的一个页面；您不点开始，什么都不会开始。“设置 › Siri”里列出了全部说法。</p>
+</div></details>
+
+<details><summary>常动收费吗？需要什么设备？</summary><div>
+  <p>常动免费，没有广告，也没有 App 内购买。需要 iOS 17 或更高版本的 iPhone，支持英语、简体中文和西班牙语。</p>
+</div></details>
+
+<h2>紧急情况</h2>
+<div class="card warn">
+  <p>如果跌倒后受伤、胸痛、突然无力、说话困难或有其他紧急症状，请拨打当地急救电话（中国大陆 120，美国 911，欧洲 112）。在 App 里，“设置 › <em>什么时候要就医</em>”列出了危险信号和跌倒后该怎么做。</p>
+</div>
+
+<h2>给医生和研究人员</h2>
+<p>常动使用的每个界值及其来源都列在 <a href="https://github.com/seesaw-earth/MoveWell/blob/main/MoveWell/Assessment/Resources/standards.json"><code>standards.json</code></a> 里。临床规格见 <a href="https://github.com/seesaw-earth/MoveWell/blob/main/MOVEWELL_SPEC.md"><code>MOVEWELL_SPEC.md</code></a>，验证状态见 <a href="https://github.com/seesaw-earth/MoveWell/blob/main/VALIDATION.md"><code>VALIDATION.md</code></a>。欢迎提供更正和验证数据。</p>
+
+<h2>安全和隐私问题</h2>
+<p>请通过<a href="mailto:ziqing.shi@icloud.com?subject=MoveYears%20security">电子邮件</a>报告安全或隐私问题，不要发在公开的问题列表里。</p>
+</div>
+</main>
+<footer class="site"><div class="wrap">
+<div class="links">
+<a class="int" href="support.html"><span class="l-en">Support</span><span class="l-zh">支持</span></a>
+<a class="int" href="privacy.html"><span class="l-en">Privacy Policy</span><span class="l-zh">隐私政策</span></a>
+<a href="mailto:ziqing.shi@icloud.com">ziqing.shi@icloud.com</a>
+<a href="https://github.com/seesaw-earth/MoveWell"><span class="l-en">Source code</span><span class="l-zh">源代码</span></a>
+</div>
+<div><span class="l-en">MoveYears · 常动 is developed by Ziqing Shi.</span><span class="l-zh">常动 MoveYears 由 Ziqing Shi 开发。</span> © 2026 Ziqing Shi</div>
+</div></footer>
+</body>
+</html>
