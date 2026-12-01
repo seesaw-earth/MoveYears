@@ -14,6 +14,7 @@ function links(x){var a=document.querySelectorAll('a.int');for(var i=0;i<a.lengt
 apply(l);
 window.mySetLang=function(){l=(l==='zh')?'en':'zh';apply(l);links(l);try{localStorage.setItem('moveyears-lang',l);}catch(e){}};
 document.addEventListener('DOMContentLoaded',function(){if(explicit)links(l);});})();</script>
+<meta name="apple-itunes-app" content="app-id=6840822598">
 <meta name="description" content="MoveYears · 常动 — exercises to follow, the movement tests clinics use, and your own record over the years, private on your iPhone.">
 <meta name="theme-color" content="#FBF8F4" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#161513" media="(prefers-color-scheme: dark)">
@@ -103,7 +104,27 @@ details>div{padding:0 0 12px}
 .records h2{color:var(--records)}.records .chip{background:var(--records-soft)}.records svg{stroke:var(--records)}
 footer.site{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 44px;color:var(--muted);font-size:.92rem}
 footer.site .links{display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:8px}
-code{font-size:.9em;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1px 5px}</style>
+code{font-size:.9em;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1px 5px}
+.film{position:relative;left:50%;transform:translateX(-50%);width:min(1040px,calc(100vw - 48px));margin:30px 0 6px}
+.film video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:18px;background:#161513;
+ border:1px solid var(--line);box-shadow:0 18px 48px rgba(60,30,10,.20)}
+.film figcaption{max-width:716px;margin:10px auto 0;color:var(--muted);font-size:.93rem;text-align:center}
+.track h2{color:var(--records)}
+.path{font-weight:600;white-space:normal}
+ol.steps{list-style:none;counter-reset:step;padding:0;margin:12px 0 4px}
+ol.steps li{counter-increment:step;display:grid;grid-template-columns:32px 1fr;gap:12px;margin:14px 0}
+ol.steps li::before{content:counter(step);display:grid;place-items:center;width:28px;height:28px;margin-top:1px;
+ border-radius:50%;background:var(--accent);color:var(--on-accent);font-weight:700;font-size:.88rem}
+ol.steps li.rec::before{background:var(--records);color:var(--card)}
+table.measures{width:100%;border-collapse:collapse;margin:14px 0 6px;font-size:.94rem;line-height:1.45}
+.measures th,.measures td{text-align:left;vertical-align:top;padding:9px 10px 9px 0;border-top:1px solid var(--line)}
+.measures th{font-size:.82rem;font-weight:600;color:var(--muted);border-top:0;padding-top:0}
+.measures .m{font-weight:700;color:var(--records);min-width:9.5em}
+.measures .u{font-weight:600;color:var(--muted);font-size:.85rem}
+.measures .n{display:block;font-weight:400;color:var(--muted);font-size:.82rem}
+.measures .ex{color:var(--muted);min-width:8em}
+@media (max-width:560px){.measures thead{display:none}.measures tr{display:block;border-top:1px solid var(--line);padding:9px 0}
+ .measures td{display:block;border:0;padding:1px 0}.measures .ex::before{content:"e.g. "}html.zh .measures .ex::before{content:"例如："}}</style>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -122,8 +143,82 @@ code{font-size:.9em;background:var(--card);border:1px solid var(--line);border-r
 <p class="tag">Understand how you move. Keep doing what you love.</p>
 <p class="lede">Exercises to follow, the movement tests clinics use, and your own record over the years — private on your iPhone. For adults of every age.</p>
 <div class="btns">
-  <a class="btn int" href="support.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.5h.01"/></svg>Support</a>
+  <a class="btn" href="https://apps.apple.com/us/app/moveyears-movement-mobility/id6840822598"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 10.5L12 15l4.5-4.5M5 19.5h14"/></svg>Get it on the App Store</a>
+  <a class="btn alt int" href="support.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.5h.01"/></svg>Support</a>
   <a class="btn alt int" href="privacy.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/></svg>Privacy Policy</a>
+</div>
+
+<figure class="film">
+  <video class="promo" src="moveyears-promo.mp4" poster="moveyears-promo-poster.jpg" muted loop playsinline controls preload="metadata" aria-label="MoveYears in about a minute: following a 3D figure, turning filming on, choosing with a raised hand, analysing a day’s videos, the head-turn curve tracked in 3D from a video, and six exercises from the library with what each one measures."></video>
+  <figcaption>About a minute, captioned in English and Chinese, no sound: follow a 3D figure, film yourself, choose with your hand, analyse on your iPhone, see how you moved in 3D, and what each exercise in the library measures.</figcaption>
+</figure>
+
+<div class="card track">
+  <h2>The fun part: 3D tracking</h2>
+  <p>From an ordinary iPhone video, MoveYears works out your body in 3D, on the phone itself. So a head turn is measured against your shoulders, not against the edge of the picture: turning your shoulders along with your head does not count as turning your head. Play the video back and the curve rises with every turn to the left and dips with every turn to the right, with the angle in degrees beside it. Other exercises have measures of their own: how high each arm rose, how far the trunk leaned or twisted.</p>
+  <p class="note">These are experimental estimates from a video: not checked against clinical instruments, never scored or compared with a norm, and not in the report for your doctor.</p>
+</div>
+
+<div class="card track" id="measures">
+  <h2>The exercise library, and how each exercise is measured</h2>
+  <p>Fifty movements for the neck, upper body and trunk, 28 of them seated and 22 standing, each shown by the 3D figure. When you film one, MoveYears measures the movement that exercise is about: one or two of these twelve measures.</p>
+  <table class="measures">
+    <thead><tr><th>Measure</th><th>What the number is</th><th>For example</th></tr></thead>
+    <tbody>
+      <tr><td class="m">Head turn&nbsp;<span class="u">°</span><span class="n">in 4 exercises</span></td><td>How far the face turned to each side of the start position, against the shoulders.</td><td class="ex">Neck rotation</td></tr>
+      <tr><td class="m">Head nod&nbsp;<span class="u">°</span><span class="n">in 7 exercises</span></td><td>How far the face tipped up and down from the start position.</td><td class="ex">Neck flexion and extension</td></tr>
+      <tr><td class="m">Head tilt&nbsp;<span class="u">°</span><span class="n">in 3 exercises</span></td><td>How far the head tilted towards each shoulder from the start position.</td><td class="ex">Neck side tilt</td></tr>
+      <tr><td class="m">Head glide&nbsp;<span class="u">cm</span><span class="n">in 2 exercises</span></td><td>How far the head moved forward and back over the shoulders.</td><td class="ex">Chin tuck</td></tr>
+      <tr><td class="m">Arm raise&nbsp;<span class="u">°</span><span class="n">in 22 exercises</span></td><td>How high each upper arm was raised: 0° hanging beside the body, 90° level, 180° straight up.</td><td class="ex">Front raise</td></tr>
+      <tr><td class="m">Arms drawn back&nbsp;<span class="u">°</span><span class="n">in 4 exercises</span></td><td>How far each upper arm was drawn back behind the body.</td><td class="ex">Scapular squeeze</td></tr>
+      <tr><td class="m">Elbow bend&nbsp;<span class="u">°</span><span class="n">in 9 exercises</span></td><td>How far each elbow was bent: 0° straight.</td><td class="ex">Elbow curls</td></tr>
+      <tr><td class="m">Shoulder turn&nbsp;<span class="u">°</span><span class="n">in 2 exercises</span></td><td>How far each forearm swung about its upper arm, with the elbow bent.</td><td class="ex">Goalpost rotation</td></tr>
+      <tr><td class="m">Shoulder lift&nbsp;<span class="u">cm</span><span class="n">in 5 exercises</span></td><td>How far each shoulder rose from the start position.</td><td class="ex">Shoulder shrugs</td></tr>
+      <tr><td class="m">Trunk lean&nbsp;<span class="u">°</span><span class="n">in 4 exercises</span></td><td>How far the trunk leaned forward and back from the start position.</td><td class="ex">Seated cat-cow</td></tr>
+      <tr><td class="m">Side bend&nbsp;<span class="u">°</span><span class="n">in 4 exercises</span></td><td>How far the trunk bent to each side from the start position.</td><td class="ex">Seated torso circles</td></tr>
+      <tr><td class="m">Trunk twist&nbsp;<span class="u">°</span><span class="n">in 2 exercises</span></td><td>How far the shoulders turned against the hips, to each side.</td><td class="ex">Seated twist</td></tr>
+    </tbody>
+  </table>
+  <h3>How the numbers are worked out</h3>
+  <ul>
+    <li>Zero is your own start position in that video. You are compared with where you began, never with a norm.</li>
+    <li>Each measure has two numbers: one for each side (left and right, up and down, forward and back), or one for each arm.</li>
+    <li>The number shown is the middle value of the demonstrations you did.</li>
+    <li>Under 5° (1 cm for the two measures in centimetres), a movement cannot be told apart from the tracking’s own jitter, so it reads “no clear movement” rather than a small number.</li>
+    <li>A number appears only when you were tracked through at least half of the exercise.</li>
+  </ul>
+  <p class="note">The measures are experimental estimates from the 3D body tracked in your video, on your iPhone. They have not been checked against a goniometer or a motion-capture system, and they are not range-of-motion measurements in the clinical sense. They are never scored, never compared with a norm, never used to choose or change an exercise, and not in the report for your doctor. The library’s animations are teaching prototypes: not clinically validated and not a prescription.</p>
+</div>
+
+<div class="card">
+  <h2>How to film yourself</h2>
+  <p>Filming is experimental, so it stays off until you turn it on.</p>
+  <ol class="steps">
+    <li><span><b>Turn it on, once.</b> On the Exercise tab, tap the gear at the top left: <span class="path">Settings › Recorded exercise (experimental)</span>.</span></li>
+    <li><span><b>Start a session with filming.</b> Start today’s session, or any exercise, open <span class="path">Options</span>, turn on <span class="path">Film me while I follow</span>, then tap <span class="path">I’m ready</span>.</span></li>
+    <li><span><b>Stand the iPhone about a metre away</b>, screen facing you. For the seated neck and shoulder exercises you can sit at a table, with your head, shoulders and hands in the picture. Each exercise is filmed; the rests are not, and the videos stay on your iPhone.</span></li>
+    <li class="rec"><span><b>Analyse when you’re ready.</b> <span class="path">Records › Videos to analyse › Analyse</span> works through a whole day’s videos at once, on your iPhone. To have every new video analysed by itself: <span class="path">Settings › Analysis › Analyse new videos automatically</span>.</span></li>
+    <li class="rec"><span><b>Open the video.</b> Under it, the timeline is labelled by exercise and each exercise has its own curve. For a neck rotation it is the head turn: left above the line, right below, moving with the video as it plays.</span></li>
+  </ol>
+  <p class="note">Just want to see yourself? During any session, tap the person button at the top right: the front camera shows you beside the figure, your skeleton drawn live. Nothing is recorded.</p>
+</div>
+
+<div class="card">
+  <h2>Choose with your hand</h2>
+  <p>When you film yourself, the iPhone stands a metre or more away, so you don’t have to walk back to it between exercises. A small YOLO pose model runs on the iPhone and follows your wrists live, and the screen shows two choices, one on each side: <span class="path">Skip</span> and <span class="path">I’m ready</span>, for example.</p>
+  <ol class="steps">
+    <li><span><b>Raise a hand a little</b>, to about chest height.</span></li>
+    <li><span><b>Move it towards one of the two choices.</b></span></li>
+    <li><span><b>Hold it there.</b> A ring fills; after about a second the choice is made.</span></li>
+    <li><span><b>Lower your hand</b> before the next choice.</span></li>
+  </ol>
+  <ul>
+    <li>It works when you are getting into place, at Get ready, in the rests (<span class="path">+30 s rest</span>), when paused (<span class="path">Resume</span> or <span class="path">End</span>) and at the end.</li>
+    <li>It is off while an exercise plays, so raising your arms in a shoulder exercise never skips anything. To stop during an exercise, press Pause on the phone, or step out of the picture for 5 seconds.</li>
+    <li>Only the person being filmed counts. If someone else is in the picture, choosing by hand pauses until you are on your own; the phone always works.</li>
+    <li>In <span class="path">Settings › Recorded exercise</span>: <span class="path">Choose with</span> either hand, the left or the right; <span class="path">Hold on a choice</span> from 1.0 to 2.0 seconds; and <span class="path">Practise choosing with a hand next time</span>.</li>
+  </ul>
+  <p class="note">Experimental. The height, the distance to a choice and the hold time are first values, still being tuned with real users. Choosing by hand stands in for tapping a button: it measures nothing, and it is not a way to call for help.</p>
 </div>
 
 <div class="card part exercise">
@@ -172,8 +267,82 @@ code{font-size:.9em;background:var(--card);border:1px solid var(--line);border-r
 <p class="tag">了解自己的运动能力，继续做自己喜欢的事情。</p>
 <p class="lede">跟着做的锻炼、诊所常用的运动功能测试，以及您自己多年的记录——全部私密地保存在您的 iPhone 上。适合各个年龄的成年人。</p>
 <div class="btns">
-  <a class="btn int" href="support.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.5h.01"/></svg>支持</a>
+  <a class="btn" href="https://apps.apple.com/us/app/moveyears-movement-mobility/id6840822598"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 10.5L12 15l4.5-4.5M5 19.5h14"/></svg>在 App Store 下载</a>
+  <a class="btn alt int" href="support.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.5h.01"/></svg>支持</a>
   <a class="btn alt int" href="privacy.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/></svg>隐私政策</a>
+</div>
+
+<figure class="film">
+  <video class="promo" src="moveyears-promo.mp4" poster="moveyears-promo-poster.jpg" muted loop playsinline controls preload="metadata" aria-label="约 1 分钟了解常动：跟着 3D 小人做、打开录像、举手做选择、分析一天的视频、从视频中用 3D 追踪出的转头曲线，以及动作库里六个动作各自量什么。"></video>
+  <figcaption>约 1 分钟，中英文字幕，无声音：跟着 3D 小人做、给自己录像、举手就能选、在 iPhone 上分析、用 3D 看自己怎么动，以及动作库里每个动作量什么。</figcaption>
+</figure>
+
+<div class="card track">
+  <h2>最有意思的：3D 追踪</h2>
+  <p>常动在手机上，从一段普通的 iPhone 视频里算出您身体的 3D 姿态。所以转头是相对肩膀来量的，而不是相对画面边缘：肩膀跟着头一起转，不算转头。回放视频时，每向左转一次，曲线就升起；每向右转一次，曲线就落下，旁边写着转了多少度。别的动作也有自己的量：每只手臂抬了多高，躯干倾斜或扭转了多少。</p>
+  <p class="note">这些是从视频得出的实验性估计：没有和临床测量工具对照过，不打分，不和常模比较，也不进给医生的报告。</p>
+</div>
+
+<div class="card track" id="measures">
+  <h2>锻炼动作库，以及每个动作的测量标准</h2>
+  <p>五十个颈部、上肢和躯干动作，其中 28 个坐着做、22 个站着做，都由 3D 人物示范。录下其中一个动作时，常动只量这个动作本身要做的那部分：下面十二种测量中的一种或两种。</p>
+  <table class="measures">
+    <thead><tr><th>测量</th><th>这个数是什么</th><th>例如</th></tr></thead>
+    <tbody>
+      <tr><td class="m">转头&nbsp;<span class="u">°</span><span class="n">4 个动作用到</span></td><td>相对于肩膀，脸从起始位置向两侧各转了多少。</td><td class="ex">颈部转动</td></tr>
+      <tr><td class="m">点头&nbsp;<span class="u">°</span><span class="n">7 个动作用到</span></td><td>脸从起始位置向上、向下各倾了多少。</td><td class="ex">颈部屈伸</td></tr>
+      <tr><td class="m">头侧倾&nbsp;<span class="u">°</span><span class="n">3 个动作用到</span></td><td>头从起始位置向两侧肩膀各倾了多少。</td><td class="ex">颈部侧倾</td></tr>
+      <tr><td class="m">头前后移&nbsp;<span class="u">cm</span><span class="n">2 个动作用到</span></td><td>头在肩膀上方向前、向后各移了多少。</td><td class="ex">收下巴</td></tr>
+      <tr><td class="m">抬臂&nbsp;<span class="u">°</span><span class="n">22 个动作用到</span></td><td>每侧上臂抬到多高：0° 是垂在身旁，90° 是平举，180° 是竖直向上。</td><td class="ex">前平举</td></tr>
+      <tr><td class="m">手臂后拉&nbsp;<span class="u">°</span><span class="n">4 个动作用到</span></td><td>每侧上臂向身体后方拉了多少。</td><td class="ex">肩胛后缩</td></tr>
+      <tr><td class="m">屈肘&nbsp;<span class="u">°</span><span class="n">9 个动作用到</span></td><td>每侧手肘弯了多少：0° 是伸直。</td><td class="ex">屈肘</td></tr>
+      <tr><td class="m">肩部旋转&nbsp;<span class="u">°</span><span class="n">2 个动作用到</span></td><td>手肘弯着时，每侧前臂绕上臂转了多少。</td><td class="ex">球门式肩旋转</td></tr>
+      <tr><td class="m">耸肩&nbsp;<span class="u">cm</span><span class="n">5 个动作用到</span></td><td>每侧肩膀比起始位置抬高了多少。</td><td class="ex">耸肩</td></tr>
+      <tr><td class="m">躯干前后倾&nbsp;<span class="u">°</span><span class="n">4 个动作用到</span></td><td>躯干从起始位置向前、向后各倾了多少。</td><td class="ex">坐姿猫牛式</td></tr>
+      <tr><td class="m">侧屈&nbsp;<span class="u">°</span><span class="n">4 个动作用到</span></td><td>躯干从起始位置向两侧各弯了多少。</td><td class="ex">坐姿躯干绕圈</td></tr>
+      <tr><td class="m">躯干旋转&nbsp;<span class="u">°</span><span class="n">2 个动作用到</span></td><td>肩膀相对于髋部向两侧各转了多少。</td><td class="ex">坐姿躯干旋转</td></tr>
+    </tbody>
+  </table>
+  <h3>数是怎么算出来的</h3>
+  <ul>
+    <li>以您在这段视频里的起始姿势为 0。比较的对象是您自己开始时的样子，从不和常模比。</li>
+    <li>每种测量有两个数：两侧各一个（左和右、上和下、前和后），或者两只手臂各一个。</li>
+    <li>显示的是您几次示范的中间值。</li>
+    <li>小于 5°（两种以厘米计的测量是 1 厘米）的动作，和追踪本身的抖动分不开，所以显示“没有明显的动作”，而不是一个很小的数。</li>
+    <li>只有动作进行时至少一半时间追踪到了您，才会显示数值。</li>
+  </ul>
+  <p class="note">这些测量是从视频里追踪出的 3D 身体得出的实验性估计，在您的 iPhone 上完成。没有和量角器或动作捕捉系统对照过，也不是临床意义上的关节活动度测量。不打分，不和常模比较，不用来选择或改变动作，也不进给医生的报告。动作库的动画是教学原型：未经临床验证，不是运动处方。</p>
+</div>
+
+<div class="card">
+  <h2>怎样给自己录像</h2>
+  <p>录像锻炼是实验功能，打开之前一直是关着的。</p>
+  <ol class="steps">
+    <li><span><b>打开一次就行。</b>在“锻炼”页点左上角的齿轮：<span class="path">设置 › 录像锻炼（实验功能）</span>。</span></li>
+    <li><span><b>开始一次带录像的锻炼。</b>开始今天的锻炼或任何一个动作，打开<span class="path">选项</span>，打开<span class="path">跟着做时给我录像</span>，再点<span class="path">准备好了</span>。</span></li>
+    <li><span><b>把 iPhone 立在约 1 米外</b>，屏幕朝向您。做坐姿颈肩动作时，可以坐在桌前，头、肩膀和双手在画面里就行。每个动作都会录下来，休息时不录，视频只留在您的 iPhone 上。</span></li>
+    <li class="rec"><span><b>准备好了再分析。</b><span class="path">记录 › 还没分析的视频 › 分析</span>，一次分析一整天的视频，全在 iPhone 上完成。想让每段新视频自动分析：<span class="path">设置 › 分析 › 新视频自动分析</span>。</span></li>
+    <li class="rec"><span><b>打开视频。</b>视频下方的时间线按动作分段，每个动作有自己的曲线。颈部转动看的是“转头”：向左在线上，向右在线下，随视频播放移动。</span></li>
+  </ol>
+  <p class="note">只想看看自己？锻炼时点右上角的人像按钮，前置摄像头就把您显示在小人旁边，实时画出骨架，什么都不录。</p>
+</div>
+
+<div class="card">
+  <h2>举手就能选</h2>
+  <p>给自己录像时，iPhone 立在 1 米多外，两个动作之间不用走回去点手机。iPhone 上运行一个小巧的 YOLO 姿态模型，实时跟着您的手腕；屏幕两侧各有一个选项，比如<span class="path">跳过</span>和<span class="path">准备好了</span>。</p>
+  <ol class="steps">
+    <li><span><b>稍稍抬起一只手</b>，大约到胸口高度。</span></li>
+    <li><span><b>把手移向其中一个选项。</b></span></li>
+    <li><span><b>停住。</b>一个圆圈慢慢填满，约 1 秒就选中了。</span></li>
+    <li><span><b>把手放下</b>，再做下一次选择。</span></li>
+  </ol>
+  <ul>
+    <li>在站位准备、“准备好了”、休息（<span class="path">多休息 30 秒</span>）、暂停（<span class="path">继续</span>或<span class="path">结束</span>）和结束时都可以用。</li>
+    <li>动作播放时不能用手选，所以做肩部动作时举起手臂，不会误跳过什么。动作进行中想停下：点手机上的暂停，或者走出画面 5 秒。</li>
+    <li>只认被录像的那个人。画面里有别人时，手势选择会暂停，等只剩您一个人再继续；手机随时都能点。</li>
+    <li>在<span class="path">设置 › 录像锻炼</span>里：<span class="path">用哪只手选择</span>（任意一只手、左手或右手）；<span class="path">在选项上停留</span> 1.0 到 2.0 秒；以及<span class="path">下次先练习用手选择</span>。</li>
+  </ul>
+  <p class="note">实验功能。抬手的高度、离选项多远、停留多久，都是初步设定，还在和真实用户一起调整。用手选择只是代替点按钮：它不测量任何东西，也不是求助的方式。</p>
 </div>
 
 <div class="card part exercise">
@@ -222,5 +391,14 @@ code{font-size:.9em;background:var(--card);border:1px solid var(--line);border-r
 </div>
 <div><span class="l-en">MoveYears · 常动 is developed by Ziqing Shi.</span><span class="l-zh">常动 MoveYears 由 Ziqing Shi 开发。</span> © 2026 Ziqing Shi</div>
 </div></footer>
+<script>(function(){
+if(!('IntersectionObserver' in window))return;
+if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;
+ if(e.isIntersecting&&e.intersectionRatio>=.5&&v.offsetParent!==null){if(!v._userPaused){var p=v.play();if(p&&p.catch)p.catch(function(){});}}
+ else if(!v.paused){v._byPage=true;v.pause();}});},{threshold:[0,.5]});
+var vs=document.querySelectorAll('video.promo');
+for(var i=0;i<vs.length;i++){(function(v){v.addEventListener('pause',function(){if(!v._byPage)v._userPaused=true;v._byPage=false;});io.observe(v);})(vs[i]);}
+})();</script>
 </body>
 </html>
