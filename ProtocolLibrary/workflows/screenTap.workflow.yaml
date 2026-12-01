@@ -1,0 +1,34 @@
+# The steps of the two-target tapping protocol. The runtime adds what no definition may change: the stop path from any
+# state, attempts (attemptBegan, bounded), the window locked at the cue, samples by their own time.
+id: screenTap.workflow
+version: '0.1.0'
+initial: eligibility
+states:
+  - {id: eligibility}
+  - {id: instructions}
+  - {id: setup}
+  - {id: ready, attemptEntry: true}
+  - {id: preparing, physical: true}
+  - {id: awaitingCue, physical: true}
+  - {id: acquiring, physical: true, acceptsSamples: true}
+  - {id: finalizing, acceptsLifts: true}
+  - {id: completed, terminal: completed}
+  - {id: review}
+  - {id: committing}
+  - {id: committed, terminal: committed}
+  - {id: stopping, stopping: true}
+  - {id: interrupted, terminal: interrupted}
+  - {id: canceled, terminal: canceled}
+transitions:
+  - {from: eligibility, on: eligibilityEvaluated, guard: {predicate: eligibility.requiredSatisfied}, to: instructions, priority: 1}
+  - {from: eligibility, on: eligibilityEvaluated, guard: {not: {predicate: eligibility.requiredSatisfied}}, to: canceled, priority: 0}
+  - {from: instructions, on: instructionsAcknowledged, guard: {predicate: instructions.revisionMatches}, to: setup}
+  - {from: setup, on: setupConfirmed, guard: {predicate: setup.capabilitiesAvailable}, to: ready}
+  - {from: ready, on: startRequested, guard: {predicate: attempt.begun}, to: preparing, effects: [requestDevices]}
+  - {from: preparing, on: acquisitionReady, guard: {predicate: effect.requestDevices}, to: awaitingCue, effects: [deliverCue]}
+  - {from: awaitingCue, on: cueDelivered, guard: {all: [{predicate: effect.deliverCue}, {predicate: cue.timestampValid}]}, to: acquiring, effects: [scheduleDeadline]}
+  - {from: acquiring, on: deadlineReached, guard: {predicate: effect.scheduleDeadline}, to: finalizing, effects: [stopAcquisition]}
+  - {from: finalizing, on: trialRecorded, to: completed}
+  - {from: completed, on: artifactsCommitted, guard: {all: [{predicate: trials.allComplete}, {predicate: artifacts.manifestPresent}]}, to: review}
+  - {from: review, on: resultConfirmed, guard: {predicate: result.eligible}, to: committing, effects: [publishResult]}
+  - {from: committing, on: resultCommitted, guard: {predicate: result.receiptMatches}, to: committed}

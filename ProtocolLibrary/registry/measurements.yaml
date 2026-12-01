@@ -1,0 +1,22 @@
+# Measurement registry (plan §10.1): stable IDs for what the app measures, linked to the implementation and the
+# standards they come from. Each entry is hashed into the protocols that use it (the lockfile).
+- id: touch.tapMetrics
+  version: '1.0.0'
+  implementation: MoveWell/Assessment/TouchMeasures.swift#TouchMeasures.taps
+  reference: Research/elder-assessment/elder/touch.py (parity, Tests/AssessmentKitTests)
+  parameters: TouchParams v1
+  inputs: [touch.taps (down and up in s from the cue, x and y in screen points), targets (screen points), duration (s)]
+  outputs:
+    - {name: taps, unit: count}
+    - {name: hits, unit: count}
+    - {name: misses, unit: count}
+    - {name: alternation_errors, unit: count, meaning: two hits in a row on the same circle}
+    - {name: rate_hz, unit: 1/s}
+    - {name: error_mm, unit: mm, meaning: mean distance from the nearer circle's centre, at a fixed 0.16 mm per point (approximate)}
+    - {name: dwell_ms, unit: ms}
+    - {name: interval_ms, unit: ms}
+    - {name: interval_cv, unit: '1'}
+    - {name: change_pct, unit: '%', meaning: taps in the last 10 s against the first 10 s}
+  coordinateSystem: screen points of the frozen drawing area, origin top left, y down
+  evidence: none
+  limitations: Recorded for the doctor and never scored; millimetres depend on the phone (points per millimetre vary); compared only on the same phone.

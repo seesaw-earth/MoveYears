@@ -1,0 +1,65 @@
+# Two-target tapping on the touchscreen — the first protocol in ProtocolKit, as the plan's low-risk pilot (Gate C).
+# A description of the task the app already runs (Features/Checks/TouchTestView.swift, measured by
+# Assessment/TouchMeasures.swift), not an approved clinical protocol: no cut-off, no score. Compiled by compile.py.
+schemaVersion: '1.0.0'
+id: moveyears.assessment.screenTap
+version: '0.1.1'
+status: experimental
+title: Two-target tapping on the touchscreen
+source:
+  implementation: MoveWell/Features/Checks/TouchTestView.swift
+  measurement: MoveWell/Assessment/TouchMeasures.swift
+  relationship: existingDescriptiveTask
+  reference: Two-target finger tapping in the manner of iMotor; the BRAIN test's kinesia, akinesia and incoordination scores are its keyboard counterpart. Described, not adopted.
+  revision: movewell-1
+  digitalAdaptation: Two circles along the long side of a phone lying flat in portrait; the index finger of each hand in turn, right first; 30 s per hand from a spoken Go; touches timed by the phone (UITouch timestamps).
+intendedUse: [descriptiveMovementRecording, research]
+population: Adults who turned on the neurological module; recorded for their doctor, never scored.
+execution:
+  modes: [selfDirectedSeated, researchReplay]
+  requiredCapabilities: [touch, monotonicClock, localStorage, speech]
+  trials:
+    - {id: right, hand: right}
+    - {id: left, hand: left}
+  nominalDurationMs: 30000
+  interruptionPolicy: invalidateCurrentAttempt
+  attemptLimitPerTrial: 3
+acquisition:
+  timeDomain: touchHostUptime
+  cue: {source: speechStarted, kind: proxy}
+  window: {lengthMs: 30000, inclusion: touchDownClosed}
+  preserveRawEvents: true
+  geometry: freezePerAttempt
+safety:
+  # CheckCatalog.safetyQuestions(.screenTap): a yes to any is "not today".
+  requiredConditions: [safety.noChestPainDizzinessOrBreathlessness, safety.noSuddenOneSidedSymptoms, safety.noArmOrHandPainStoppingMovement]
+  unknownHandling: notSatisfied
+  platformPolicy: movewell.platform.safety@1.0.0
+measurements:
+  - touch.tapMetrics@1.0.0
+qualityGates:
+  - touch.completeTimingWindow@1.0.0
+  - touch.geometryConsistency@1.0.0
+resultPolicy:
+  clinicalScoring: prohibited
+  missingTrace: incompleteEvidence
+  preserveExperimentalStatus: true
+presentation:
+  # @2 (2026-11-29): the product is named MoveYears in the last instruction; nothing else changed.
+  instructionRevision: screenTap.instructions@2
+  instructionKeys:
+    - "Sit at a table. Lay the phone flat in front of you, upright as you read it, with the circles one above the other. Rest the other hand on the table."
+    - "Rest the other hand on the table. When you are ready, tap Start the test and wait for Go."
+    - "Tap the two circles in turn, as fast and as accurately as you can, until you hear Stop."
+    - "Recorded for the doctor and never scored. MoveYears measures the movement; it does not say what causes a difference."
+compatibility:
+  acquisition: conditionallyComparable
+  measurement: equivalent
+  scoring: notApplicable
+  longitudinal: conditionallyComparable
+  notes: Compare on the same phone model and screen area; millimetres are approximate (a fixed points-to-millimetre factor, VALIDATION.md). Equivalent to the app's existing TouchMeasures v1 on the same touches.
+publication:
+  claim: experimental
+  publicBuild: descriptiveOnly
+  researchBuild: descriptiveOnly
+workflowRef: screenTap.workflow@0.1.0

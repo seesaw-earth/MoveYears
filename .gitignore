@@ -1,0 +1,24 @@
+.DS_Store
+DerivedData/
+.build/
+.swiftpm/
+*.xcuserstate
+xcuserdata/
+.model-cache/
+*.mlpackage
+*.mlmodelc
+Research/motor-rules/out/
+__pycache__/
+Research/exercise-library/preview/
+
+# Models are never committed; MODEL_PROVENANCE.md says where each one comes from and how it is built in.
+*.mlpackage
+*.mlmodelc
+*.mlmodel
+*.mlpackage.zip
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.tflite

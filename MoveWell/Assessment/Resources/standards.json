@@ -1,0 +1,555 @@
+{
+  "schema": "movewell.standards/1.0",
+  "_note": "Published protocols, cut-offs, reference values and change thresholds used by the assessment module. Every number carries the source it was taken from (see 'sources'). Nothing here is an engineering prior: values that MoveWell chose itself live in the video analysers (Assessment/Measures.swift, Research/elder-assessment) and are labelled experimental. Loaded by Assessment/Standards.swift and by the Python reference (Research/elder-assessment/elder/standards.py); Checks/static-check.py fails if a cut-off cites an unknown source.",
+  "sources": {
+    "WFG2022": {
+      "cite": "Montero-Odasso M, van der Velde N, Martin FC, et al. World guidelines for falls prevention and management for older adults: a global initiative. Age Ageing 2022;51(9):afac205",
+      "url": "https://doi.org/10.1093/ageing/afac205",
+      "basis": "Risk stratification: three key questions (fall in past 12 months, feels unsteady, worries about falling); severity features (injury, two or more falls, frailty, lying on the floor unable to get up, loss of consciousness or suspected syncope) mean high risk; otherwise gait speed < 0.8 m/s or TUG > 15 s means intermediate risk, else low risk. Gait speed recommended (GRADE 1A), TUG as alternative."
+    },
+    "WST887": {
+      "cite": "National Health Commission of the PRC. WS/T 887—2026 Technical standard for falls prevention and control for the elderly dwelling in community (社区老年人跌倒预防控制技术标准). Issued 2026-02-28, in force 2026-09-01",
+      "url": "https://www.nhc.gov.cn/fzs/c100048/202603/bc137ea10a084a9e87ed57902be81cb5/files/WST%20887%E2%80%942026.pdf",
+      "basis": "Same three-step stratification as WFG2022: general questions; severity (>=2 falls, injury needing care, needed help to get up, syncope, frailty by Fried or FRAIL >=3); 4 m usual gait speed < 0.8 m/s (stopped when the front heel crosses 4.0 m) or TUG > 15 s (armchair ~46 cm seat, 3.0 m line, timed from back leaving to back returning to the chair back). Reassess yearly and after a fall, new or worse illness, or more medication; high risk followed up every 1–3 months."
+    },
+    "WST888": {
+      "cite": "National Health Commission of the PRC. WS/T 888—2026 Technical operation standard for comprehensive geriatric assessment in medical institutions (医疗机构老年综合评估技术操作标准). In force 2026-09-01",
+      "url": "https://www.nhc.gov.cn/fzs/c100048/202603/bc137ea10a084a9e87ed57902be81cb5/files/WST%20888%E2%80%942026-20260318094913315.pdf",
+      "basis": "Motor screening question: difficulty walking 400 m or climbing 10 steps; if yes, short physical performance battery (balance, 4 m gait speed, 5 chair stands; 10–12 good, 7–9 moderate, 0–6 poor). FRAIL >=3 frail, 1–2 pre-frail. Sarcopenia: calf circumference < 34 cm men / < 33 cm women; grip < 28 / < 18 kg; 6 m gait speed < 1.0 m/s."
+    },
+    "STEADI_TUG": {
+      "cite": "Centers for Disease Control and Prevention. STEADI Assessment: Timed Up & Go (TUG). 2017",
+      "url": "https://www.cdc.gov/steadi/pdf/steadi-assessment-tug-508.pdf",
+      "basis": "Regular footwear, walking aid allowed; standard arm chair, line 3 m (10 ft) away; timing starts on 'Go' and stops when the patient sits back down. An older adult who takes >= 12 s is at risk for falling. Observe slow tentative pace, loss of balance, short strides, little or no arm swing, steadying self on walls, shuffling, en bloc turning, not using an assistive device properly. Stand by the patient for safety."
+    },
+    "STEADI_30CST": {
+      "cite": "Centers for Disease Control and Prevention. STEADI Assessment: 30-Second Chair Stand. 2017",
+      "url": "https://www.cdc.gov/steadi/media/pdfs/steadi-assessment-30sec-508.pdf",
+      "basis": "Straight-back chair without arm rests (seat 17 in / 43 cm), arms crossed at the wrists against the chest, count full stands in 30 s; a below-average score for age and sex indicates a risk for falls. Stand next to the patient for safety."
+    },
+    "STEADI_4STAGE": {
+      "cite": "Centers for Disease Control and Prevention. STEADI Assessment: The 4-Stage Balance Test. 2017",
+      "url": "https://www.cdc.gov/steadi/media/pdfs/STEADI-Assessment-4Stage-508.pdf",
+      "basis": "Four positions held 10 s each (feet side by side; instep touching the big toe; heel to toe; one foot), no assistive device, eyes open, stop when a position is not held. An older adult who cannot hold the tandem stand for at least 10 s is at increased risk of falling."
+    },
+    "SPPB": {
+      "cite": "Guralnik JM, Simonsick EM, Ferrucci L, et al. A short physical performance battery assessing lower extremity function. J Gerontol 1994;49(2):M85-94; scoring as in the NIA SPPB protocol",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8126356/",
+      "basis": "Balance: side-by-side 10 s = 1, semi-tandem 10 s = 1, tandem 10 s = 2 / 3–9.99 s = 1 / < 3 s = 0. 4 m usual gait (better of two): < 4.82 s = 4, 4.82–6.20 = 3, 6.21–8.70 = 2, > 8.70 = 1, unable = 0. Five chair stands, arms folded, to the fifth full stand: <= 11.19 s = 4, 11.20–13.69 = 3, 13.70–16.69 = 2, 16.70–60 = 1, > 60 or unable = 0."
+    },
+    "EWGSOP2": {
+      "cite": "Cruz-Jentoft AJ, Bahat G, Bauer J, et al. Sarcopenia: revised European consensus on definition and diagnosis. Age Ageing 2019;48(1):16-31",
+      "url": "https://doi.org/10.1093/ageing/afy169",
+      "basis": "Find (SARC-F >= 4) – Assess (grip < 27 kg men / < 16 kg women, or chair stand > 15 s for five rises: probable sarcopenia) – Confirm (muscle quantity) – Severity (gait speed <= 0.8 m/s, SPPB <= 8, TUG >= 20 s, 400 m walk not completed or >= 6 min)."
+    },
+    "AWGS2019": {
+      "cite": "Chen LK, Woo J, Assantachai P, et al. Asian Working Group for Sarcopenia: 2019 consensus update on sarcopenia diagnosis and treatment. J Am Med Dir Assoc 2020;21(3):300-307",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32033882/",
+      "basis": "Community case finding: calf circumference < 34 cm men / < 33 cm women, SARC-F >= 4 or SARC-CalF >= 11; then grip < 28 kg men / < 18 kg women or 5-time chair stand >= 12 s = possible sarcopenia. Low physical performance: 6 m walk < 1.0 m/s, SPPB <= 9 or 5-time chair stand >= 12 s."
+    },
+    "ICOPE": {
+      "cite": "World Health Organization. Integrated care for older people (ICOPE): guidance for person-centred assessment and pathways in primary care. 2019; ICOPE training module 9, locomotor capacity",
+      "url": "https://cdn.who.int/media/docs/default-source/mca-documents/ageing/icope-training-programme/module-9/who-icope_m9_locomotor-capacity.pdf",
+      "basis": "Screen for limited mobility: able to complete five chair rises without using the arms in 14 s? If not, assess mobility with the SPPB or another physical performance test."
+    },
+    "FRAIL": {
+      "cite": "Morley JE, Malmstrom TK, Miller DK. A simple frailty questionnaire (FRAIL) predicts outcomes in middle aged African Americans. J Nutr Health Aging 2012;16(7):601-8",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22836700/",
+      "basis": "Fatigue, Resistance (10 steps), Ambulation (walking about 100 m), Illnesses (5 or more of 11), Loss of weight (> 5% in a year). 3–5 frail, 1–2 pre-frail, 0 robust. Used for the frailty severity item in WS/T 887 and WS/T 888."
+    },
+    "SARCF": {
+      "cite": "Malmstrom TK, Morley JE. SARC-F: a simple questionnaire to rapidly diagnose sarcopenia. J Am Med Dir Assoc 2013;14(8):531-2; Malmstrom TK et al. J Cachexia Sarcopenia Muscle 2016;7:28-36",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27066316/",
+      "basis": "Five items scored 0–2 (strength: lifting and carrying 4.5 kg; assistance in walking across a room; rising from a chair or bed; climbing 10 stairs; falls in the past year: none / 1–3 / 4 or more). Score >= 4 screens positive. High specificity, low sensitivity (also in the Chinese validation)."
+    },
+    "BOHANNON2006_TUG": {
+      "cite": "Bohannon RW. Reference values for the timed up and go test: a descriptive meta-analysis. J Geriatr Phys Ther 2006;29(2):64-8",
+      "url": "https://doi.org/10.1519/00139143-200608000-00004",
+      "basis": "Mean (95% CI) TUG: 60–69 years 8.1 (7.1–9.0) s; 70–79 years 9.2 (8.2–10.2) s; 80–99 years 11.3 (10.0–12.7) s. Reference values are not criterion values for predicting outcomes."
+    },
+    "BOHANNON2011_GAIT": {
+      "cite": "Bohannon RW, Andrews AW. Normal walking speed: a descriptive meta-analysis. Physiotherapy 2011;97(3):182-9",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21820535/",
+      "basis": "Mean comfortable gait speed (m/s), men / women: 60–69 1.34 / 1.24; 70–79 1.26 / 1.13; 80–99 0.97 / 0.94."
+    },
+    "PERERA2006": {
+      "cite": "Perera S, Mody SH, Woodman RC, Studenski SA. Meaningful change and responsiveness in common physical performance measures in older adults. J Am Geriatr Soc 2006;54(5):743-9",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16696738/",
+      "basis": "Small meaningful change about 0.05 m/s for gait speed and 0.5 points for the SPPB; substantial change about 0.10 m/s and 1 point."
+    },
+    "CLSA_MDC": {
+      "cite": "Reliability and minimal detectable change values for performance-based measures of physical functioning in the Canadian Longitudinal Study on Aging. J Gerontol A Biol Sci Med Sci 2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8514069/",
+      "basis": "MDC90: TUG about 2.3 s, 4 m gait speed about 0.2 m/s, five chair rises about 5.2 s, single-leg stance 22.8–26.2 s."
+    },
+    "GILL2022_30CST": {
+      "cite": "Gill S, Hely R, Page RS, et al. Thirty second chair stand test: test-retest reliability, agreement and minimum detectable change in people with early-stage knee osteoarthritis. Physiother Res Int 2022;27(3):e1957",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9539496/",
+      "basis": "MDC for an individual about 2.5 stands (people with knee osteoarthritis; ICC > 0.9)."
+    },
+    "WHO_PA2020": {
+      "cite": "World Health Organization. WHO guidelines on physical activity and sedentary behaviour. 2020",
+      "url": "https://www.who.int/publications/i/item/9789240015128",
+      "basis": "Older adults: 150–300 min moderate aerobic activity a week, muscle strengthening on 2 or more days, and varied multicomponent activity emphasising functional balance and strength at moderate or greater intensity on 3 or more days a week to enhance functional capacity and prevent falls (strong recommendation)."
+    },
+    "HIERARCHY_LOSS": {
+      "cite": "Wloch EG, Kuh D, Cooper R. Is the hierarchy of loss in functional ability evident in midlife? PLoS One 2016;11(5):e0155226; Bendayan R, Cooper R, Wloch EG, et al. Hierarchy and speed of loss in physical functioning. J Gerontol A 2017",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4871329/",
+      "basis": "Difficulties develop in a typical sequence: tasks needing balance, strength and coordination (climbing stairs; stooping, kneeling or crouching) are reported first, tasks of the upper limbs (feeding oneself) last."
+    },
+    "INCHIANTI_MOBILITY": {
+      "cite": "Stenholm S, Shardell M, Bandinelli S, Guralnik JM, Ferrucci L. Physiological factors contributing to mobility loss over 9 years of follow-up: results from the InCHIANTI study. J Gerontol A 2015;70(5):591-7",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4400399/",
+      "basis": "Mobility loss defined as inability to walk 400 m or climb and descend 10 steps without help; it predicts ADL disability, falls, institutionalisation and death."
+    },
+    "KATZ1963": {
+      "cite": "Katz S, Ford AB, Moskowitz RW, Jackson BA, Jaffe MW. Studies of illness in the aged. The index of ADL. JAMA 1963;185:914-9",
+      "url": "https://doi.org/10.1001/jama.1963.03060120024016",
+      "basis": "Bathing, dressing, toileting, transferring, continence and feeding are lost in a typical order (most complex first); the order of recovery resembles the order of development in children."
+    },
+    "BERTRAND2026": {
+      "cite": "Bertrand JK, McNeely ML, Bates J, et al. Validation of a markerless motion capture app for automated scoring of sit-to-stand, timed up and go, and short physical performance battery tests in adults with chronic disease. PLOS Digit Health 2026;5(1)",
+      "url": "https://ideas.repec.org/a/plo/pdig00/0001172.html",
+      "basis": "228 adults; app on a LiDAR iPad vs certified exercise physiologist: ICC 0.812 (tandem stand) to 0.995 (5xSTS); technical data loss 3.1%. Shows what validation of MoveWell's video estimates has to reach before they may score."
+    },
+    "BOSWELL2023": {
+      "cite": "Boswell MA, Kidziński Ł, Hicks JL, et al. Smartphone videos of the sit-to-stand test predict osteoarthritis and health outcomes in a nationwide study. npj Digit Med 2023;6:32",
+      "url": "https://doi.org/10.1038/s41746-023-00775-1",
+      "basis": "Home videos from a 45° view; repetitions segmented from the vertical position of the head; 84 of 489 videos excluded for recording problems (planar view, pauses, out of frame, arms used)."
+    },
+    "WILLIAMS2021_TREMOR": {
+      "cite": "Williams S, Fang H, Relton SD, et al. Accuracy of smartphone video for contactless measurement of hand tremor frequency. Mov Disord Clin Pract 2021;8(1):69-75",
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/235974",
+      "basis": "Dominant tremor frequency from smartphone video agreed with accelerometry: 95% limits of agreement −0.38 to +0.35 Hz; amplitude is harder to measure from video."
+    },
+    "LOINC": {
+      "cite": "Regenstrief Institute. LOINC terms 89423-8 (TUG), 66247-8 (sit to stand in 30 s), 93125-3 (modified 30 s sit to stand with arms), 66255-1 (time for 3 or 4 meters, PhenX)",
+      "url": "https://loinc.org/89423-8",
+      "basis": "Codes used in the FHIR export where a LOINC term exists; other measures use MoveWell's own code system."
+    },
+    "SFT_NORMS": {
+      "cite": "Rikli RE, Jones CJ. Functional fitness normative scores for community-residing older adults, ages 60-94. J Aging Phys Act 1999;7(2):162-181 (normal ranges reproduced in the Senior Fitness Test Manual, 2nd ed., Human Kinetics 2013)",
+      "url": "https://doi.org/10.1123/japa.7.2.162",
+      "basis": "Senior Fitness Test normal ranges (middle 50 %, 25th-75th percentile) by sex and 5-year age group, 7,183 community-residing US adults aged 60-94 from 267 sites in 21 states. 30-s arm curl: seated in an armless chair, dominant arm, 5 lb (2.27 kg) dumbbell for women and 8 lb (3.63 kg) for men, full flexion and extension each repetition. 2-min step: step in place, count each time the right knee reaches a mark midway between the patella and the iliac crest. Chair sit-and-reach: sitting on the front edge of a chair (about 17 in / 43-44 cm) against a wall, one leg extended with the heel on the floor and the ankle at 90 degrees, reach towards the toes and hold 2 s; fingertip-to-toe distance, negative when short of the toes; best of two trials. Back scratch: standing, one hand over the same shoulder reaching down the middle of the back, the other behind the back reaching up; distance between the tips of the middle fingers, positive when they overlap, negative when apart; two practice trials, then two, the better one kept. Scores within the range are average for age and sex, below it below average."
+    },
+    "SFT_RISK": {
+      "cite": "Rikli RE, Jones CJ. Senior Fitness Test Manual. Human Kinetics 1999; risk zones as reproduced in the protocol appendix of ClinicalTrials.gov NCT07341217",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/17/NCT07341217/Prot_SAP_002.pdf",
+      "basis": "Risk zone for loss of functional mobility, men and women: fewer than 8 unassisted stands in the 30-s chair stand; fewer than 11 curls with correct form in the 30-s arm curl. Secondary reproduction of the manual: check against the manual before release."
+    },
+    "ZHAO2021": {
+      "cite": "Zhao Y, Wang Z, Chung PK, Wang S. Functional fitness norms and trends of community-dwelling older adults in urban China. Sci Rep 2021;11:17745",
+      "url": "https://doi.org/10.1038/s41598-021-97320-5",
+      "basis": "Senior Fitness Test percentiles (10th, 25th, 50th, 75th, 90th) by sex and 5-year age group (60-64 to 85 and over), 2,398 community-dwelling adults aged 60-98 (1,128 men, 1,270 women) at urban community senior centres in Nanjing, 2018-2019, tested by the SFT Manual (2013); sit-and-reach and back scratch in cm. Values transcribed from the article's norm table: check against the article before release."
+    },
+    "ALCAZAR2018": {
+      "cite": "Alcazar J, Losa-Reyna J, Rodriguez-Lopez C, et al. The sit-to-stand muscle power test: an easy, inexpensive and portable procedure to assess muscle power in older people. Exp Gerontol 2018;112:38-43",
+      "url": "https://doi.org/10.1016/j.exger.2018.08.006",
+      "basis": "5-repetition STS mean power (W) = body mass (kg) x 0.9 x g x (height (m) x 0.5 - chair height (m)) / ((5STS time (s) / 5) x 0.5): 0.9 of body mass is displaced (shanks and feet excluded), standing leg length is about half of body height, and the concentric phase is half of each repetition. Validated against leg-press power."
+    },
+    "ALCAZAR2020": {
+      "cite": "Alcazar J, Kamper RS, Aagaard P, et al. Relation between leg extension power and 30-s sit-to-stand muscle power in older adults: validation and translation to functional performance. Sci Rep 2020;10:16337",
+      "url": "https://doi.org/10.1038/s41598-020-73395-4",
+      "basis": "30-s STS mean power (W) = body mass x 0.9 x g x (height x 0.5 - chair height) / ((30 / repetitions) x 0.5); relative power = mean power / body mass. 628 community-dwelling adults aged 60-93 (Copenhagen Sarcopenia Study), compared with the Nottingham power rig."
+    },
+    "ALCAZAR2021": {
+      "cite": "Alcazar J, Alegre LM, Van Roie E, et al. Relative sit-to-stand power: aging trajectories, functionally relevant cut-off points, and normative data in a large European cohort. J Cachexia Sarcopenia Muscle 2021;12(4):921-932",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8350203/",
+      "basis": "Relative 30-s STS power from 9,320 older adults: low below 2.6 W/kg in men and 2.1 W/kg in women, the cut-offs that best identified mobility limitation (AUC 0.89 and 0.85); minimal clinically important difference 0.42 W/kg (men) and 0.33 W/kg (women), about two repetitions."
+    },
+    "BALTASAR2021": {
+      "cite": "Baltasar-Fernandez I, Alcazar J, Manas A, et al. Relative sit-to-stand power cut-off points and their association with negatives outcomes in older adults. Sci Rep 2021;11:19460",
+      "url": "https://doi.org/10.1038/s41598-021-98871-3",
+      "basis": "Relative 5-repetition STS power (chair 0.43 m) in 1,369 older adults (Toledo Study for Healthy Aging): low at or below 2.5 W/kg in men and 1.9 W/kg in women, the ROC cut-offs that best separated frail from non-frail people (Frailty Trait Scale 50 or more); low power was associated with frailty, slow gait, poorer quality of life and ADL disability."
+    },
+    "AHMAN2020_TUGDT": {
+      "cite": "Åhman HB, Cedervall Y, Kilander L, et al. Dual-task tests discriminate between dementia, mild cognitive impairment, subjective cognitive impairment, and healthy controls – a cross-sectional cohort study. BMC Geriatr 2020;20:258",
+      "url": "https://doi.org/10.1186/s12877-020-01645-1",
+      "basis": "Timed Up-and-Go dual-task test (UDDGait protocol): the TUG done while naming different animals (TUGdt naming animals), after the TUG alone. Outcomes: the time scores, the TUGdt cost (the relative time difference between the TUG alone and the dual-task TUG), the number of different animals named and animals per 10 s. MoveWell records these for the clinician and applies no cut-off."
+    },
+    "GAMERMAN2019_TURN180": {
+      "cite": "Gamerman Y, Hoshen M, Herman Cohen A, Alter Z, Hadad L, Melzer I. Validity and inter-observer reliability of the TURN 180 test to identify older adults who reported falls. Isr Med Assoc J 2019;21(4):269-274",
+      "url": "https://www.ima.org.il/MedicineIMAJ/Article.aspx?aId=4478",
+      "basis": "TURN 180 in 78 independent older adults (mean age 76.6): turning 180 degrees on the spot; the number of steps was the parameter that best identified fallers (specificity 96.3 %, sensitivity 40 %), with high inter-observer reliability. MoveWell records the steps and time of a turn each way for the clinician and applies no cut-off."
+    },
+    "AWGS2025": {
+      "cite": "Chen LK, Hsiao FY, Akishita M, et al. A focus shift from sarcopenia to muscle health in the Asian Working Group for Sarcopenia 2025 Consensus Update. Nat Aging 2025;5(11):2164-2175",
+      "url": "https://doi.org/10.1038/s43587-025-01004-y",
+      "basis": "Sarcopenia is low muscle mass with low muscle strength; physical performance is an outcome, not a criterion. Middle-aged adults (50-64) get their own thresholds. Handgrip strength identifies possible sarcopenia in the community when muscle mass cannot be measured: below 28 kg (men) and 18 kg (women) at 65 and over, below 34 kg and 20 kg at 50-64. Case finding keeps calf circumference (men < 34 cm, women < 33 cm), SARC-F >= 4 and SARC-CalF >= 11 and adds the finger-ring (Yubi-wakka) test; a positive screen means at risk. Physical performance as outcomes: gait speed < 1.0 m/s, five chair stands >= 12 s and SPPB <= 9 at 65 and over; gait speed < 1.2 m/s and five chair stands >= 10 s at 50-64. MoveWell could not read the full article: these values were taken from the abstract, the review by Bi et al. 2026 and cohort studies that apply the criteria, which agree; check against the article before release."
+    },
+    "BI2026_AWGS": {
+      "cite": "Bi J, Li J, Kang L. Interpretation of a focus shift from sarcopenia to muscle health in the Asian Working Group for Sarcopenia 2025 consensus update. Aging Med (Milton) 2026;9(2):89-98",
+      "url": "https://doi.org/10.1002/agm2.70082",
+      "basis": "Table comparing AWGS 2014, 2019 and 2025: the 2025 definition (low muscle mass plus low muscle strength), grip strength at 65 and over unchanged (men < 28 kg, women < 18 kg), new thresholds at 50-64 (grip men < 34 kg, women < 20 kg; gait speed < 1.2 m/s; five chair stands >= 10 s), physical performance thresholds used as outcomes, case finding with calf circumference, SARC-F and SARC-CalF retained and the finger-ring test added, severe sarcopenia removed."
+    },
+    "TANAKA2018_RING": {
+      "cite": "Tanaka T, Takahashi K, Akishita M, Tsuji T, Iijima K. \"Yubi-wakka\" (finger-ring) test: A practical self-screening method for sarcopenia, and a predictor of disability and mortality among Japanese community-dwelling older adults. Geriatr Gerontol Int 2018;18(2):224-232",
+      "url": "https://doi.org/10.1111/ggi.13163",
+      "basis": "Seated, the person forms a ring with the thumbs and index fingers of both hands around the thickest part of the non-dominant calf and judges whether the calf is bigger than the ring, just fits, or is smaller (a gap). In 1,904 community-dwelling older adults, 'smaller' was associated with sarcopenia and predicted disability and death. AWGS 2025 adds it to case finding."
+    },
+    "COHEN2018_TANDEM": {
+      "cite": "Cohen HS, Stitz J, Sangi-Haghpeykar H, et al. Tandem walking as a quick screening test for vestibular disorders. Laryngoscope 2018;128:1687–91.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29226324/",
+      "basis": "Ten heel-to-toe steps, after a practice of 3 to 5 steps with eyes open; the measure is the number of correct steps out of 10 (side steps and gaps between the feet are errors). MoveWell asks for eyes open only."
+    },
+    "FGA_WRISLEY2004": {
+      "cite": "Wrisley DM, Marchetti GF, Kuharsky DK, Whitney SL. Reliability, internal consistency, and validity of data obtained with the Functional Gait Assessment. Phys Ther 2004;84:906–18 (appendix).",
+      "url": "https://www.sralab.org/sites/default/files/2017-06/Wrisley-2007-FGA_PTJ_84-10-Appendix.pdf",
+      "basis": "Item 7, gait with a narrow base of support: walking heel to toe with the arms folded across the chest for 3.6 m, counting up to 10 steps in a straight line."
+    },
+    "METRONORTH_TELENEURO": {
+      "cite": "Metro North Health (Royal Brisbane and Women’s Hospital). Musculoskeletal neurological examination: telehealth examination proforma. 2024.",
+      "url": "https://metronorth.health.qld.gov.au/wp-content/uploads/2024/06/telehealth-neurological-examination-proforma.pdf",
+      "basis": "Toe walk filmed from behind and heel walk from the front, after standing on the toes or heels, walking only if the patient feels safe, up to 5 m or 3 repetitions; looks for the heels dropping and for equal lifting of the feet on both sides."
+    },
+    "PRONATOR_DRIFT": {
+      "cite": "Pronator drift. Encyclopedia of Clinical Neuropsychology. Springer, 2018.",
+      "url": "https://rd.springer.com/referenceworkentry/10.1007/978-3-319-57111-9_775",
+      "basis": "Both arms held out in front at shoulder height, palms up, eyes closed; a drift of an arm (down, up or out) or a turning of the palm down is the sign. Textbooks hold the position for 20 to 30 seconds; MoveWell uses 20."
+    },
+    "JAROENSRI2017_FN": {
+      "cite": "Jaroensri R, Zhao A, Balakrishnan G, Lo D, Schmahmann JD, Durand F, Guttag J. A video-based method for automatically rating ataxia. Proceedings of Machine Learning for Healthcare 2017 (PMLR 68).",
+      "url": "https://proceedings.mlr.press/v68/jaroensri17a.html",
+      "basis": "Finger-to-nose videos rated automatically: correlation 0.835 with an expert’s BARS rating (mean absolute error 0.363 on a 0–4 scale), within the range between clinicians."
+    },
+    "ISLAM2023_TAPPING": {
+      "cite": "Islam MS, Rahman W, Abdelkader A, et al. Using AI to measure Parkinson’s disease severity at home. npj Digit Med 2023;6:156.",
+      "url": "https://doi.org/10.1038/s41746-023-00905-9",
+      "basis": "Finger tapping recorded at home with a webcam by 250 participants; hand points (thumb tip, index tip, wrist) give the tapping’s size, speed and their decline."
+    },
+    "LI2018_VISION": {
+      "cite": "Li MH, Mestre TA, Fox SH, Taati B. Vision-based assessment of parkinsonism and levodopa-induced dyskinesia with pose estimation. J Neuroeng Rehabil 2018;15:97.",
+      "url": "https://jneuroengrehab.biomedcentral.com/articles/10.1186/s12984-018-0446-z",
+      "basis": "Leg agility and toe tapping measured from video by pose estimation: leg agility estimated severity better (r = 0.618), toe tapping detected parkinsonism better (AUC 0.773)."
+    },
+    "IMOTOR_TAPPING": {
+      "cite": "Mitsi G, Mendoza EU, Wissel BD, et al. Biometric digital health technology for measuring motor function in Parkinson’s disease: results from a feasibility and patient satisfaction study. Front Neurol 2017;8:273.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5468407",
+      "basis": "Two-target tapping on a tablet: the index finger taps the centres of two circles in turn, as fast and as accurately as possible, for 30 s; taps, intervals, finger-down time and distance from the centre."
+    },
+    "TOUCH_TAPPING_CONFIG": {
+      "cite": "Makai-Bölöni S, Thijssen E, van Brummelen EMJ, Groeneveld GJ, Doll RJ. Touchscreen-based finger tapping: repeatability and configuration effects on tapping performance. PLoS One 2021;16(12):e0260783.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8651103",
+      "basis": "Touchscreen tapping tasks differ in target distance, cueing and duration; in 14 healthy people, alternate side tapping with the index finger between targets 20 cm apart and tapping with two fingers 2.5 cm apart gave different speed, rhythm and accuracy, and a visual cue changed them too. One set-up should be kept for comparisons."
+    },
+    "SISTI2017_SPIRAL": {
+      "cite": "Sisti JA, Christophe B, Seville AR, et al. Computerized spiral analysis using the iPad. J Neurosci Methods 2017;275:50–4.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5308231",
+      "basis": "Archimedean spirals drawn on an iPad with a finger or a stylus; speed, the presence, frequency and size of tremor and other indices computed from the drawing."
+    },
+    "ZIFCHOCK_ASA": {
+      "cite": "Isaias IU, Volkmann J, Marzegan A, et al. The influence of dopaminergic striatal innervation on upper limb locomotor synergies. PLoS One 2012;7:e51464 (arm swing asymmetry after Zifchock 2008).",
+      "url": "https://opus.bibliothek.uni-wuerzburg.de/files/13397/Isaias_Influence_PLoS_One_2012.pdf",
+      "basis": "Arm swing asymmetry ASA = (45° − arctan(left/right)) × 100 / 90°, as an absolute value: 0 % when both arms swing alike."
+    },
+    "OSPINA2018_KINECT": {
+      "cite": "Muñoz Ospina B, Valderrama Chaparro JA, Arango Paredes JD, et al. Objective arm swing analysis in early-stage Parkinson’s disease using an RGB-D camera (Kinect). J Parkinsons Dis 2018;8:563–70.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6218143",
+      "basis": "Arm swing differences between people with early Parkinson’s disease and others were found up to age 66 but not over 67: arm swing should be compared by age, and comparisons over about 67 may not be valid."
+    }
+  },
+  "cutoffs": [
+    {"id": "tug.steadi", "measure": "tug_s", "op": ">=", "value": 12.0, "framework": "STEADI", "meaning": "fall_risk", "sources": ["STEADI_TUG"]},
+    {"id": "tug.wfg", "measure": "tug_s", "op": ">", "value": 15.0, "framework": "WFG", "meaning": "gait_balance_impairment", "sources": ["WFG2022", "WST887"]},
+    {"id": "tug.ewgsop2", "measure": "tug_s", "op": ">=", "value": 20.0, "framework": "EWGSOP2", "meaning": "low_physical_performance", "sources": ["EWGSOP2"]},
+    {"id": "gait.wfg", "measure": "gait_speed_mps", "op": "<", "value": 0.8, "framework": "WFG", "meaning": "gait_balance_impairment", "sources": ["WFG2022", "WST887"]},
+    {"id": "gait.ewgsop2", "measure": "gait_speed_mps", "op": "<=", "value": 0.8, "framework": "EWGSOP2", "meaning": "low_physical_performance", "sources": ["EWGSOP2"]},
+    {"id": "gait.awgs", "measure": "gait_speed_mps", "op": "<", "value": 1.0, "framework": "AWGS", "meaning": "low_physical_performance", "sources": ["AWGS2019", "WST888"], "note": "AWGS 2019 and WS/T 888 specify a 6 m course; MoveWell's walk is 4 m."},
+    {"id": "chair5.awgs", "measure": "chair5_s", "op": ">=", "value": 12.0, "framework": "AWGS", "meaning": "low_physical_performance", "sources": ["AWGS2019"]},
+    {"id": "chair5.icope", "measure": "chair5_s", "op": ">", "value": 14.0, "framework": "ICOPE", "meaning": "locomotion_screen_positive", "sources": ["ICOPE"]},
+    {"id": "chair5.ewgsop2", "measure": "chair5_s", "op": ">", "value": 15.0, "framework": "EWGSOP2", "meaning": "low_muscle_strength", "sources": ["EWGSOP2"]},
+    {"id": "tandem.steadi", "measure": "tandem_hold_s", "op": "<", "value": 10.0, "framework": "STEADI", "meaning": "fall_risk", "sources": ["STEADI_4STAGE"]},
+    {"id": "sppb.ewgsop2", "measure": "sppb_points", "op": "<=", "value": 8, "framework": "EWGSOP2", "meaning": "low_physical_performance", "sources": ["EWGSOP2"]},
+    {"id": "sppb.awgs", "measure": "sppb_points", "op": "<=", "value": 9, "framework": "AWGS", "meaning": "low_physical_performance", "sources": ["AWGS2019"]},
+    {"id": "grip.awgs.male", "measure": "grip_kg", "sex": "male", "op": "<", "value": 28.0, "framework": "AWGS", "meaning": "low_muscle_strength", "sources": ["AWGS2019", "WST888"]},
+    {"id": "grip.awgs.female", "measure": "grip_kg", "sex": "female", "op": "<", "value": 18.0, "framework": "AWGS", "meaning": "low_muscle_strength", "sources": ["AWGS2019", "WST888"]},
+    {"id": "grip.ewgsop2.male", "measure": "grip_kg", "sex": "male", "op": "<", "value": 27.0, "framework": "EWGSOP2", "meaning": "low_muscle_strength", "sources": ["EWGSOP2"]},
+    {"id": "grip.ewgsop2.female", "measure": "grip_kg", "sex": "female", "op": "<", "value": 16.0, "framework": "EWGSOP2", "meaning": "low_muscle_strength", "sources": ["EWGSOP2"]},
+    {"id": "calf.awgs.male", "measure": "calf_cm", "sex": "male", "op": "<", "value": 34.0, "framework": "AWGS", "meaning": "case_finding_positive", "sources": ["AWGS2019", "WST888"]},
+    {"id": "calf.awgs.female", "measure": "calf_cm", "sex": "female", "op": "<", "value": 33.0, "framework": "AWGS", "meaning": "case_finding_positive", "sources": ["AWGS2019", "WST888"]},
+    {"id": "sarcf", "measure": "sarcf_points", "op": ">=", "value": 4, "framework": "SARC-F", "meaning": "case_finding_positive", "sources": ["SARCF", "EWGSOP2", "AWGS2019"]},
+    {"id": "sarccalf", "measure": "sarccalf_points", "op": ">=", "value": 11, "framework": "AWGS", "meaning": "case_finding_positive", "sources": ["AWGS2019"]},
+    {"id": "grip.awgs2025.male", "measure": "grip_kg", "sex": "male", "age_min": 65, "op": "<", "value": 28.0, "framework": "AWGS 2025", "meaning": "possible_sarcopenia", "sources": ["AWGS2025", "BI2026_AWGS"]},
+    {"id": "grip.awgs2025.female", "measure": "grip_kg", "sex": "female", "age_min": 65, "op": "<", "value": 18.0, "framework": "AWGS 2025", "meaning": "possible_sarcopenia", "sources": ["AWGS2025", "BI2026_AWGS"]},
+    {"id": "grip.awgs2025.mid.male", "measure": "grip_kg", "sex": "male", "age_min": 50, "age_max": 64, "op": "<", "value": 34.0, "framework": "AWGS 2025", "meaning": "possible_sarcopenia", "sources": ["AWGS2025", "BI2026_AWGS"]},
+    {"id": "grip.awgs2025.mid.female", "measure": "grip_kg", "sex": "female", "age_min": 50, "age_max": 64, "op": "<", "value": 20.0, "framework": "AWGS 2025", "meaning": "possible_sarcopenia", "sources": ["AWGS2025", "BI2026_AWGS"]},
+    {"id": "gait.awgs2025", "measure": "gait_speed_mps", "age_min": 65, "op": "<", "value": 1.0, "framework": "AWGS 2025", "meaning": "low_physical_performance", "sources": ["AWGS2025", "BI2026_AWGS"], "note": "An outcome in AWGS 2025, not part of the diagnosis. AWGS uses a 6 m course; MoveWell's walk is 4 m."},
+    {"id": "gait.awgs2025.mid", "measure": "gait_speed_mps", "age_min": 50, "age_max": 64, "op": "<", "value": 1.2, "framework": "AWGS 2025", "meaning": "low_physical_performance", "sources": ["AWGS2025", "BI2026_AWGS"], "note": "An outcome in AWGS 2025, not part of the diagnosis. AWGS uses a 6 m course; MoveWell's walk is 4 m."},
+    {"id": "chair5.awgs2025", "measure": "chair5_s", "age_min": 65, "op": ">=", "value": 12.0, "framework": "AWGS 2025", "meaning": "low_physical_performance", "sources": ["AWGS2025", "BI2026_AWGS"], "note": "An outcome in AWGS 2025, not part of the diagnosis."},
+    {"id": "chair5.awgs2025.mid", "measure": "chair5_s", "age_min": 50, "age_max": 64, "op": ">=", "value": 10.0, "framework": "AWGS 2025", "meaning": "low_physical_performance", "sources": ["AWGS2025", "BI2026_AWGS"], "note": "An outcome in AWGS 2025, not part of the diagnosis."},
+    {"id": "sppb.awgs2025", "measure": "sppb_points", "age_min": 65, "op": "<=", "value": 9, "framework": "AWGS 2025", "meaning": "low_physical_performance", "sources": ["AWGS2025", "BI2026_AWGS"], "note": "An outcome in AWGS 2025, not part of the diagnosis."},
+    {"id": "frail.frail", "measure": "frail_points", "op": ">=", "value": 3, "framework": "FRAIL", "meaning": "frail", "sources": ["FRAIL", "WST887", "WST888"]},
+    {"id": "frail.prefrail", "measure": "frail_points", "op": ">=", "value": 1, "framework": "FRAIL", "meaning": "prefrail", "sources": ["FRAIL", "WST888"]},
+    {"id": "chair30.sft_risk", "measure": "chair30_count", "op": "<", "value": 8, "framework": "SFT", "meaning": "risk_loss_independence", "sources": ["SFT_RISK"]},
+    {"id": "armcurl.sft_risk", "measure": "arm_curl_count", "op": "<", "value": 11, "framework": "SFT", "meaning": "risk_loss_independence", "sources": ["SFT_RISK"]},
+    {"id": "sts5power.male", "measure": "sts5_rel_power_wkg", "sex": "male", "op": "<=", "value": 2.5, "framework": "STS power", "meaning": "low_muscle_power", "sources": ["BALTASAR2021", "ALCAZAR2018"]},
+    {"id": "sts5power.female", "measure": "sts5_rel_power_wkg", "sex": "female", "op": "<=", "value": 1.9, "framework": "STS power", "meaning": "low_muscle_power", "sources": ["BALTASAR2021", "ALCAZAR2018"]},
+    {"id": "sts30power.male", "measure": "sts30_rel_power_wkg", "sex": "male", "op": "<", "value": 2.6, "framework": "STS power", "meaning": "low_muscle_power", "sources": ["ALCAZAR2021", "ALCAZAR2020"]},
+    {"id": "sts30power.female", "measure": "sts30_rel_power_wkg", "sex": "female", "op": "<", "value": 2.1, "framework": "STS power", "meaning": "low_muscle_power", "sources": ["ALCAZAR2021", "ALCAZAR2020"]}
+  ],
+  "sppb": {
+    "sources": ["SPPB"],
+    "gait4m_points": [
+      {"op": "<", "value": 4.82, "points": 4},
+      {"op": "<=", "value": 6.20, "points": 3},
+      {"op": "<=", "value": 8.70, "points": 2},
+      {"op": "any", "value": 0, "points": 1}
+    ],
+    "chair5_points": [
+      {"op": "<", "value": 11.20, "points": 4},
+      {"op": "<", "value": 13.70, "points": 3},
+      {"op": "<", "value": 16.70, "points": 2},
+      {"op": "<=", "value": 60.0, "points": 1}
+    ],
+    "tandem_points": [
+      {"min_s": 10.0, "points": 2},
+      {"min_s": 3.0, "points": 1}
+    ],
+    "categories_wst888": [
+      {"min": 10, "label": "good"},
+      {"min": 7, "label": "moderate"},
+      {"min": 0, "label": "poor"}
+    ]
+  },
+  "norms": {
+    "tug_mean_s": {
+      "source": "BOHANNON2006_TUG",
+      "rows": [
+        {"age_min": 60, "age_max": 69, "mean": 8.1, "ci_low": 7.1, "ci_high": 9.0},
+        {"age_min": 70, "age_max": 79, "mean": 9.2, "ci_low": 8.2, "ci_high": 10.2},
+        {"age_min": 80, "age_max": 99, "mean": 11.3, "ci_low": 10.0, "ci_high": 12.7}
+      ]
+    },
+    "gait_speed_mean_mps": {
+      "source": "BOHANNON2011_GAIT",
+      "rows": [
+        {"age_min": 60, "age_max": 69, "male": 1.34, "female": 1.24},
+        {"age_min": 70, "age_max": 79, "male": 1.26, "female": 1.13},
+        {"age_min": 80, "age_max": 99, "male": 0.97, "female": 0.94}
+      ]
+    },
+    "chair30_below_average": {
+      "source": "STEADI_30CST",
+      "_note": "A score below these numbers is below average for age and sex.",
+      "rows": [
+        {"age_min": 60, "age_max": 64, "male": 14, "female": 12},
+        {"age_min": 65, "age_max": 69, "male": 12, "female": 11},
+        {"age_min": 70, "age_max": 74, "male": 12, "female": 10},
+        {"age_min": 75, "age_max": 79, "male": 11, "female": 10},
+        {"age_min": 80, "age_max": 84, "male": 10, "female": 9},
+        {"age_min": 85, "age_max": 89, "male": 8, "female": 8},
+        {"age_min": 90, "age_max": 94, "male": 7, "female": 4}
+      ]
+    }
+  },
+  "fitness_norms": {
+    "_note": "Age- and sex-specific reference ranges for Senior Fitness Test items: where a score lies in its age group (below, within or above the middle 50 %). These are norms, not cut-offs: 'below average' says nothing about disease. 'preferred' names the set used first for each StandardsRegion; every set is listed in the report.",
+    "preferred": {
+      "asia": "CN_URBAN",
+      "international": "SFT_US"
+    },
+    "measures": {
+      "arm_curl_count": {
+        "unit": "reps",
+        "higher_is_better": true,
+        "sets": {
+          "SFT_US": {
+            "source": "SFT_NORMS",
+            "population": "US community-residing adults aged 60-94 (Rikli & Jones 1999)",
+            "rows": [
+              {"age_min": 60, "age_max": 64, "male": {"p25": 16.0, "p75": 22.0}, "female": {"p25": 13.0, "p75": 19.0}},
+              {"age_min": 65, "age_max": 69, "male": {"p25": 15.0, "p75": 21.0}, "female": {"p25": 12.0, "p75": 18.0}},
+              {"age_min": 70, "age_max": 74, "male": {"p25": 14.0, "p75": 21.0}, "female": {"p25": 12.0, "p75": 17.0}},
+              {"age_min": 75, "age_max": 79, "male": {"p25": 13.0, "p75": 19.0}, "female": {"p25": 11.0, "p75": 17.0}},
+              {"age_min": 80, "age_max": 84, "male": {"p25": 13.0, "p75": 19.0}, "female": {"p25": 10.0, "p75": 16.0}},
+              {"age_min": 85, "age_max": 89, "male": {"p25": 11.0, "p75": 17.0}, "female": {"p25": 10.0, "p75": 15.0}},
+              {"age_min": 90, "age_max": 94, "male": {"p25": 10.0, "p75": 14.0}, "female": {"p25": 8.0, "p75": 13.0}}
+            ]
+          },
+          "CN_URBAN": {
+            "source": "ZHAO2021",
+            "population": "Community-dwelling adults aged 60-98 in urban Nanjing, China (Zhao et al. 2021)",
+            "rows": [
+              {"age_min": 60, "age_max": 64, "male": {"p10": 17, "p25": 20, "p50": 22.5, "p75": 26, "p90": 29}, "female": {"p10": 16, "p25": 18, "p50": 20, "p75": 23, "p90": 26}},
+              {"age_min": 65, "age_max": 69, "male": {"p10": 11, "p25": 14, "p50": 18, "p75": 23, "p90": 26}, "female": {"p10": 9, "p25": 13, "p50": 17, "p75": 21, "p90": 24}},
+              {"age_min": 70, "age_max": 74, "male": {"p10": 8, "p25": 12, "p50": 17, "p75": 21, "p90": 26}, "female": {"p10": 9, "p25": 12, "p50": 16, "p75": 20, "p90": 22}},
+              {"age_min": 75, "age_max": 79, "male": {"p10": 8, "p25": 12, "p50": 15, "p75": 20, "p90": 23}, "female": {"p10": 8, "p25": 11, "p50": 15, "p75": 18, "p90": 21}},
+              {"age_min": 80, "age_max": 84, "male": {"p10": 7, "p25": 10, "p50": 13, "p75": 17, "p90": 19}, "female": {"p10": 6, "p25": 10, "p50": 14, "p75": 17, "p90": 19}},
+              {"age_min": 85, "age_max": 98, "male": {"p10": 7, "p25": 10, "p50": 13, "p75": 16, "p90": 18}, "female": {"p10": 7, "p25": 10, "p50": 13, "p75": 16, "p90": 19}}
+            ]
+          }
+        }
+      },
+      "step2min_count": {
+        "unit": "steps",
+        "higher_is_better": true,
+        "sets": {
+          "SFT_US": {
+            "source": "SFT_NORMS",
+            "population": "US community-residing adults aged 60-94 (Rikli & Jones 1999)",
+            "rows": [
+              {"age_min": 60, "age_max": 64, "male": {"p25": 87.0, "p75": 115.0}, "female": {"p25": 75.0, "p75": 107.0}},
+              {"age_min": 65, "age_max": 69, "male": {"p25": 86.0, "p75": 116.0}, "female": {"p25": 73.0, "p75": 107.0}},
+              {"age_min": 70, "age_max": 74, "male": {"p25": 80.0, "p75": 110.0}, "female": {"p25": 68.0, "p75": 101.0}},
+              {"age_min": 75, "age_max": 79, "male": {"p25": 73.0, "p75": 109.0}, "female": {"p25": 68.0, "p75": 100.0}},
+              {"age_min": 80, "age_max": 84, "male": {"p25": 71.0, "p75": 103.0}, "female": {"p25": 60.0, "p75": 90.0}},
+              {"age_min": 85, "age_max": 89, "male": {"p25": 59.0, "p75": 91.0}, "female": {"p25": 55.0, "p75": 85.0}},
+              {"age_min": 90, "age_max": 94, "male": {"p25": 52.0, "p75": 86.0}, "female": {"p25": 44.0, "p75": 72.0}}
+            ]
+          },
+          "CN_URBAN": {
+            "source": "ZHAO2021",
+            "population": "Community-dwelling adults aged 60-98 in urban Nanjing, China (Zhao et al. 2021)",
+            "rows": [
+              {"age_min": 60, "age_max": 64, "male": {"p10": 77, "p25": 88, "p50": 96, "p75": 106, "p90": 116}, "female": {"p10": 83, "p25": 96, "p50": 106, "p75": 115, "p90": 124}},
+              {"age_min": 65, "age_max": 69, "male": {"p10": 69, "p25": 84, "p50": 98, "p75": 110, "p90": 118}, "female": {"p10": 65, "p25": 81, "p50": 96, "p75": 108, "p90": 116}},
+              {"age_min": 70, "age_max": 74, "male": {"p10": 68, "p25": 82, "p50": 93, "p75": 106, "p90": 115}, "female": {"p10": 64, "p25": 80, "p50": 94, "p75": 106, "p90": 116}},
+              {"age_min": 75, "age_max": 79, "male": {"p10": 64, "p25": 74, "p50": 89, "p75": 101, "p90": 114}, "female": {"p10": 59, "p25": 70, "p50": 85, "p75": 99, "p90": 110}},
+              {"age_min": 80, "age_max": 84, "male": {"p10": 48, "p25": 65, "p50": 78, "p75": 90, "p90": 102}, "female": {"p10": 49, "p25": 60, "p50": 78, "p75": 93, "p90": 104}},
+              {"age_min": 85, "age_max": 98, "male": {"p10": 62, "p25": 64, "p50": 77, "p75": 86, "p90": 104}, "female": {"p10": 40, "p25": 54, "p50": 65, "p75": 77, "p90": 96}}
+            ]
+          }
+        }
+      },
+      "sit_reach_cm": {
+        "unit": "cm",
+        "higher_is_better": true,
+        "sets": {
+          "SFT_US": {
+            "source": "SFT_NORMS",
+            "population": "US community-residing adults aged 60-94 (Rikli & Jones 1999)",
+            "_note": "Published in inches; converted to cm (x 2.54, 2 decimals).",
+            "rows": [
+              {"age_min": 60, "age_max": 64, "male": {"p25": -6.35, "p75": 10.16}, "female": {"p25": -1.27, "p75": 12.7}},
+              {"age_min": 65, "age_max": 69, "male": {"p25": -7.62, "p75": 7.62}, "female": {"p25": -1.27, "p75": 11.43}},
+              {"age_min": 70, "age_max": 74, "male": {"p25": -8.89, "p75": 6.35}, "female": {"p25": -2.54, "p75": 10.16}},
+              {"age_min": 75, "age_max": 79, "male": {"p25": -10.16, "p75": 5.08}, "female": {"p25": -3.81, "p75": 8.89}},
+              {"age_min": 80, "age_max": 84, "male": {"p25": -13.97, "p75": 3.81}, "female": {"p25": -5.08, "p75": 7.62}},
+              {"age_min": 85, "age_max": 89, "male": {"p25": -13.97, "p75": 1.27}, "female": {"p25": -6.35, "p75": 6.35}},
+              {"age_min": 90, "age_max": 94, "male": {"p25": -16.51, "p75": -1.27}, "female": {"p25": -11.43, "p75": 2.54}}
+            ]
+          },
+          "CN_URBAN": {
+            "source": "ZHAO2021",
+            "population": "Community-dwelling adults aged 60-98 in urban Nanjing, China (Zhao et al. 2021)",
+            "rows": [
+              {"age_min": 60, "age_max": 64, "male": {"p10": -14.0, "p25": -7.0, "p50": 1.0, "p75": 6.0, "p90": 11.4}, "female": {"p10": -6.0, "p25": 0.73, "p50": 6.0, "p75": 11.0, "p90": 18.0}},
+              {"age_min": 65, "age_max": 69, "male": {"p10": -16.9, "p25": -8.0, "p50": 1.0, "p75": 6.0, "p90": 12.0}, "female": {"p10": -5.0, "p25": 0.0, "p50": 6.0, "p75": 12.0, "p90": 18.0}},
+              {"age_min": 70, "age_max": 74, "male": {"p10": -19.0, "p25": -10.0, "p50": -1.0, "p75": 7.0, "p90": 13.0}, "female": {"p10": -6.9, "p25": 0.0, "p50": 4.8, "p75": 10.0, "p90": 16.7}},
+              {"age_min": 75, "age_max": 79, "male": {"p10": -20.0, "p25": -11.8, "p50": 0.0, "p75": 4.0, "p90": 9.7}, "female": {"p10": -13.5, "p25": -2.6, "p50": 3.0, "p75": 8.0, "p90": 14.5}},
+              {"age_min": 80, "age_max": 84, "male": {"p10": -24.7, "p25": -17.0, "p50": -8.0, "p75": 2.0, "p90": 6.4}, "female": {"p10": -13.8, "p25": -5.0, "p50": 1.0, "p75": 5.5, "p90": 11.0}},
+              {"age_min": 85, "age_max": 98, "male": {"p10": -31.6, "p25": -21.8, "p50": -10.5, "p75": -2.3, "p90": 0.9}, "female": {"p10": -15.0, "p25": -7.3, "p50": -2.0, "p75": 4.0, "p90": 8.0}}
+            ]
+          }
+        }
+      },
+      "back_scratch_cm": {
+        "unit": "cm",
+        "higher_is_better": true,
+        "sets": {
+          "SFT_US": {
+            "source": "SFT_NORMS",
+            "population": "US community-residing adults aged 60-94 (Rikli & Jones 1999)",
+            "_note": "Published in inches (normal ranges as reproduced by Jones & Rikli 2002, J Active Aging); converted to cm (x 2.54, 2 decimals).",
+            "rows": [
+              {"age_min": 60, "age_max": 64, "male": {"p25": -16.51, "p75": 0.0}, "female": {"p25": -7.62, "p75": 3.81}},
+              {"age_min": 65, "age_max": 69, "male": {"p25": -19.05, "p75": -2.54}, "female": {"p25": -8.89, "p75": 3.81}},
+              {"age_min": 70, "age_max": 74, "male": {"p25": -20.32, "p75": -2.54}, "female": {"p25": -10.16, "p75": 2.54}},
+              {"age_min": 75, "age_max": 79, "male": {"p25": -22.86, "p75": -5.08}, "female": {"p25": -12.7, "p75": 1.27}},
+              {"age_min": 80, "age_max": 84, "male": {"p25": -24.13, "p75": -5.08}, "female": {"p25": -13.97, "p75": 0.0}},
+              {"age_min": 85, "age_max": 89, "male": {"p25": -25.4, "p75": -7.62}, "female": {"p25": -17.78, "p75": -2.54}},
+              {"age_min": 90, "age_max": 94, "male": {"p25": -26.67, "p75": -10.16}, "female": {"p25": -20.32, "p75": -2.54}}
+            ]
+          },
+          "CN_URBAN": {
+            "source": "ZHAO2021",
+            "population": "Community-dwelling adults aged 60-98 in urban Nanjing, China (Zhao et al. 2021)",
+            "_note": "The oldest group is published as 85 and over.",
+            "rows": [
+              {"age_min": 60, "age_max": 64, "male": {"p10": -27.3, "p25": -19.0, "p50": -12.0, "p75": -3.0, "p90": 3.7}, "female": {"p10": -19.0, "p25": -12.0, "p50": 0.5, "p75": 4.0, "p90": 7.0}},
+              {"age_min": 65, "age_max": 69, "male": {"p10": -27.0, "p25": -19.7, "p50": -10.0, "p75": 0.0, "p90": 5.0}, "female": {"p10": -22.0, "p25": -13.0, "p50": -4.0, "p75": 2.0, "p90": 6.0}},
+              {"age_min": 70, "age_max": 74, "male": {"p10": -30.0, "p25": -23.0, "p50": -11.0, "p75": -3.0, "p90": 2.3}, "female": {"p10": -24.0, "p25": -16.0, "p50": -7.0, "p75": 2.0, "p90": 6.0}},
+              {"age_min": 75, "age_max": 79, "male": {"p10": -31.9, "p25": -24.0, "p50": -15.0, "p75": -4.0, "p90": 3.0}, "female": {"p10": -26.9, "p25": -16.9, "p50": -9.0, "p75": 2.0, "p90": 5.1}},
+              {"age_min": 80, "age_max": 84, "male": {"p10": -34.0, "p25": -24.0, "p50": -14.0, "p75": -4.0, "p90": 4.0}, "female": {"p10": -27.0, "p25": -18.0, "p50": -9.0, "p75": 0.5, "p90": 3.0}},
+              {"age_min": 85, "age_max": 98, "male": {"p10": -42.2, "p25": -32.4, "p50": -25.0, "p75": -14.6, "p90": -7.6}, "female": {"p10": -35.0, "p25": -21.0, "p50": -11.0, "p75": -2.0, "p90": 3.4}}
+            ]
+          }
+        }
+      },
+      "chair30_count": {
+        "unit": "stands",
+        "higher_is_better": true,
+        "sets": {
+          "SFT_US": {
+            "source": "SFT_NORMS",
+            "population": "US community-residing adults aged 60-94 (Rikli & Jones 1999)",
+            "_note": "Normal ranges as reproduced by Jones & Rikli (2002, J Active Aging); the lower bounds are the CDC STEADI below-average table.",
+            "rows": [
+              {"age_min": 60, "age_max": 64, "male": {"p25": 14.0, "p75": 19.0}, "female": {"p25": 12.0, "p75": 17.0}},
+              {"age_min": 65, "age_max": 69, "male": {"p25": 12.0, "p75": 18.0}, "female": {"p25": 11.0, "p75": 16.0}},
+              {"age_min": 70, "age_max": 74, "male": {"p25": 12.0, "p75": 17.0}, "female": {"p25": 10.0, "p75": 15.0}},
+              {"age_min": 75, "age_max": 79, "male": {"p25": 11.0, "p75": 17.0}, "female": {"p25": 10.0, "p75": 15.0}},
+              {"age_min": 80, "age_max": 84, "male": {"p25": 10.0, "p75": 15.0}, "female": {"p25": 9.0, "p75": 14.0}},
+              {"age_min": 85, "age_max": 89, "male": {"p25": 8.0, "p75": 14.0}, "female": {"p25": 8.0, "p75": 13.0}},
+              {"age_min": 90, "age_max": 94, "male": {"p25": 7.0, "p75": 12.0}, "female": {"p25": 4.0, "p75": 11.0}}
+            ]
+          },
+          "CN_URBAN": {
+            "source": "ZHAO2021",
+            "population": "Community-dwelling adults aged 60-98 in urban Nanjing, China (Zhao et al. 2021)",
+            "rows": [
+              {"age_min": 60, "age_max": 64, "male": {"p10": 13, "p25": 14, "p50": 17, "p75": 19, "p90": 23}, "female": {"p10": 12, "p25": 15, "p50": 17, "p75": 20, "p90": 21}},
+              {"age_min": 65, "age_max": 69, "male": {"p10": 12, "p25": 13, "p50": 16, "p75": 20, "p90": 24}, "female": {"p10": 11, "p25": 13, "p50": 16, "p75": 19, "p90": 22}},
+              {"age_min": 70, "age_max": 74, "male": {"p10": 10, "p25": 13, "p50": 15, "p75": 18, "p90": 21}, "female": {"p10": 11, "p25": 13, "p50": 15, "p75": 18, "p90": 21}},
+              {"age_min": 75, "age_max": 79, "male": {"p10": 10, "p25": 12, "p50": 14, "p75": 17, "p90": 20}, "female": {"p10": 8, "p25": 11, "p50": 14, "p75": 16, "p90": 20}},
+              {"age_min": 80, "age_max": 84, "male": {"p10": 9, "p25": 11, "p50": 12, "p75": 15, "p90": 17}, "female": {"p10": 8, "p25": 10, "p50": 13, "p75": 15, "p90": 17}},
+              {"age_min": 85, "age_max": 98, "male": {"p10": 7, "p25": 8, "p50": 12, "p75": 14, "p90": 16}, "female": {"p10": 7, "p25": 8, "p50": 12, "p75": 14, "p90": 17}}
+            ]
+          }
+        }
+      }
+    }
+  },
+  "change": {
+    "tug_s": {"mdc": 2.3, "source": "CLSA_MDC", "kind": "mdc90"},
+    "gait_speed_mps": {"small": 0.05, "substantial": 0.10, "source": "PERERA2006", "kind": "meaningful", "mdc": 0.2, "mdc_source": "CLSA_MDC"},
+    "chair5_s": {"mdc": 5.2, "source": "CLSA_MDC", "kind": "mdc90"},
+    "chair30_count": {"mdc": 2.5, "source": "GILL2022_30CST", "kind": "mdc_individual"},
+    "sppb_points": {"small": 0.5, "substantial": 1.0, "source": "PERERA2006", "kind": "meaningful"},
+    "sts30_rel_power_wkg": {"kind": "mcid_by_sex", "mcid_male": 0.42, "mcid_female": 0.33, "source": "ALCAZAR2021"}
+  },
+  "codes": {
+    "tug_s": {"system": "http://loinc.org", "code": "89423-8", "display": "Time to rise from chair, walk 10 feet and back, and return to sitting [TUG]", "unit": "s"},
+    "chair30_count": {"system": "http://loinc.org", "code": "66247-8", "display": "Sit to stand frequency in 30 seconds", "unit": "/30.s"},
+    "chair30_arms_count": {"system": "http://loinc.org", "code": "93125-3", "display": "Modified 30 seconds Sit to stand --with use of upper extremities", "unit": "/30.s"},
+    "gait4m_time_s": {"system": "http://loinc.org", "code": "66255-1", "display": "Time for 3 or 4 meters", "unit": "s"},
+    "gait_speed_mps": {"system": "https://movewell.example/codes", "code": "gait-speed-4m-usual", "display": "Usual gait speed, 4 m course", "unit": "m/s"},
+    "chair5_s": {"system": "https://movewell.example/codes", "code": "chair-stand-5x-time", "display": "Time to complete five chair stands", "unit": "s"},
+    "balance_points": {"system": "https://movewell.example/codes", "code": "sppb-balance", "display": "SPPB standing balance score", "unit": "{score}"},
+    "sppb_points": {"system": "https://movewell.example/codes", "code": "sppb-total", "display": "Short Physical Performance Battery total score", "unit": "{score}"},
+    "tandem_hold_s": {"system": "https://movewell.example/codes", "code": "tandem-stance-hold", "display": "Tandem stance hold time", "unit": "s"},
+    "single_leg_hold_s": {"system": "https://movewell.example/codes", "code": "single-leg-stance-hold", "display": "Single-leg stance hold time", "unit": "s"},
+    "frail_points": {"system": "https://movewell.example/codes", "code": "frail-scale", "display": "FRAIL scale score", "unit": "{score}"},
+    "sarcf_points": {"system": "https://movewell.example/codes", "code": "sarc-f", "display": "SARC-F score", "unit": "{score}"},
+    "arm_curl_count": {"system": "https://movewell.example/codes", "code": "sft-arm-curl-30s", "display": "30-second arm curl, repetitions (Senior Fitness Test)", "unit": "/30.s"},
+    "step2min_count": {"system": "https://movewell.example/codes", "code": "sft-step-2min", "display": "2-minute step test, right-knee raises (Senior Fitness Test)", "unit": "/2.min"},
+    "sit_reach_cm": {"system": "https://movewell.example/codes", "code": "sft-chair-sit-reach", "display": "Chair sit-and-reach, fingertip to toe distance (Senior Fitness Test)", "unit": "cm"},
+    "back_scratch_cm": {"system": "https://movewell.example/codes", "code": "sft-back-scratch", "display": "Back scratch, overlap (+) or gap (-) of the middle fingertips (Senior Fitness Test)", "unit": "cm"},
+    "tug_dual_s": {"system": "https://movewell.example/codes", "code": "tug-dual-task-animals", "display": "Timed Up and Go while naming animals (dual task)", "unit": "s"},
+    "tug_dual_cost_pct": {"system": "https://movewell.example/codes", "code": "tug-dual-task-cost", "display": "Dual-task cost of the Timed Up and Go (relative time difference)", "unit": "%"},
+    "tug_dual_animals": {"system": "https://movewell.example/codes", "code": "tug-dual-task-animals-named", "display": "Different animals named during the dual-task Timed Up and Go", "unit": "{count}"},
+    "turn180_right_steps": {"system": "https://movewell.example/codes", "code": "turn180-right-steps", "display": "Steps to turn 180 degrees on the spot, to the right", "unit": "{steps}"},
+    "turn180_left_steps": {"system": "https://movewell.example/codes", "code": "turn180-left-steps", "display": "Steps to turn 180 degrees on the spot, to the left", "unit": "{steps}"},
+    "turn180_right_s": {"system": "https://movewell.example/codes", "code": "turn180-right-time", "display": "Time to turn 180 degrees on the spot, to the right", "unit": "s"},
+    "turn180_left_s": {"system": "https://movewell.example/codes", "code": "turn180-left-time", "display": "Time to turn 180 degrees on the spot, to the left", "unit": "s"},
+    "single_leg_right_hold_s": {"system": "https://movewell.example/codes", "code": "single-leg-stance-hold-right", "display": "Single-leg stance hold time, standing on the right leg", "unit": "s"},
+    "single_leg_left_hold_s": {"system": "https://movewell.example/codes", "code": "single-leg-stance-hold-left", "display": "Single-leg stance hold time, standing on the left leg", "unit": "s"},
+    "sts5_rel_power_wkg": {"system": "https://movewell.example/codes", "code": "sts5-relative-power", "display": "Relative sit-to-stand muscle power from five chair stands (Alcazar equation)", "unit": "W/kg"},
+    "sts30_rel_power_wkg": {"system": "https://movewell.example/codes", "code": "sts30-relative-power", "display": "Relative sit-to-stand muscle power from the 30-second chair stand (Alcazar equation)", "unit": "W/kg"},
+    "tandem_walk_correct_steps": {"system": "https://movewell.example/codes", "code": "tandem-walk-correct-steps", "display": "Correct heel-to-toe steps out of 10, eyes open (tandem walking)", "unit": "{steps}"},
+    "toe_walk_steps": {"system": "https://movewell.example/codes", "code": "toe-walk-steps", "display": "Steps on the toes before a heel came down (out of 10)", "unit": "{steps}"},
+    "heel_walk_steps": {"system": "https://movewell.example/codes", "code": "heel-walk-steps", "display": "Steps on the heels before a forefoot came down (out of 10)", "unit": "{steps}"},
+    "screen_taps_right_30s": {"system": "https://movewell.example/codes", "code": "two-target-taps-right-30s", "display": "Two-target touchscreen taps in 30 seconds, right index finger", "unit": "{count}"},
+    "screen_taps_left_30s": {"system": "https://movewell.example/codes", "code": "two-target-taps-left-30s", "display": "Two-target touchscreen taps in 30 seconds, left index finger", "unit": "{count}"}
+  }
+}

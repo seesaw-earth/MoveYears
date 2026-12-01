@@ -1,0 +1,325 @@
+{
+  "contentHash": "sha256:bd661a46f3d372cf4bbc7464dd586d255758906bce44c26377861e69fe71e00c",
+  "definition": {
+    "acquisition": {
+      "cue": {
+        "kind": "proxy",
+        "source": "speechStarted"
+      },
+      "geometry": "freezePerAttempt",
+      "preserveRawEvents": true,
+      "timeDomain": "touchHostUptime",
+      "window": {
+        "inclusion": "touchDownClosed",
+        "lengthMs": 30000
+      }
+    },
+    "compatibility": {
+      "acquisition": "conditionallyComparable",
+      "longitudinal": "conditionallyComparable",
+      "measurement": "equivalent",
+      "notes": "Compare on the same phone model and screen area; millimetres are approximate (a fixed points-to-millimetre factor, VALIDATION.md). Equivalent to the app's existing TouchMeasures v1 on the same touches.",
+      "scoring": "notApplicable"
+    },
+    "dependencies": [
+      {
+        "contentHash": "sha256:9ce4f28100069ade18315e272765cd6dc0842e53e1088ef46899a8e4678e433e",
+        "ref": "movewell.platform.safety@1.0.0"
+      },
+      {
+        "contentHash": "sha256:dec63ab164051a7ade457829ccfd24abaf6b01bf442e306b01d62bd79a0b583f",
+        "ref": "screenTap.workflow@0.1.0"
+      },
+      {
+        "contentHash": "sha256:67e743c51effbecf3a03f0f48bd6e165df980a6e180a752b10dd5806d198bc99",
+        "ref": "touch.completeTimingWindow@1.0.0"
+      },
+      {
+        "contentHash": "sha256:20530483b218b9aa30012742e620aafd0ef8851f076a7b8d8dfc195aa0c30f2e",
+        "ref": "touch.geometryConsistency@1.0.0"
+      },
+      {
+        "contentHash": "sha256:edf9695550f0042ab10601fb542078c0183fefcddbd54769e5826878af417a44",
+        "ref": "touch.tapMetrics@1.0.0"
+      }
+    ],
+    "execution": {
+      "attemptLimitPerTrial": 3,
+      "interruptionPolicy": "invalidateCurrentAttempt",
+      "modes": [
+        "selfDirectedSeated",
+        "researchReplay"
+      ],
+      "nominalDurationMs": 30000,
+      "requiredCapabilities": [
+        "touch",
+        "monotonicClock",
+        "localStorage",
+        "speech"
+      ],
+      "trials": [
+        {
+          "hand": "right",
+          "id": "right"
+        },
+        {
+          "hand": "left",
+          "id": "left"
+        }
+      ]
+    },
+    "id": "moveyears.assessment.screenTap",
+    "intendedUse": [
+      "descriptiveMovementRecording",
+      "research"
+    ],
+    "measurements": [
+      {
+        "ref": "touch.tapMetrics@1.0.0"
+      }
+    ],
+    "population": "Adults who turned on the neurological module; recorded for their doctor, never scored.",
+    "presentation": {
+      "instructionKeys": [
+        "Sit at a table. Lay the phone flat in front of you, upright as you read it, with the circles one above the other. Rest the other hand on the table.",
+        "Rest the other hand on the table. When you are ready, tap Start the test and wait for Go.",
+        "Tap the two circles in turn, as fast and as accurately as you can, until you hear Stop.",
+        "Recorded for the doctor and never scored. MoveYears measures the movement; it does not say what causes a difference."
+      ],
+      "instructionRevision": "screenTap.instructions@2"
+    },
+    "publication": {
+      "claim": "experimental",
+      "publicBuild": "descriptiveOnly",
+      "researchBuild": "descriptiveOnly"
+    },
+    "qualityGates": [
+      {
+        "ref": "touch.completeTimingWindow@1.0.0"
+      },
+      {
+        "ref": "touch.geometryConsistency@1.0.0"
+      }
+    ],
+    "resultPolicy": {
+      "clinicalScoring": "prohibited",
+      "missingTrace": "incompleteEvidence",
+      "preserveExperimentalStatus": true
+    },
+    "safety": {
+      "platformPolicy": {
+        "ref": "movewell.platform.safety@1.0.0"
+      },
+      "requiredConditions": [
+        "safety.noChestPainDizzinessOrBreathlessness",
+        "safety.noSuddenOneSidedSymptoms",
+        "safety.noArmOrHandPainStoppingMovement"
+      ],
+      "unknownHandling": "notSatisfied"
+    },
+    "schemaVersion": "1.0.0",
+    "source": {
+      "digitalAdaptation": "Two circles along the long side of a phone lying flat in portrait; the index finger of each hand in turn, right first; 30 s per hand from a spoken Go; touches timed by the phone (UITouch timestamps).",
+      "implementation": "MoveWell/Features/Checks/TouchTestView.swift",
+      "measurement": "MoveWell/Assessment/TouchMeasures.swift",
+      "reference": "Two-target finger tapping in the manner of iMotor; the BRAIN test's kinesia, akinesia and incoordination scores are its keyboard counterpart. Described, not adopted.",
+      "relationship": "existingDescriptiveTask",
+      "revision": "movewell-1"
+    },
+    "status": "experimental",
+    "title": "Two-target tapping on the touchscreen",
+    "version": "0.1.1",
+    "workflow": {
+      "id": "screenTap.workflow",
+      "initial": "eligibility",
+      "states": [
+        {
+          "id": "eligibility"
+        },
+        {
+          "id": "instructions"
+        },
+        {
+          "id": "setup"
+        },
+        {
+          "attemptEntry": true,
+          "id": "ready"
+        },
+        {
+          "id": "preparing",
+          "physical": true
+        },
+        {
+          "id": "awaitingCue",
+          "physical": true
+        },
+        {
+          "acceptsSamples": true,
+          "id": "acquiring",
+          "physical": true
+        },
+        {
+          "acceptsLifts": true,
+          "id": "finalizing"
+        },
+        {
+          "id": "completed",
+          "terminal": "completed"
+        },
+        {
+          "id": "review"
+        },
+        {
+          "id": "committing"
+        },
+        {
+          "id": "committed",
+          "terminal": "committed"
+        },
+        {
+          "id": "stopping",
+          "stopping": true
+        },
+        {
+          "id": "interrupted",
+          "terminal": "interrupted"
+        },
+        {
+          "id": "canceled",
+          "terminal": "canceled"
+        }
+      ],
+      "transitions": [
+        {
+          "from": "eligibility",
+          "guard": {
+            "predicate": "eligibility.requiredSatisfied"
+          },
+          "on": "eligibilityEvaluated",
+          "priority": 1,
+          "to": "instructions"
+        },
+        {
+          "from": "eligibility",
+          "guard": {
+            "not": {
+              "predicate": "eligibility.requiredSatisfied"
+            }
+          },
+          "on": "eligibilityEvaluated",
+          "priority": 0,
+          "to": "canceled"
+        },
+        {
+          "from": "instructions",
+          "guard": {
+            "predicate": "instructions.revisionMatches"
+          },
+          "on": "instructionsAcknowledged",
+          "to": "setup"
+        },
+        {
+          "from": "setup",
+          "guard": {
+            "predicate": "setup.capabilitiesAvailable"
+          },
+          "on": "setupConfirmed",
+          "to": "ready"
+        },
+        {
+          "effects": [
+            "requestDevices"
+          ],
+          "from": "ready",
+          "guard": {
+            "predicate": "attempt.begun"
+          },
+          "on": "startRequested",
+          "to": "preparing"
+        },
+        {
+          "effects": [
+            "deliverCue"
+          ],
+          "from": "preparing",
+          "guard": {
+            "predicate": "effect.requestDevices"
+          },
+          "on": "acquisitionReady",
+          "to": "awaitingCue"
+        },
+        {
+          "effects": [
+            "scheduleDeadline"
+          ],
+          "from": "awaitingCue",
+          "guard": {
+            "all": [
+              {
+                "predicate": "effect.deliverCue"
+              },
+              {
+                "predicate": "cue.timestampValid"
+              }
+            ]
+          },
+          "on": "cueDelivered",
+          "to": "acquiring"
+        },
+        {
+          "effects": [
+            "stopAcquisition"
+          ],
+          "from": "acquiring",
+          "guard": {
+            "predicate": "effect.scheduleDeadline"
+          },
+          "on": "deadlineReached",
+          "to": "finalizing"
+        },
+        {
+          "from": "finalizing",
+          "on": "trialRecorded",
+          "to": "completed"
+        },
+        {
+          "from": "completed",
+          "guard": {
+            "all": [
+              {
+                "predicate": "trials.allComplete"
+              },
+              {
+                "predicate": "artifacts.manifestPresent"
+              }
+            ]
+          },
+          "on": "artifactsCommitted",
+          "to": "review"
+        },
+        {
+          "effects": [
+            "publishResult"
+          ],
+          "from": "review",
+          "guard": {
+            "predicate": "result.eligible"
+          },
+          "on": "resultConfirmed",
+          "to": "committing"
+        },
+        {
+          "from": "committing",
+          "guard": {
+            "predicate": "result.receiptMatches"
+          },
+          "on": "resultCommitted",
+          "to": "committed"
+        }
+      ],
+      "version": "0.1.0"
+    }
+  },
+  "format": "movewell.protocol/1"
+}

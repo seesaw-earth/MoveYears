@@ -1,0 +1,1457 @@
+[
+ {
+  "fn": "sppb_gait_points",
+  "args": {
+   "time_4m_s": null
+  },
+  "expected": 0
+ },
+ {
+  "fn": "sppb_gait_points",
+  "args": {
+   "time_4m_s": 3.0
+  },
+  "expected": 4
+ },
+ {
+  "fn": "sppb_gait_points",
+  "args": {
+   "time_4m_s": 4.81
+  },
+  "expected": 4
+ },
+ {
+  "fn": "sppb_gait_points",
+  "args": {
+   "time_4m_s": 4.82
+  },
+  "expected": 3
+ },
+ {
+  "fn": "sppb_gait_points",
+  "args": {
+   "time_4m_s": 6.2
+  },
+  "expected": 3
+ },
+ {
+  "fn": "sppb_gait_points",
+  "args": {
+   "time_4m_s": 6.21
+  },
+  "expected": 2
+ },
+ {
+  "fn": "sppb_gait_points",
+  "args": {
+   "time_4m_s": 8.7
+  },
+  "expected": 2
+ },
+ {
+  "fn": "sppb_gait_points",
+  "args": {
+   "time_4m_s": 8.71
+  },
+  "expected": 1
+ },
+ {
+  "fn": "sppb_gait_points",
+  "args": {
+   "time_4m_s": 30.0
+  },
+  "expected": 1
+ },
+ {
+  "fn": "sppb_chair_points",
+  "args": {
+   "time_5_s": null
+  },
+  "expected": 0
+ },
+ {
+  "fn": "sppb_chair_points",
+  "args": {
+   "time_5_s": 9.0
+  },
+  "expected": 4
+ },
+ {
+  "fn": "sppb_chair_points",
+  "args": {
+   "time_5_s": 11.19
+  },
+  "expected": 4
+ },
+ {
+  "fn": "sppb_chair_points",
+  "args": {
+   "time_5_s": 11.2
+  },
+  "expected": 3
+ },
+ {
+  "fn": "sppb_chair_points",
+  "args": {
+   "time_5_s": 13.69
+  },
+  "expected": 3
+ },
+ {
+  "fn": "sppb_chair_points",
+  "args": {
+   "time_5_s": 13.7
+  },
+  "expected": 2
+ },
+ {
+  "fn": "sppb_chair_points",
+  "args": {
+   "time_5_s": 16.69
+  },
+  "expected": 2
+ },
+ {
+  "fn": "sppb_chair_points",
+  "args": {
+   "time_5_s": 16.7
+  },
+  "expected": 1
+ },
+ {
+  "fn": "sppb_chair_points",
+  "args": {
+   "time_5_s": 60.0
+  },
+  "expected": 1
+ },
+ {
+  "fn": "sppb_chair_points",
+  "args": {
+   "time_5_s": 60.01
+  },
+  "expected": 0
+ },
+ {
+  "fn": "sppb_balance_points",
+  "args": {
+   "side_by_side_s": null,
+   "semi_tandem_s": null,
+   "tandem_s": null
+  },
+  "expected": 0
+ },
+ {
+  "fn": "sppb_balance_points",
+  "args": {
+   "side_by_side_s": 9.9,
+   "semi_tandem_s": 10,
+   "tandem_s": 10
+  },
+  "expected": 0
+ },
+ {
+  "fn": "sppb_balance_points",
+  "args": {
+   "side_by_side_s": 10,
+   "semi_tandem_s": 7,
+   "tandem_s": null
+  },
+  "expected": 1
+ },
+ {
+  "fn": "sppb_balance_points",
+  "args": {
+   "side_by_side_s": 10,
+   "semi_tandem_s": 10,
+   "tandem_s": 2.9
+  },
+  "expected": 2
+ },
+ {
+  "fn": "sppb_balance_points",
+  "args": {
+   "side_by_side_s": 10,
+   "semi_tandem_s": 10,
+   "tandem_s": 3.0
+  },
+  "expected": 3
+ },
+ {
+  "fn": "sppb_balance_points",
+  "args": {
+   "side_by_side_s": 10,
+   "semi_tandem_s": 10,
+   "tandem_s": 10.0
+  },
+  "expected": 4
+ },
+ {
+  "fn": "sppb",
+  "args": {
+   "side_by_side_s": 10,
+   "semi_tandem_s": 10,
+   "tandem_s": 5,
+   "gait_4m_s": 6.0,
+   "chair5_s": 12.0
+  },
+  "expected": {
+   "balance": 3,
+   "gait": 3,
+   "chair": 3,
+   "total": 9,
+   "category_wst888": "moderate",
+   "low_ewgsop2": false,
+   "low_awgs": true
+  }
+ },
+ {
+  "fn": "sppb",
+  "args": {
+   "side_by_side_s": 10,
+   "semi_tandem_s": 10,
+   "tandem_s": 2,
+   "gait_4m_s": 7.0,
+   "chair5_s": 15.0
+  },
+  "expected": {
+   "balance": 2,
+   "gait": 2,
+   "chair": 2,
+   "total": 6,
+   "category_wst888": "poor",
+   "low_ewgsop2": true,
+   "low_awgs": true
+  }
+ },
+ {
+  "fn": "frail",
+  "args": {
+   "fatigue": true,
+   "resistance": true,
+   "ambulation": false,
+   "illnesses": 5,
+   "weight_loss": false
+  },
+  "expected": {
+   "points": 3,
+   "category": "frail"
+  }
+ },
+ {
+  "fn": "frail",
+  "args": {
+   "fatigue": false,
+   "resistance": false,
+   "ambulation": false,
+   "illnesses": 1,
+   "weight_loss": false
+  },
+  "expected": {
+   "points": 0,
+   "category": "robust"
+  }
+ },
+ {
+  "fn": "sarcf",
+  "args": {
+   "strength": 1,
+   "walking": 1,
+   "chair": 1,
+   "stairs": 1,
+   "falls": 0
+  },
+  "expected": {
+   "points": 4,
+   "positive": true
+  }
+ },
+ {
+  "fn": "sarcf",
+  "args": {
+   "strength": 0,
+   "walking": 1,
+   "chair": 0,
+   "stairs": 0,
+   "falls": 0,
+   "calf_cm": 32.5,
+   "sex": "female"
+  },
+  "expected": {
+   "points": 1,
+   "positive": false,
+   "calf_low": true,
+   "sarccalf_points": 11,
+   "sarccalf_positive": true
+  }
+ },
+ {
+  "fn": "fall_risk",
+  "args": {
+   "answers": {
+    "fell": false,
+    "unsteady": false,
+    "worried": false
+   }
+  },
+  "expected": {
+   "level": "low",
+   "step": 1,
+   "missing": [],
+   "reasons": [
+    "no_key_findings"
+   ]
+  }
+ },
+ {
+  "fn": "fall_risk",
+  "args": {
+   "answers": {
+    "fell": true
+   }
+  },
+  "expected": {
+   "level": "incomplete",
+   "step": 1,
+   "missing": [
+    "unsteady",
+    "worried"
+   ],
+   "reasons": []
+  }
+ },
+ {
+  "fn": "fall_risk",
+  "args": {
+   "answers": {
+    "fell": true,
+    "unsteady": false,
+    "worried": true,
+    "injury": false,
+    "two_or_more": false,
+    "could_not_get_up": false,
+    "syncope": false
+   }
+  },
+  "expected": {
+   "level": "incomplete",
+   "step": 2,
+   "missing": [
+    "frail"
+   ],
+   "reasons": [
+    "fell",
+    "worried"
+   ]
+  }
+ },
+ {
+  "fn": "fall_risk",
+  "args": {
+   "answers": {
+    "fell": true,
+    "unsteady": false,
+    "worried": true,
+    "injury": true,
+    "two_or_more": false,
+    "could_not_get_up": false,
+    "syncope": false
+   },
+   "frail_points": 0
+  },
+  "expected": {
+   "level": "high",
+   "step": 2,
+   "missing": [],
+   "reasons": [
+    "fell",
+    "worried",
+    "injury"
+   ]
+  }
+ },
+ {
+  "fn": "fall_risk",
+  "args": {
+   "answers": {
+    "fell": true,
+    "unsteady": false,
+    "worried": true,
+    "injury": false,
+    "two_or_more": false,
+    "could_not_get_up": false,
+    "syncope": false
+   },
+   "frail_points": 3
+  },
+  "expected": {
+   "level": "high",
+   "step": 2,
+   "missing": [],
+   "reasons": [
+    "fell",
+    "worried",
+    "frail"
+   ]
+  }
+ },
+ {
+  "fn": "fall_risk",
+  "args": {
+   "answers": {
+    "fell": true,
+    "unsteady": false,
+    "worried": true,
+    "injury": false,
+    "two_or_more": false,
+    "could_not_get_up": false,
+    "syncope": false
+   },
+   "frail_points": 2
+  },
+  "expected": {
+   "level": "incomplete",
+   "step": 3,
+   "missing": [
+    "gait_or_tug"
+   ],
+   "reasons": [
+    "fell",
+    "worried"
+   ]
+  }
+ },
+ {
+  "fn": "fall_risk",
+  "args": {
+   "answers": {
+    "fell": true,
+    "unsteady": false,
+    "worried": true,
+    "injury": false,
+    "two_or_more": false,
+    "could_not_get_up": false,
+    "syncope": false
+   },
+   "frail_points": 2,
+   "gait_speed_mps": 0.79
+  },
+  "expected": {
+   "level": "intermediate",
+   "step": 3,
+   "missing": [],
+   "reasons": [
+    "fell",
+    "worried",
+    "gait.wfg"
+   ]
+  }
+ },
+ {
+  "fn": "fall_risk",
+  "args": {
+   "answers": {
+    "fell": true,
+    "unsteady": false,
+    "worried": true,
+    "injury": false,
+    "two_or_more": false,
+    "could_not_get_up": false,
+    "syncope": false
+   },
+   "frail_points": 2,
+   "gait_speed_mps": 0.8
+  },
+  "expected": {
+   "level": "low",
+   "step": 3,
+   "missing": [],
+   "reasons": [
+    "fell",
+    "worried",
+    "mobility_ok"
+   ]
+  }
+ },
+ {
+  "fn": "fall_risk",
+  "args": {
+   "answers": {
+    "fell": true,
+    "unsteady": false,
+    "worried": true,
+    "injury": false,
+    "two_or_more": false,
+    "could_not_get_up": false,
+    "syncope": false
+   },
+   "frail_points": 0,
+   "tug_s": 15.1
+  },
+  "expected": {
+   "level": "intermediate",
+   "step": 3,
+   "missing": [],
+   "reasons": [
+    "fell",
+    "worried",
+    "tug.wfg"
+   ]
+  }
+ },
+ {
+  "fn": "sarcopenia",
+  "args": {
+   "framework": "AWGS",
+   "sex": "male",
+   "sarcf_points": 4,
+   "chair5_s": 12.0
+  },
+  "expected": {
+   "framework": "AWGS",
+   "findings": [
+    "sarcf",
+    "chair5.awgs"
+   ],
+   "severity": [],
+   "status": "possible"
+  }
+ },
+ {
+  "fn": "sarcopenia",
+  "args": {
+   "framework": "AWGS",
+   "sex": "female",
+   "sarcf_points": 1,
+   "calf_cm": 32.0,
+   "grip_kg": 20.0,
+   "chair5_s": 10.0
+  },
+  "expected": {
+   "framework": "AWGS",
+   "findings": [
+    "calf",
+    "sarccalf"
+   ],
+   "severity": [],
+   "status": "screen_positive_strength_ok"
+  }
+ },
+ {
+  "fn": "sarcopenia",
+  "args": {
+   "framework": "AWGS",
+   "sex": "male",
+   "sarcf_points": 5,
+   "grip_kg": 27.9,
+   "gait_speed_mps": 0.95,
+   "sppb_points": 9
+  },
+  "expected": {
+   "framework": "AWGS",
+   "findings": [
+    "sarcf",
+    "grip.awgs"
+   ],
+   "severity": [
+    "gait.awgs",
+    "sppb.awgs"
+   ],
+   "status": "possible"
+  }
+ },
+ {
+  "fn": "sarcopenia",
+  "args": {
+   "framework": "EWGSOP2",
+   "sex": "female",
+   "sarcf_points": 6,
+   "grip_kg": 15.9,
+   "tug_s": 20.0,
+   "gait_speed_mps": 0.8
+  },
+  "expected": {
+   "framework": "EWGSOP2",
+   "findings": [
+    "sarcf",
+    "grip.ewgsop2"
+   ],
+   "severity": [
+    "gait.ewgsop2",
+    "tug.ewgsop2"
+   ],
+   "status": "probable"
+  }
+ },
+ {
+  "fn": "sarcopenia",
+  "args": {
+   "framework": "EWGSOP2",
+   "sex": "male",
+   "sarcf_points": 4,
+   "chair5_s": 15.0
+  },
+  "expected": {
+   "framework": "EWGSOP2",
+   "findings": [
+    "sarcf"
+   ],
+   "severity": [],
+   "status": "screen_positive_strength_ok"
+  }
+ },
+ {
+  "fn": "sarcopenia",
+  "args": {
+   "framework": "AWGS2025",
+   "sex": "male",
+   "grip_kg": 33.9,
+   "age": 60.0
+  },
+  "expected": {
+   "framework": "AWGS2025",
+   "findings": [
+    "grip.awgs2025.mid"
+   ],
+   "severity": [],
+   "status": "possible"
+  }
+ },
+ {
+  "fn": "sarcopenia",
+  "args": {
+   "framework": "AWGS2025",
+   "sex": "male",
+   "grip_kg": 33.0,
+   "age": 65.0
+  },
+  "expected": {
+   "framework": "AWGS2025",
+   "findings": [],
+   "severity": [],
+   "status": "not_indicated"
+  }
+ },
+ {
+  "fn": "sarcopenia",
+  "args": {
+   "framework": "AWGS2025",
+   "sex": "male",
+   "sarcf_points": 5,
+   "chair5_s": 14.0,
+   "gait_speed_mps": 0.9,
+   "sppb_points": 8,
+   "age": 72.0
+  },
+  "expected": {
+   "framework": "AWGS2025",
+   "findings": [
+    "sarcf"
+   ],
+   "severity": [
+    "gait.awgs2025",
+    "chair5.awgs2025",
+    "sppb.awgs2025"
+   ],
+   "status": "at_risk"
+  }
+ },
+ {
+  "fn": "sarcopenia",
+  "args": {
+   "framework": "AWGS2025",
+   "sex": "female",
+   "finger_ring": "smaller",
+   "grip_kg": 19.0,
+   "chair5_s": 10.5,
+   "gait_speed_mps": 1.1,
+   "sppb_points": 9,
+   "age": 58.0
+  },
+  "expected": {
+   "framework": "AWGS2025",
+   "findings": [
+    "finger_ring",
+    "grip.awgs2025.mid"
+   ],
+   "severity": [
+    "gait.awgs2025.mid",
+    "chair5.awgs2025.mid"
+   ],
+   "status": "possible"
+  }
+ },
+ {
+  "fn": "sarcopenia",
+  "args": {
+   "framework": "AWGS2025",
+   "sex": "female",
+   "sarcf_points": 1,
+   "calf_cm": 32.0,
+   "age": 80.0
+  },
+  "expected": {
+   "framework": "AWGS2025",
+   "findings": [
+    "calf",
+    "sarccalf"
+   ],
+   "severity": [],
+   "status": "at_risk"
+  }
+ },
+ {
+  "fn": "sarcopenia",
+  "args": {
+   "framework": "AWGS2025",
+   "sex": "male",
+   "grip_kg": 20.0,
+   "age": 45.0
+  },
+  "expected": {
+   "framework": "AWGS2025",
+   "findings": [],
+   "severity": [],
+   "status": "not_applicable_age"
+  }
+ },
+ {
+  "fn": "sarcopenia",
+  "args": {
+   "framework": "AWGS2025",
+   "sex": "male",
+   "grip_kg": 20.0
+  },
+  "expected": {
+   "framework": "AWGS2025",
+   "findings": [],
+   "severity": [],
+   "status": "incomplete"
+  }
+ },
+ {
+  "fn": "icope_locomotion",
+  "args": {
+   "chair5_s": 14.01
+  },
+  "expected": {
+   "positive": true
+  }
+ },
+ {
+  "fn": "chair30_below_average",
+  "args": {
+   "age": 72,
+   "sex": "male",
+   "count": 11
+  },
+  "expected": true
+ },
+ {
+  "fn": "change",
+  "args": {
+   "measure": "gait_speed_mps",
+   "before": 1.0,
+   "after": 0.9
+  },
+  "expected": {
+   "delta": -0.09999999999999998,
+   "magnitude": "substantial",
+   "direction": "worse"
+  }
+ },
+ {
+  "fn": "change",
+  "args": {
+   "measure": "tug_s",
+   "before": 11.5,
+   "after": 9.2
+  },
+  "expected": {
+   "delta": -2.3000000000000007,
+   "magnitude": "beyond_mdc",
+   "direction": "better"
+  }
+ },
+ {
+  "fn": "change",
+  "args": {
+   "measure": "chair30_count",
+   "before": 10,
+   "after": 12
+  },
+  "expected": {
+   "delta": 2,
+   "magnitude": "within_error",
+   "direction": "none"
+  }
+ },
+ {
+  "fn": "change",
+  "args": {
+   "measure": "sts30_rel_power_wkg",
+   "before": 2.0,
+   "after": 2.33,
+   "sex": "female"
+  },
+  "expected": {
+   "delta": 0.33000000000000007,
+   "magnitude": "small",
+   "direction": "better"
+  }
+ },
+ {
+  "fn": "change",
+  "args": {
+   "measure": "sts30_rel_power_wkg",
+   "before": 3.0,
+   "after": 2.59,
+   "sex": "male"
+  },
+  "expected": {
+   "delta": -0.41000000000000014,
+   "magnitude": "within_error",
+   "direction": "none"
+  }
+ },
+ {
+  "fn": "change",
+  "args": {
+   "measure": "sts30_rel_power_wkg",
+   "before": 2.0,
+   "after": 2.5
+  },
+  "expected": null
+ },
+ {
+  "fn": "change",
+  "args": {
+   "measure": "arm_curl_count",
+   "before": 10,
+   "after": 15
+  },
+  "expected": null
+ },
+ {
+  "fn": "fitness_band",
+  "args": {
+   "measure": "arm_curl_count",
+   "set_name": "SFT_US",
+   "age": 72,
+   "sex": "female",
+   "value": 11
+  },
+  "expected": {
+   "set": "SFT_US",
+   "source": "SFT_NORMS",
+   "band": "below",
+   "p25": 12.0,
+   "p75": 17.0,
+   "position": null
+  }
+ },
+ {
+  "fn": "fitness_band",
+  "args": {
+   "measure": "arm_curl_count",
+   "set_name": "SFT_US",
+   "age": 72,
+   "sex": "female",
+   "value": 12
+  },
+  "expected": {
+   "set": "SFT_US",
+   "source": "SFT_NORMS",
+   "band": "within",
+   "p25": 12.0,
+   "p75": 17.0,
+   "position": null
+  }
+ },
+ {
+  "fn": "fitness_band",
+  "args": {
+   "measure": "arm_curl_count",
+   "set_name": "SFT_US",
+   "age": 72,
+   "sex": "female",
+   "value": 18
+  },
+  "expected": {
+   "set": "SFT_US",
+   "source": "SFT_NORMS",
+   "band": "above",
+   "p25": 12.0,
+   "p75": 17.0,
+   "position": null
+  }
+ },
+ {
+  "fn": "fitness_band",
+  "args": {
+   "measure": "arm_curl_count",
+   "set_name": "SFT_US",
+   "age": 95,
+   "sex": "male",
+   "value": 12
+  },
+  "expected": null
+ },
+ {
+  "fn": "fitness_band",
+  "args": {
+   "measure": "arm_curl_count",
+   "set_name": "SFT_US",
+   "age": 70,
+   "sex": null,
+   "value": 12
+  },
+  "expected": null
+ },
+ {
+  "fn": "fitness_band",
+  "args": {
+   "measure": "arm_curl_count",
+   "set_name": "CN_URBAN",
+   "age": 98,
+   "sex": "male",
+   "value": 13
+  },
+  "expected": {
+   "set": "CN_URBAN",
+   "source": "ZHAO2021",
+   "band": "within",
+   "p25": 10,
+   "p75": 16,
+   "position": "<p75"
+  }
+ },
+ {
+  "fn": "fitness_band",
+  "args": {
+   "measure": "step2min_count",
+   "set_name": "SFT_US",
+   "age": 87,
+   "sex": "male",
+   "value": 58
+  },
+  "expected": {
+   "set": "SFT_US",
+   "source": "SFT_NORMS",
+   "band": "below",
+   "p25": 59.0,
+   "p75": 91.0,
+   "position": null
+  }
+ },
+ {
+  "fn": "fitness_band",
+  "args": {
+   "measure": "step2min_count",
+   "set_name": "CN_URBAN",
+   "age": 82,
+   "sex": "female",
+   "value": 48
+  },
+  "expected": {
+   "set": "CN_URBAN",
+   "source": "ZHAO2021",
+   "band": "below",
+   "p25": 60,
+   "p75": 93,
+   "position": "<p10"
+  }
+ },
+ {
+  "fn": "fitness_band",
+  "args": {
+   "measure": "step2min_count",
+   "set_name": "CN_URBAN",
+   "age": 82,
+   "sex": "female",
+   "value": 93
+  },
+  "expected": {
+   "set": "CN_URBAN",
+   "source": "ZHAO2021",
+   "band": "within",
+   "p25": 60,
+   "p75": 93,
+   "position": "<p90"
+  }
+ },
+ {
+  "fn": "fitness_band",
+  "args": {
+   "measure": "step2min_count",
+   "set_name": "CN_URBAN",
+   "age": 82,
+   "sex": "female",
+   "value": 105
+  },
+  "expected": {
+   "set": "CN_URBAN",
+   "source": "ZHAO2021",
+   "band": "above",
+   "p25": 60,
+   "p75": 93,
+   "position": ">p90"
+  }
+ },
+ {
+  "fn": "fitness_band",
+  "args": {
+   "measure": "sit_reach_cm",
+   "set_name": "SFT_US",
+   "age": 62,
+   "sex": "male",
+   "value": -6.35
+  },
+  "expected": {
+   "set": "SFT_US",
+   "source": "SFT_NORMS",
+   "band": "within",
+   "p25": -6.35,
+   "p75": 10.16,
+   "position": null
+  }
+ },
+ {
+  "fn": "fitness_band",
+  "args": {
+   "measure": "sit_reach_cm",
+   "set_name": "SFT_US",
+   "age": 62,
+   "sex": "male",
+   "value": -6.36
+  },
+  "expected": {
+   "set": "SFT_US",
+   "source": "SFT_NORMS",
+   "band": "below",
+   "p25": -6.35,
+   "p75": 10.16,
+   "position": null
+  }
+ },
+ {
+  "fn": "fitness_band",
+  "args": {
+   "measure": "sit_reach_cm",
+   "set_name": "CN_URBAN",
+   "age": 76,
+   "sex": "female",
+   "value": -2.6
+  },
+  "expected": {
+   "set": "CN_URBAN",
+   "source": "ZHAO2021",
+   "band": "within",
+   "p25": -2.6,
+   "p75": 8.0,
+   "position": "<p50"
+  }
+ },
+ {
+  "fn": "fitness_band",
+  "args": {
+   "measure": "chair30_count",
+   "set_name": "CN_URBAN",
+   "age": 70,
+   "sex": "female",
+   "value": 12
+  },
+  "expected": {
+   "set": "CN_URBAN",
+   "source": "ZHAO2021",
+   "band": "below",
+   "p25": 13,
+   "p75": 18,
+   "position": "<p25"
+  }
+ },
+ {
+  "fn": "fitness_band",
+  "args": {
+   "measure": "chair30_count",
+   "set_name": "SFT_US",
+   "age": 70,
+   "sex": "female",
+   "value": 12
+  },
+  "expected": {
+   "set": "SFT_US",
+   "source": "SFT_NORMS",
+   "band": "within",
+   "p25": 10.0,
+   "p75": 15.0,
+   "position": null
+  }
+ },
+ {
+  "fn": "fitness_band",
+  "args": {
+   "measure": "back_scratch_cm",
+   "set_name": "SFT_US",
+   "age": 72,
+   "sex": "female",
+   "value": -10.16
+  },
+  "expected": {
+   "set": "SFT_US",
+   "source": "SFT_NORMS",
+   "band": "within",
+   "p25": -10.16,
+   "p75": 2.54,
+   "position": null
+  }
+ },
+ {
+  "fn": "fitness_band",
+  "args": {
+   "measure": "back_scratch_cm",
+   "set_name": "SFT_US",
+   "age": 72,
+   "sex": "female",
+   "value": -10.17
+  },
+  "expected": {
+   "set": "SFT_US",
+   "source": "SFT_NORMS",
+   "band": "below",
+   "p25": -10.16,
+   "p75": 2.54,
+   "position": null
+  }
+ },
+ {
+  "fn": "fitness_band",
+  "args": {
+   "measure": "back_scratch_cm",
+   "set_name": "SFT_US",
+   "age": 62,
+   "sex": "male",
+   "value": 0.5
+  },
+  "expected": {
+   "set": "SFT_US",
+   "source": "SFT_NORMS",
+   "band": "above",
+   "p25": -16.51,
+   "p75": 0.0,
+   "position": null
+  }
+ },
+ {
+  "fn": "fitness_band",
+  "args": {
+   "measure": "back_scratch_cm",
+   "set_name": "CN_URBAN",
+   "age": 90,
+   "sex": "male",
+   "value": -20.0
+  },
+  "expected": {
+   "set": "CN_URBAN",
+   "source": "ZHAO2021",
+   "band": "within",
+   "p25": -32.4,
+   "p75": -14.6,
+   "position": "<p75"
+  }
+ },
+ {
+  "fn": "fitness_band",
+  "args": {
+   "measure": "chair30_count",
+   "set_name": "SFT_US",
+   "age": 92,
+   "sex": "female",
+   "value": 12
+  },
+  "expected": {
+   "set": "SFT_US",
+   "source": "SFT_NORMS",
+   "band": "above",
+   "p25": 4.0,
+   "p75": 11.0,
+   "position": null
+  }
+ },
+ {
+  "fn": "preferred_fitness_set",
+  "args": {
+   "measure": "arm_curl_count",
+   "region": "asia"
+  },
+  "expected": "CN_URBAN"
+ },
+ {
+  "fn": "preferred_fitness_set",
+  "args": {
+   "measure": "arm_curl_count",
+   "region": "international"
+  },
+  "expected": "SFT_US"
+ },
+ {
+  "fn": "preferred_fitness_set",
+  "args": {
+   "measure": "chair30_count",
+   "region": "international"
+  },
+  "expected": "SFT_US"
+ },
+ {
+  "fn": "preferred_fitness_set",
+  "args": {
+   "measure": "chair30_count",
+   "region": "asia"
+  },
+  "expected": "CN_URBAN"
+ },
+ {
+  "fn": "preferred_fitness_set",
+  "args": {
+   "measure": "tug_s",
+   "region": "asia"
+  },
+  "expected": null
+ },
+ {
+  "fn": "fitness_sets",
+  "args": {
+   "measure": "sit_reach_cm"
+  },
+  "expected": [
+   "CN_URBAN",
+   "SFT_US"
+  ]
+ },
+ {
+  "fn": "fitness_sets",
+  "args": {
+   "measure": "chair30_count"
+  },
+  "expected": [
+   "CN_URBAN",
+   "SFT_US"
+  ]
+ },
+ {
+  "fn": "fitness_sets",
+  "args": {
+   "measure": "tug_s"
+  },
+  "expected": []
+ },
+ {
+  "fn": "sts5_power",
+  "args": {
+   "time5_s": 12.0,
+   "body_mass_kg": 70.0,
+   "height_m": 1.65,
+   "chair_height_m": 0.43
+  },
+  "expected": {
+   "force_n": 618.0300000000001,
+   "velocity_mps": 0.32916666666666666,
+   "absolute_w": 203.43487500000003,
+   "relative_wkg": 2.9062125000000005
+  }
+ },
+ {
+  "fn": "sts5_power",
+  "args": {
+   "time5_s": 12.0,
+   "body_mass_kg": 70.0,
+   "height_m": 0.86,
+   "chair_height_m": 0.43
+  },
+  "expected": null
+ },
+ {
+  "fn": "sts5_power",
+  "args": {
+   "time5_s": null,
+   "body_mass_kg": 70.0,
+   "height_m": 1.65,
+   "chair_height_m": 0.43
+  },
+  "expected": null
+ },
+ {
+  "fn": "sts30_power",
+  "args": {
+   "count": 37,
+   "body_mass_kg": 73.0,
+   "height_m": 1.74,
+   "chair_height_m": 0.45
+  },
+  "expected": {
+   "force_n": 644.517,
+   "velocity_mps": 1.0359999999999998,
+   "absolute_w": 667.719612,
+   "relative_wkg": 9.146844
+  }
+ },
+ {
+  "fn": "sts30_power",
+  "args": {
+   "count": 0,
+   "body_mass_kg": 73.0,
+   "height_m": 1.74,
+   "chair_height_m": 0.45
+  },
+  "expected": null
+ },
+ {
+  "fn": "sts_power",
+  "args": {
+   "body_mass_kg": 60.0,
+   "height_m": 1.6,
+   "chair_height_m": 0.43,
+   "rep_duration_s": 1.2
+  },
+  "expected": {
+   "force_n": 529.74,
+   "velocity_mps": 0.6166666666666668,
+   "absolute_w": 326.67300000000006,
+   "relative_wkg": 5.444550000000001
+  }
+ },
+ {
+  "fn": "cutoffs_hit",
+  "args": {
+   "measure": "sts5_rel_power_wkg",
+   "value": 2.5,
+   "sex": "male"
+  },
+  "expected": [
+   "sts5power.male"
+  ]
+ },
+ {
+  "fn": "cutoffs_hit",
+  "args": {
+   "measure": "sts5_rel_power_wkg",
+   "value": 2.51,
+   "sex": "male"
+  },
+  "expected": []
+ },
+ {
+  "fn": "cutoffs_hit",
+  "args": {
+   "measure": "sts5_rel_power_wkg",
+   "value": 1.9,
+   "sex": "female"
+  },
+  "expected": [
+   "sts5power.female"
+  ]
+ },
+ {
+  "fn": "cutoffs_hit",
+  "args": {
+   "measure": "sts30_rel_power_wkg",
+   "value": 2.59,
+   "sex": "male"
+  },
+  "expected": [
+   "sts30power.male"
+  ]
+ },
+ {
+  "fn": "cutoffs_hit",
+  "args": {
+   "measure": "sts30_rel_power_wkg",
+   "value": 2.59,
+   "sex": null
+  },
+  "expected": []
+ },
+ {
+  "fn": "cutoffs_hit",
+  "args": {
+   "measure": "chair30_count",
+   "value": 7,
+   "sex": null
+  },
+  "expected": [
+   "chair30.sft_risk"
+  ]
+ },
+ {
+  "fn": "cutoffs_hit",
+  "args": {
+   "measure": "arm_curl_count",
+   "value": 10,
+   "sex": null
+  },
+  "expected": [
+   "armcurl.sft_risk"
+  ]
+ },
+ {
+  "fn": "cutoffs_hit",
+  "args": {
+   "measure": "tug_s",
+   "value": 20.0,
+   "sex": null
+  },
+  "expected": [
+   "tug.steadi",
+   "tug.wfg",
+   "tug.ewgsop2"
+  ]
+ },
+ {
+  "fn": "cutoffs_hit",
+  "args": {
+   "measure": "grip_kg",
+   "value": 27.0,
+   "sex": "male",
+   "age": 60.0
+  },
+  "expected": [
+   "grip.awgs.male",
+   "grip.awgs2025.mid.male"
+  ]
+ },
+ {
+  "fn": "cutoffs_hit",
+  "args": {
+   "measure": "grip_kg",
+   "value": 27.0,
+   "sex": "male",
+   "age": 70.0
+  },
+  "expected": [
+   "grip.awgs.male",
+   "grip.awgs2025.male"
+  ]
+ },
+ {
+  "fn": "cutoffs_hit",
+  "args": {
+   "measure": "gait_speed_mps",
+   "value": 1.1,
+   "sex": null,
+   "age": 70.0
+  },
+  "expected": []
+ },
+ {
+  "fn": "cutoffs_hit",
+  "args": {
+   "measure": "chair5_s",
+   "value": 10.5,
+   "sex": null,
+   "age": 55.0
+  },
+  "expected": [
+   "chair5.awgs2025.mid"
+  ]
+ }
+]

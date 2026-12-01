@@ -1,0 +1,126 @@
+Validation prepared 2026-09-29 — MoveGrow 1.0 (1) AGPL submission candidate
+
+IMPLEMENTED: public-facing rebrand from Little Moves to MoveGrow.
+IMPLEMENTED: app display name MoveGrow; App Store working name MoveGrow: Baby Milestones.
+IMPLEMENTED: marketing version 1.0, build 1, Bundle ID com.ziqingshi.movegrow.
+IMPLEMENTED: developer/copyright attribution Ziqing Shi in the app About view and source notices.
+IMPLEMENTED: complete application source licensed AGPL-3.0 with LICENSE, SPDX headers and THIRD_PARTY_NOTICES.md.
+IMPLEMENTED: UltralyticsYOLO remains pinned to 8.9.15.
+IMPLEMENTED: YOLO26l-pose changed from first-use runtime download to build-time bundling.
+IMPLEMENTED: build script pins the official v8.3.0 asset and SHA-256 4e576806e5ce6cfba83ae456c7814336c0161e92b9cff59e873bf0c8b1efe777, then compiles it into the app bundle.
+IMPLEMENTED: installed app no longer requires network access to fetch its pose model.
+IMPLEMENTED: Apple Vision remains the offline fallback if the bundled YOLO model cannot load.
+IMPLEMENTED: prior single-largest-person selection, raw/processed pose archives, live skeleton and aligned playback skeleton retained; skeleton clip export replaced by the MP4 export (video + optional skeleton + parameter charts + date/age).
+IMPLEMENTED: MoveGrow local Application Support directory with automatic migration from the prior LittleMoves directory.
+IMPLEMENTED: initial opaque 1024x1024 MoveGrow App Icon asset.
+IMPLEMENTED: in-app Privacy overview and Open Source & Licenses views.
+IMPLEMENTED: PRIVACY_POLICY.md and APP_STORE_SUBMISSION.md for publication/submission preparation.
+
+REQUIRES MAC/XCODE VALIDATION: Swift Package resolution, build phase network download, Core ML compilation/bundle placement, code signing, iOS simulator/device build, AVFoundation/Vision/CoreML runtime execution, and TestFlight acceptance.
+
+REQUIRES EXTERNAL RELEASE STEP: publish the exact complete corresponding source in a public repository before App Store distribution and provide a stable source-code URL.
+
+Validation prepared 2026-11-02 — MoveGrow 1.1 (2)
+
+PASSED (Linux, Swift 6.0.3): swift test -c release — rule engine matches the Python reference on 16 fixtures.
+PASSED (Linux): bash Checks/linux/run.sh — unit checks, two-pass pipeline, and 69 end-to-end checks of the
+  analysis queue against framework stand-ins (pre-emption, checkpoint/resume, suspension, watchdog, deletion,
+  orphan cleanup, v1.0 migration, retry, rule-book updates, background tasks).
+PASSED: python3 Checks/static-check.py; swiftc -frontend -parse on every Swift file.
+REVIEWED: Apple-framework code (AVFoundation, Core ML/Vision, BackgroundTasks, SwiftUI) by an independent reviewer; findings fixed.
+REQUIRES MAC/XCODE VALIDATION: everything listed for 1.0, plus the 30 fps/HEVC capture settings, BGContinuedProcessingTask
+  on iOS 26 devices, BGProcessingTask while charging, Core ML on the Neural Engine in the background, and on-device timing
+  of the quick and detailed passes.
+
+Validation prepared 2026-11-24 — unreleased: silent movement checks, "If something worries you", phone-steadiness
+guidance, neutral left–right displays, merged onto the InstantHMR version (see the first entries of CHANGES.md)
+
+PASSED (Linux, Python only): python3 Checks/static-check.py — including the new guards (the public build shows no
+  check results; the concern page reads no analysis results and is not pushed on the album or the review screen;
+  check results stay exportable) — and Checks/l10n-check.py (582 texts in three languages; no bare UI text).
+PASSED: bracket and string-literal balance of all 70 Swift files (a script, not a compiler).
+NOT RUN — no Swift toolchain where this was written: swiftc, swift test, Checks/linux/run.sh,
+  Checks/linux/ui-typecheck.sh and any Xcode build. None of the merged Swift has been compiled.
+  Checks/linux/ui/call_sites.swift mirrors lines of RootView.swift and RecordView.swift: RecordView now has
+  `init(forDoctor:)` and passes `steadiness` and `forDoctor` to `saveRecording`; bring the stand-in in step if needed.
+REQUIRES MAC/XCODE VALIDATION: a clean build, then on a device —
+  - Noticed tab: event navigation, milestones and possible milestones only; no observation tiles or check list;
+    no check events on the timeline or named on the video; Growth tab and its PNG without "Across recordings";
+  - ⋯ → Files → Check results exports JSON; ⋯ → If something worries you opens the page, as do Settings and the
+    foot of the Growth tab; Record now starts without tips or framing checks and the video is marked "for the doctor";
+  - "Hold the phone still…" appears when the phone is moved and clears on a stand (tune SteadinessMeter);
+  - the first-time recording tips, the Tips button and the framing words behave as before;
+  - an album written by the previous build opens unchanged (the new Memory fields are optional).
+
+Validation prepared 2026-11-24 (later the same day) — unreleased: the Story tab (find your baby’s videos, her week,
+firsts, records, month cards, then and now); see the first entry of CHANGES.md
+
+PASSED (Linux, Python only): python3 Checks/static-check.py — including the new guards (the Story tab reads no
+  movement-check results; MoveGrow asks for no read access to the photo library and no source file fetches
+  assets from it) — and Checks/l10n-check.py (645 texts in three languages; no bare UI text).
+PASSED: bracket and string-literal balance of all 77 Swift files (a script, not a compiler), and a read-through of the new
+  files for the usual compile mistakes (one found and fixed: a variable redeclared by `guard let`).
+PASSED: the busiest-stretch search in `BabyClip.busiest` (the six seconds in which hands and feet travelled the most, and
+  a found frame near their middle), re-implemented in Python and run on synthetic tracks: a burst in a long still video, a
+  gap where she is out of view, a video shorter than the window, nobody found. This checks the algorithm, not the Swift.
+NOT RUN — no Swift toolchain where this was written: swiftc, swift test, Checks/linux/run.sh,
+  Checks/linux/ui-typecheck.sh and any Xcode build. The seven new Swift files (about 1,000 lines) and the edits to
+  RootView.swift and Pose3DPanel.swift have not been compiled; expect to fix compile errors first.
+REQUIRES MAC/XCODE VALIDATION: a clean build, then on a device —
+  - Story tab: every row opens; with an empty album the page says so;
+  - find your baby's videos: the guide reads well in all three languages; Choose from Photos opens the picker (the
+    first time after the recording tips) and a chosen batch is added and analysed as on Memories, with no
+    photo-library permission prompt at all; the button is disabled while a batch is being added;
+  - her week: clips play in order with the right weekday and title, a tap skips, the last page counts videos, time
+    and milestones; videos without a 3D track are left out; nothing moves with Reduce Motion except the pose;
+  - firsts and records: rows open the right video (firsts at the milestone's moment); records are plausible and stay
+    the same after relaunch;
+  - month cards: the figure appears, the months of age are right around birthdays and for a baby born on the 31st,
+    Share exports a picture in light colours;
+  - then and now: both figures move, the slider fades them, overlay and side by side work, dragging turns both;
+    each figure loops through the busiest six seconds of its video and is never empty; check that the overlaid earlier figure faces the same way as the later one for videos filmed from different
+    sides, and what happens when the baby rolls over in one of them (no turn is applied then).
+
+Validation prepared 2026-11-25 — unreleased: films and shared clips of the baby figure (her week, a month, her first year,
+one video), the Latest card; see the first entry of CHANGES.md
+
+PASSED (Linux, Python only): python3 Checks/static-check.py — including the new guards (the reel exporter never opens the video
+  or its sound; attaching the original video is off by default and keeps its warning), each shown to fail when broken — and
+  Checks/l10n-check.py (664 texts in three languages; no bare UI text).
+PASSED: bracket and string-literal balance of all 82 Swift files, and a read-through of the new files for the usual compile
+  mistakes. The even-spread choice of clips (`StoryData.spread`) and the busiest-stretch search were re-implemented in
+  Python and tested; that checks the logic, not the Swift.
+NOT RUN — no Swift toolchain where this was written: swiftc, swift test, Checks/linux/run.sh, Checks/linux/ui-typecheck.sh and
+  any Xcode build. The new files (Features/Story/Reel*.swift, LatestCard.swift, Services/ReelExporter.swift, about 900
+  lines) and the edits to StoryView, MonthCardView and Pose3DPanel have not been compiled; expect to fix compile errors
+  first. Likeliest places: the @MainActor function types in Reel.swift (ReelMaker, ReelRecipe) and how the views call
+  them, ShareLink(items:preview:) in ReelShareSheet, and ImageRenderer.cgImage in ReelExporter.
+REQUIRES MAC/XCODE VALIDATION: a clean build, then on a device —
+  - export: ImageRenderer draws the figure (background, floor, shading, text) the same as on screen; the MP4 is upright, 720 × 1280,
+    plays in Photos and Messages, has no audio track and shows no video picture; time it for a week and for a first-year film
+    (about 45 seconds, 900 frames) — if it is slow, lower ReelExporter.fps or the size; progress moves, Cancel stops it
+    and leaves no file, leaving the app mid-export is reported, not hung;
+  - share sheet: the preview matches the file; the name toggle changes the title; for one video both cuts work and the
+    second starts where the video was paused; Attach the original video too is off, shows the warning when turned on, and
+    Share then offers two files; Save to Photos asks only for add access;
+  - films: her week, a month (up to five videos, a milestone's clip starts at the milestone) and the first year (only with at
+    least two months from birth to twelve months that have a 3D video); a tap goes on, the bars fill, the last page offers
+    Watch again and Share the clip; with Reduce Motion the camera does not sway;
+  - Latest card: shows the newest 3D video's figure moving, opens the video, and stays still under Reduce Motion;
+  - an album written by the previous build opens unchanged (nothing in the data model changed).
+
+
+Validation prepared 2026-11-24 — MoveWell 1.0 (1), a new app built on MoveGrow for older adults
+
+PASSED: python3 Research/elder-assessment/tests/test_scoring.py — SPPB tables on both sides of every boundary, FRAIL,
+  SARC-F/SARC-CalF, WFG 2022 / WS/T 887 falls stratification, AWGS 2019 / EWGSOP2 pathways, ICOPE, references, change.
+PASSED: python3 Research/elder-assessment/tests/test_measures.py — video measures on synthetic 3D and 2D movers, 5 seeds.
+PASSED: python3 Checks/static-check.py (includes l10n-check: 1,044 texts in EN / zh-Hans / ES).
+PASSED: tree-sitter-swift syntax check on every Swift file (MoveWell/, Checks/, Tests/, Package.swift): 0 problems.
+NOT RUN (no Swift toolchain in this environment): Xcode build, swift test (AssessmentKit parity fixtures written,
+  MotorKit parity), Checks/linux/run.sh, Checks/linux/ui-typecheck.sh, Checks/check-on-mac.sh, device acceptance.
+NOT DONE: validation of the video estimates in older adults (they are never scored in the public build); validated
+  Chinese and Spanish questionnaire translations. See VALIDATION.md.
+IMPLEMENTED: full rename as a new app — bundle ID com.ziqingshi.movewell, version 1.0 (1), Xcode project / target /
+  scheme / module / folder MoveWell, background-task IDs com.ziqingshi.movewell.*, data folder MoveWell, repository
+  seesaw-earth/MoveWell, new app icon (Scripts/make-app-icon.py). Data-format identifiers from MoveGrow kept.

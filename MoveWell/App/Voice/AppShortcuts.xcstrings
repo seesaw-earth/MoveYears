@@ -1,0 +1,239 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Start my exercise in ${applicationName}" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringSet" : {
+            "state" : "new",
+            "values" : [
+              "Start my exercise in ${applicationName}",
+              "Start the exercise for today in ${applicationName}",
+              "Exercise with ${applicationName}"
+            ]
+          }
+        },
+        "es" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Empezar mi ejercicio en ${applicationName}",
+              "Empezar el ejercicio de hoy en ${applicationName}",
+              "Hacer ejercicio con ${applicationName}"
+            ]
+          }
+        },
+        "zh-Hans" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "用${applicationName}开始今天的锻炼",
+              "在${applicationName}里开始锻炼",
+              "用${applicationName}锻炼"
+            ]
+          }
+        }
+      }
+    },
+    "Open the exercise library in ${applicationName}" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringSet" : {
+            "state" : "new",
+            "values" : [
+              "Open the exercise library in ${applicationName}",
+              "Show the exercises in ${applicationName}"
+            ]
+          }
+        },
+        "es" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Abrir la biblioteca de ejercicios en ${applicationName}",
+              "Mostrar los ejercicios en ${applicationName}"
+            ]
+          }
+        },
+        "zh-Hans" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "打开${applicationName}的动作库",
+              "在${applicationName}里看全部动作"
+            ]
+          }
+        }
+      }
+    },
+    "Start the ${test} test in ${applicationName}" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringSet" : {
+            "state" : "new",
+            "values" : [
+              "Start the ${test} test in ${applicationName}",
+              "Do the ${test} test with ${applicationName}",
+              "Start a test in ${applicationName}"
+            ]
+          }
+        },
+        "es" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Empezar la prueba ${test} en ${applicationName}",
+              "Hacer la prueba ${test} con ${applicationName}",
+              "Empezar una prueba en ${applicationName}"
+            ]
+          }
+        },
+        "zh-Hans" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "用${applicationName}做${test}",
+              "在${applicationName}里开始${test}",
+              "用${applicationName}做测试"
+            ]
+          }
+        }
+      }
+    },
+    "Check my ${check} with ${applicationName}" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringSet" : {
+            "state" : "new",
+            "values" : [
+              "Check my ${check} with ${applicationName}",
+              "Check my ${check} in ${applicationName}",
+              "Start a guided check in ${applicationName}"
+            ]
+          }
+        },
+        "es" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Revisar mi ${check} con ${applicationName}",
+              "Revisar mi ${check} en ${applicationName}",
+              "Empezar una revisión guiada en ${applicationName}"
+            ]
+          }
+        },
+        "zh-Hans" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "用${applicationName}检查我的${check}",
+              "在${applicationName}里检查${check}",
+              "用${applicationName}做引导检查"
+            ]
+          }
+        }
+      }
+    },
+    "Show my trends in ${applicationName}" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringSet" : {
+            "state" : "new",
+            "values" : [
+              "Show my trends in ${applicationName}",
+              "Show my progress in ${applicationName}"
+            ]
+          }
+        },
+        "es" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Mostrar mi evolución en ${applicationName}",
+              "Ver mi progreso en ${applicationName}"
+            ]
+          }
+        },
+        "zh-Hans" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "在${applicationName}里看我的趋势",
+              "打开${applicationName}的趋势"
+            ]
+          }
+        }
+      }
+    },
+    "Open the report for the doctor in ${applicationName}" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringSet" : {
+            "state" : "new",
+            "values" : [
+              "Open the report for the doctor in ${applicationName}",
+              "Show the doctor report in ${applicationName}"
+            ]
+          }
+        },
+        "es" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Abrir el informe para el médico en ${applicationName}",
+              "Mostrar el informe para el médico en ${applicationName}"
+            ]
+          }
+        },
+        "zh-Hans" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "打开${applicationName}里给医生的报告",
+              "在${applicationName}里看给医生的报告"
+            ]
+          }
+        }
+      }
+    },
+    "When to get help in ${applicationName}" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringSet" : {
+            "state" : "new",
+            "values" : [
+              "When to get help in ${applicationName}",
+              "Open when to get help in ${applicationName}"
+            ]
+          }
+        },
+        "es" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Cuándo pedir ayuda en ${applicationName}",
+              "Abrir cuándo pedir ayuda en ${applicationName}"
+            ]
+          }
+        },
+        "zh-Hans" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "在${applicationName}里看什么时候要就医",
+              "打开${applicationName}的就医提示"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

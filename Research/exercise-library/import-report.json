@@ -1,0 +1,2183 @@
+{
+  "source": "https://github.com/shlomorsh/desk-break",
+  "revision": "8d475aa476b2c0e9ec6d09d8558faf17161e19ef",
+  "source_count": 435,
+  "converted_count": 50,
+  "entries": [
+    {
+      "id": "neck-rotation",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "neck-nod",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "front-raise",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "lateral-raise",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "biceps-curl",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "chair-neck-turn",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "chair-neck-nod",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "chair-front-raise",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "chair-lateral-raise",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "chair-biceps-curl",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "chair-neck-tilt",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "chair-chin-tuck",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "chair-shoulder-shrugs",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "chair-shoulder-rolls",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "chair-scapular-squeeze",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "chair-w-squeeze",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "chair-arm-circles",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "chair-hands-to-shoulders",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "chair-breathing-arms",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "chair-overhead-reach",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "chair-shoulder-press",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "chair-rowing",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "chair-cat-cow",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "chair-hip-hinge",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "chair-back-extension",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "chair-torso-circles",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "chair-side-bend",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "chair-twist",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "chair-reach-across",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "chair-punches",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "chair-overhead-punches",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "chair-reach-up-stretch",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "chair-upper-back-stretch",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "neck-side-tilt",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "chin-tuck",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "neck-half-circle",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "levator-stretch",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "shoulder-shrugs",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "shoulder-rolls-back",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "shoulder-rolls-forward",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "scapular-squeeze",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "arm-circles-small",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "y-raise",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "t-raise",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "w-squeeze",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "goalpost-rotation",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "standing-snow-angel",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "external-rotation",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "overhead-reach",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "arms-back-chest-stretch",
+      "status": "converted",
+      "reason": ""
+    },
+    {
+      "id": "pull-aparts",
+      "status": "deferred",
+      "reason": "Preview limit"
+    },
+    {
+      "id": "protraction-retraction",
+      "status": "deferred",
+      "reason": "Preview limit"
+    },
+    {
+      "id": "alternating-reach-forward",
+      "status": "deferred",
+      "reason": "Preview limit"
+    },
+    {
+      "id": "punches",
+      "status": "deferred",
+      "reason": "Preview limit"
+    },
+    {
+      "id": "overhead-punches",
+      "status": "deferred",
+      "reason": "Preview limit"
+    },
+    {
+      "id": "open-close-swings",
+      "status": "deferred",
+      "reason": "Preview limit"
+    },
+    {
+      "id": "sword-draw",
+      "status": "deferred",
+      "reason": "Preview limit"
+    },
+    {
+      "id": "hands-to-shoulders",
+      "status": "deferred",
+      "reason": "Preview limit"
+    },
+    {
+      "id": "elbow-circles",
+      "status": "deferred",
+      "reason": "Preview limit"
+    },
+    {
+      "id": "standing-side-bend-reach",
+      "status": "deferred",
+      "reason": "Preview limit"
+    },
+    {
+      "id": "torso-circles",
+      "status": "deferred",
+      "reason": "Preview limit"
+    },
+    {
+      "id": "seated-cat-cow",
+      "status": "deferred",
+      "reason": "Preview limit"
+    },
+    {
+      "id": "seated-spinal-twist",
+      "status": "deferred",
+      "reason": "Preview limit"
+    },
+    {
+      "id": "seated-side-bend",
+      "status": "deferred",
+      "reason": "Preview limit"
+    },
+    {
+      "id": "seated-back-extension",
+      "status": "deferred",
+      "reason": "Preview limit"
+    },
+    {
+      "id": "seated-side-reach-down",
+      "status": "deferred",
+      "reason": "Preview limit"
+    },
+    {
+      "id": "standing-cat-cow",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "hands-on-hips-side-bend",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "overhead-side-stretch-clasped",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "hip-shift-side-stretch",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "standing-trunk-twist",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "t-arms-trunk-rotation",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "loose-twist-arm-swings",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "diagonal-wood-chop",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "hip-hinge-arms-crossed",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "good-morning-bodyweight",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "hinge-reach-forward",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "hinge-y-raise",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "hinge-reverse-fly",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "hinge-row-no-weight",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "hinge-swimmer",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "standing-windmill-rotation",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "standing-back-extension",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "thoracic-reach-up",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "standing-c-curve",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "round-and-open",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "standing-roll-down",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "half-sun-salute",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "standing-pelvic-tilt",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "posture-reset",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "standing-bird-dog",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "standing-knee-hug",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "standing-cross-crunch",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "tall-reach-tiptoes",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "seated-forward-fold",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "balance-single-leg-stand",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "balance-foot-behind-hold",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "balance-knee-raise-hold",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "balance-slow-march",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "tree-pose-kickstand",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "tree-pose-calf",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "tree-pose-arms-up",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "heel-to-toe-stand",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "heel-to-toe-walk-in-place",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "balance-leg-swing-front-back",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "balance-leg-swing-side",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "clock-reach-foot",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "clock-reach-arm",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "balance-airplane-mild",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "balance-weight-shift-side",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "balance-toe-heel-rock",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "balance-heel-raise-hold",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "single-leg-head-turns",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "single-leg-arms-overhead",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "balance-side-leg-raise-hold",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "balance-back-leg-raise-hold",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "knee-raise-open-gate",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "side-step-and-hold",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "single-leg-cross-reach",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "single-leg-mini-hinge",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "tandem-arm-swings",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "march-in-place",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "high-knee-march",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "step-jack",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "boxer-shuffle",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "side-step-arm-swing",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "butt-kick-walk",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "skater-step-no-hop",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "standing-bicycle-crunch",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "grapevine",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "heel-dig-punch",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "reverse-toe-tap-reach",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "knee-lift-pull-down",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "side-leg-raise-arms",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "standing-side-crunch",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "low-front-kick",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "jab-cross-step",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "standing-uppercuts",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "hamstring-curl-arm-pull",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "step-touch-clap",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "calf-raise-arm-swing",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "lateral-shuffle-low",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "march-arm-circles",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "skier-swing",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "twist-march",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "standing-climber",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "fast-feet-small",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "cross-knee-tap",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "half-jack-arms",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "reverse-lunge-knee-drive",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "power-walk-arms-up",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "chair-march",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "chair-knee-extension",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "chair-straight-leg-raise",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "chair-ankle-pumps",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "chair-ankle-circles",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "chair-heel-raises",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "chair-toe-raises",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "chair-heel-toe-rock",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "chair-heel-taps",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "chair-fast-feet",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "chair-knees-open-close",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "chair-knee-hug",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "chair-hamstring-stretch",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "chair-figure-four",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "chair-leg-out-side",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "chair-knee-drive-twist",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "chair-jacks",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "chair-leg-pedal",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "chair-forward-fold",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "chair-windmill",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "chair-lean-back-hold",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "chair-chest-opener",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "chair-cross-body-stretch",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "chair-wrist-circles",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "chair-wrist-stretch",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "chair-knee-lift-arms-up",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "chair-star-reach",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-bounce-groove",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-two-step",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-body-roll",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-shoulder-bounce",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-arm-wave",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-dab",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-floss-gentle",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-running-man-step",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-cabbage-patch",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-raise-the-roof",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-rap-swag-nod",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-step-touch-clap",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-sprinkler",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-disco-point",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-robot-arms",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-pump-it",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-drop-the-mouse",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-side-sway",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-heel-tap",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-shoulder-shimmy",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-chest-pop",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-head-bob",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-rolling-hands",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-hands-up-sway",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-shopping-cart",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-twist-gentle",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-small-front-kick",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-the-swim",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-hitchhike",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-brush-shoulders",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-bboy-stance-bounce",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-carlton",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-macarena",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-ymca",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dance-overhead-clap",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "pelvic-tilt-lying",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "glute-bridge",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "knee-to-chest-single",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "knees-to-chest-hug",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "supine-twist",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "knee-sways",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "dead-bug",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "lying-arm-reach",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "heel-slides",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "straight-leg-raise",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "leg-lowers",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "supine-marching",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "toe-taps",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "slow-bicycle-legs",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "lying-hamstring-stretch",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "figure-four-stretch",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "lying-snow-angel",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "lying-full-stretch",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "lying-ankle-pumps",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "gentle-curl-up",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "happy-baby",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "clam-shell",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "side-lying-leg-lift",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "side-lying-inner-thigh",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "side-leg-swing",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "open-book",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "side-lying-quad-stretch",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "prone-superman",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "prone-opposite-lift",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "prone-swimmers",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "prone-y-raise",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "prone-w-squeeze",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "sphinx",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "gentle-cobra",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "prone-leg-lift",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "prone-heel-to-seat",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "cat-cow",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "bird-dog",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "bird-dog-easy",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "thread-the-needle",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "child-pose",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "fours-rock-back",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "fire-hydrant",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "donkey-kick",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "fours-tail-wag",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "knee-plank",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-butterfly-stretch",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-butterfly-knee-flaps",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-butterfly-forward-lean",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-long-sit-forward-fold",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-soft-knee-forward-fold",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-head-to-knee-easy",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-flexed-foot-hamstring",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-straddle-side-reach",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-straddle-forward-lean",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-straddle-reach-to-foot",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-straddle-twist",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-cross-legged-twist",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-cross-legged-side-bend",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-cross-legged-forward-walk",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-cross-legged-arm-breath",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-cross-legged-torso-circles",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-cross-legged-cat-cow",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-cross-legged-knee-folds",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-staff-pose",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-gentle-v-sit",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-easy-boat-hold",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-boat-one-leg-reach",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-lean-back-leg-lift",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-lean-back-scissors",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-lean-back-open-close-scissors",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-lean-back-marching",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-knee-windshield-wipers",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-seated-figure-four",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-ankle-pumps",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-ankle-circles",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-alternate-toe-point-flex",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-leg-roll-in-out",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-heel-slides",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-knee-hug-to-chest",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-knees-to-chest-rock-back",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-hug-knees-side-sway",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-bent-knee-spinal-twist",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-long-sit-side-bend",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-butterfly-twist",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "floor-seated-chest-opener",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-stage-dive",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-mouse-drop",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-backflip",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-cartwheel",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-dramatic-faint",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-superhero-landing",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-code-works-victory",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-facepalm",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-slow-motion-run",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-moonwalk",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-chicken-dance",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-zombie-walk",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-t-rex-arms",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-air-guitar",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-sumo-stomp",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-keyboard-smash",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-it-compiles-fist-pump",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-sneaky-tiptoe",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-grand-bow",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-whatever-shrug",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-dab",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-floss",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-robot-dance",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-big-sneeze",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-penguin-waddle",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-disco-point",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-surrender-to-bug",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-monkey",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-air-swim",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-floor-tantrum",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-sleepy-nod-off",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-mosquito-clap",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-flamingo",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-walk-like-egyptian",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-hot-floor",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-wet-dog-shake",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-peekaboo",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-muscle-flex",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "funny-banana-slip",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "standing-hip-circles",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "hip-side-shift",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "front-leg-swing",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "standing-side-leg-swing",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "small-leg-circles",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "hip-gate-open",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "hip-gate-close",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "side-leg-raise",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "back-leg-raise",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "standing-fire-hydrant",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "standing-knee-raise",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "knee-lift-march",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "standing-hamstring-curl",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "heel-kicks",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "forward-toe-taps",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "back-toe-taps",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "side-step-taps",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "mini-squat",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "sit-back-squat",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "mini-squat-hold",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "wide-mini-squat",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "squat-to-calf-raise",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "shallow-split-squat",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "hip-hinge",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "hinge-reach",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "calf-raise",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "toe-raise",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "single-calf-raise-supported",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "ankle-circles",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "ankle-pumps-standing",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "standing-hamstring-stretch",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "standing-quad-stretch",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "lunge-hip-flexor-stretch",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "lunge-stretch-reach",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "wall-calf-stretch",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "inner-thigh-stretch",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "knee-to-chest-hip-stretch",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "cross-leg-side-stretch",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "single-leg-balance",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "easy-tree-pose",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "trap-stretch",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "cross-body-stretch",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "overhead-triceps-stretch",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "self-hug",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "chest-opener-clasp",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "arm-pendulum",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "triceps-kickback",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "forearm-rotation",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "wrist-circles",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "wrist-flexor-stretch",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "wrist-extensor-stretch",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "mountain-pose-breath",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "upward-salute-gentle",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "standing-crescent-side-bend",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "chair-pose-gentle",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "chair-pose-prayer-twist",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "warrior-1-gentle",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "warrior-2",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "reverse-warrior-gentle",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "extended-side-angle-gentle",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "triangle-pose",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "warrior-3-gentle",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "pyramid-pose-soft",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "goddess-pose-gentle",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "tree-pose-hands-heart",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "yoga-tree-kickstand",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "standing-forward-fold-soft",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "sun-salutation-standing",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "sun-salutation-floor",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "table-to-downward-dog",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "downward-dog-pedal",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "plank-on-knees",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "plank-full",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "plank-to-down-dog-flow",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "baby-cobra",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "cobra-to-child-flow",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "locust-gentle",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "yoga-child-pose",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "yoga-cat-cow",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "low-lunge-kneeling",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "gate-pose-kneeling",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "reclined-pigeon",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "bridge-pose-hold",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "yoga-happy-baby",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "supine-knee-twist",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "legs-up-pose",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "reclined-butterfly",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "savasana-rest",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "yoga-seated-fold-soft",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "head-to-knee-soft",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "butterfly-seated-lean",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "wide-leg-seated-fold",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "easy-seat-breath-arms",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "seated-side-bend-cross",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "seated-twist-easy",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "yoga-easy-boat",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    },
+    {
+      "id": "staff-pose-yoga",
+      "status": "deferred",
+      "reason": "Outside selected upper-body review list"
+    }
+  ]
+}

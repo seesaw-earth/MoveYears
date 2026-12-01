@@ -1,0 +1,106 @@
+{
+  "envelope": {
+    "causationEffectID": "the effect answered, if any",
+    "id": "UUID",
+    "identity": "sessionID, instanceID, trialID, attemptID (UUIDs)",
+    "producerID": "string",
+    "producerSequence": "integer from 1, per producer",
+    "time": {
+      "domain": "the clock (touchHostUptime …)",
+      "seconds": "on that clock"
+    }
+  },
+  "events": {
+    "acquisitionReady": {},
+    "artifactsCommitted": {
+      "manifest": "sha256 of the raw evidence manifest"
+    },
+    "attemptBegan": {
+      "trial": "the definition's trial id; the attempt's IDs are in the envelope"
+    },
+    "cleanupConfirmed": {},
+    "cueDelivered": {
+      "source": "what the cue time is (speechStarted …)"
+    },
+    "deadlineReached": {},
+    "eligibilityEvaluated": {
+      "conditions": "condition id → satisfied | notSatisfied | unknown"
+    },
+    "instructionsAcknowledged": {
+      "revision": "the instruction revision read"
+    },
+    "resultCommitted": {
+      "receipt": "the instance ID the result was saved under"
+    },
+    "resultConfirmed": {},
+    "safetyInterruption": {
+      "reason": "words"
+    },
+    "setupConfirmed": {
+      "capabilities": "capabilities available"
+    },
+    "startRequested": {},
+    "stopRequested": {
+      "reason": "words"
+    },
+    "touchDown": {
+      "x": "screen points",
+      "y": "screen points"
+    },
+    "touchUp": {},
+    "trialRecorded": {}
+  },
+  "generator": "ProtocolLibrary/compile.py 1",
+  "measurements": {
+    "touch.tapMetrics@1.0.0": {
+      "coordinateSystem": "screen points of the frozen drawing area, origin top left, y down",
+      "implementation": "MoveWell/Assessment/TouchMeasures.swift#TouchMeasures.taps",
+      "outputs": [
+        {
+          "name": "taps",
+          "unit": "count"
+        },
+        {
+          "name": "hits",
+          "unit": "count"
+        },
+        {
+          "name": "misses",
+          "unit": "count"
+        },
+        {
+          "meaning": "two hits in a row on the same circle",
+          "name": "alternation_errors",
+          "unit": "count"
+        },
+        {
+          "name": "rate_hz",
+          "unit": "1/s"
+        },
+        {
+          "at a fixed 0.16 mm per point (approximate)": null,
+          "meaning": "mean distance from the nearer circle's centre",
+          "name": "error_mm",
+          "unit": "mm"
+        },
+        {
+          "name": "dwell_ms",
+          "unit": "ms"
+        },
+        {
+          "name": "interval_ms",
+          "unit": "ms"
+        },
+        {
+          "name": "interval_cv",
+          "unit": "1"
+        },
+        {
+          "meaning": "taps in the last 10 s against the first 10 s",
+          "name": "change_pct",
+          "unit": "%"
+        }
+      ]
+    }
+  }
+}

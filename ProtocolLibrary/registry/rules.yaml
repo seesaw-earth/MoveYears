@@ -1,0 +1,13 @@
+# Rules referenced by protocols: quality gates and platform policies.
+- id: touch.completeTimingWindow
+  version: '1.0.0'
+  kind: qualityGate
+  meaning: Both hands completed their window (cue + 30 s) without a stop, an interruption or a change of the drawing area; the cue and the touches on one clock.
+- id: touch.geometryConsistency
+  version: '1.0.0'
+  kind: qualityGate
+  meaning: The circles and the area are those frozen when the attempt started; a new width, or an area they no longer fit, cancels the attempt.
+- id: movewell.platform.safety
+  version: '1.0.0'
+  kind: platformPolicy
+  meaning: Stop from any state, at once (devices first); a stopped or interrupted attempt is never a completed result; unknown safety conditions are not satisfied; no physical effect repeated or resumed after a relaunch.

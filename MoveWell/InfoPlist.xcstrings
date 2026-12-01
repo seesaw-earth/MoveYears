@@ -1,0 +1,198 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "APP_NAME_SYNONYM_1" : {
+      "comment" : "Another name a person may say to Siri: the two words apart in English and Spanish; the English name in Chinese.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Move Years"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Move Years"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MoveYears"
+          }
+        }
+      }
+    },
+    "APP_NAME_SYNONYM_1_HINT" : {
+      "comment" : "How the alternative name sounds.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "move years"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "move years"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "move years"
+          }
+        }
+      }
+    },
+    "APP_NAME_SYNONYM_2" : {
+      "comment" : "Another name a person may say to Siri: the Chinese name in pinyin for English and Spanish; the English name as two words in Chinese.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Changdong"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Changdong"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Move Years"
+          }
+        }
+      }
+    },
+    "CFBundleDisplayName" : {
+      "comment" : "The name under the icon: MoveYears, and 常动 in Chinese. Siri answers to it (and to INAlternativeAppNames).",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "MoveYears"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MoveYears"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "常动"
+          }
+        }
+      }
+    },
+    "CFBundleName" : {
+      "comment" : "Bundle name",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "MoveWell"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "MoveYears"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "常动"
+          }
+        }
+      }
+    },
+    "NSCameraUsageDescription" : {
+      "comment" : "Camera permission prompt",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MoveYears uses the camera to record movement tests and videos for your doctor, and to show you beside the exercise figure. Everything stays on this iPhone."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MoveYears usa la cámara para grabar las pruebas de movimiento y videos para su médico, y para mostrarle junto a la figura del ejercicio. Todo se queda en este iPhone."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "常动使用相机录制运动功能测试和给医生看的视频，并在锻炼时把您显示在示范人物旁边。一切只留在这台 iPhone 上。"
+          }
+        }
+      }
+    },
+    "NSMicrophoneUsageDescription" : {
+      "comment" : "Microphone permission prompt (the unattended mode's start beep)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MoveYears listens for the start beep of a timed test done on your own, to start the clock when it is heard. Nothing is recorded or kept."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MoveYears escucha el pitido de inicio de una prueba cronometrada que hace por su cuenta, para empezar a contar cuando se oye. No se graba ni se guarda nada."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自己做计时测试时，常动用麦克风听“开始”提示音，在听到的那一刻开始计时。不录音，也不保存任何声音。"
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryAddUsageDescription" : {
+      "comment" : "Photos add-only permission prompt",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MoveYears saves the videos and images you export to your photo library when you tap Save to Photos."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MoveYears guarda en su fototeca los videos y las imágenes que exporte cuando toque Guardar en Fotos."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "当您轻点“存储到‘照片’”时，常动会把您导出的视频和图片存储到照片图库。"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

@@ -1,0 +1,697 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://movewell.example/protocol-definition/1.0.0",
+  "title": "MoveWell compiled protocol definition, schema 1.0.0",
+  "description": "The restricted JSON a compiled protocol definition must be (ProtocolLibrary/compile.py checks it; ProtocolKit's validator checks the graph and the rules a schema cannot). Integers only, no expressions from outside.",
+  "$defs": {
+    "ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ref"
+      ],
+      "properties": {
+        "ref": {
+          "type": "string",
+          "pattern": "^[a-z][A-Za-z0-9]*(\\.[a-z][A-Za-z0-9]*)+@(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$"
+        }
+      }
+    },
+    "guard": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "all"
+          ],
+          "properties": {
+            "all": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/guard"
+              },
+              "minItems": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "any"
+          ],
+          "properties": {
+            "any": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/guard"
+              },
+              "minItems": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "not"
+          ],
+          "properties": {
+            "not": {
+              "$ref": "#/$defs/guard"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "predicate"
+          ],
+          "properties": {
+            "predicate": {
+              "type": "string",
+              "pattern": "^[a-z][A-Za-z0-9]*(\\.[a-z][A-Za-z0-9]*)+$"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "compare"
+          ],
+          "properties": {
+            "compare": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "fact",
+                "op",
+                "value"
+              ],
+              "properties": {
+                "fact": {
+                  "type": "string",
+                  "pattern": "^[a-z][A-Za-z0-9]*(\\.[a-z][A-Za-z0-9]*)+$"
+                },
+                "op": {
+                  "enum": [
+                    "eq",
+                    "ne",
+                    "lt",
+                    "le",
+                    "gt",
+                    "ge"
+                  ]
+                },
+                "value": {
+                  "type": "integer"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "state": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][A-Za-z0-9]*$"
+        },
+        "attemptEntry": {
+          "type": "boolean"
+        },
+        "acceptsSamples": {
+          "type": "boolean"
+        },
+        "acceptsLifts": {
+          "type": "boolean"
+        },
+        "physical": {
+          "type": "boolean"
+        },
+        "stopping": {
+          "type": "boolean"
+        },
+        "terminal": {
+          "enum": [
+            "completed",
+            "interrupted",
+            "canceled",
+            "committed"
+          ]
+        }
+      }
+    },
+    "transition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "from",
+        "on",
+        "to"
+      ],
+      "properties": {
+        "from": {
+          "type": "string",
+          "pattern": "^[a-z][A-Za-z0-9]*$"
+        },
+        "on": {
+          "type": "string",
+          "pattern": "^[a-z][A-Za-z0-9]*$"
+        },
+        "to": {
+          "type": "string",
+          "pattern": "^[a-z][A-Za-z0-9]*$"
+        },
+        "guard": {
+          "$ref": "#/$defs/guard"
+        },
+        "effects": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "requestDevices",
+              "deliverCue",
+              "scheduleDeadline",
+              "stopAcquisition",
+              "releaseResources",
+              "commitArtifacts",
+              "publishResult"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "priority": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        }
+      }
+    }
+  },
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "id",
+    "version",
+    "status",
+    "title",
+    "source",
+    "intendedUse",
+    "population",
+    "execution",
+    "acquisition",
+    "safety",
+    "measurements",
+    "qualityGates",
+    "resultPolicy",
+    "presentation",
+    "compatibility",
+    "publication",
+    "workflow",
+    "dependencies"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0.0"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][A-Za-z0-9]*(\\.[a-z][A-Za-z0-9]*)+$"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$"
+    },
+    "status": {
+      "enum": [
+        "experimental",
+        "confirmed",
+        "validated"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "implementation",
+        "relationship",
+        "reference",
+        "revision",
+        "digitalAdaptation"
+      ],
+      "properties": {
+        "implementation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "relationship": {
+          "type": "string",
+          "pattern": "^[a-z][A-Za-z0-9]*$"
+        },
+        "reference": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "digitalAdaptation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "measurement": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "intendedUse": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "population": {
+      "type": "string",
+      "minLength": 1
+    },
+    "execution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "modes",
+        "requiredCapabilities",
+        "trials",
+        "nominalDurationMs",
+        "interruptionPolicy",
+        "attemptLimitPerTrial"
+      ],
+      "properties": {
+        "modes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "requiredCapabilities": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "trials": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z][A-Za-z0-9]*$"
+              },
+              "hand": {
+                "enum": [
+                  "left",
+                  "right"
+                ]
+              }
+            }
+          }
+        },
+        "nominalDurationMs": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 86400000
+        },
+        "interruptionPolicy": {
+          "const": "invalidateCurrentAttempt"
+        },
+        "attemptLimitPerTrial": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10
+        }
+      }
+    },
+    "acquisition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "timeDomain",
+        "cue",
+        "window",
+        "preserveRawEvents",
+        "geometry"
+      ],
+      "properties": {
+        "timeDomain": {
+          "enum": [
+            "touchHostUptime",
+            "hostUptime",
+            "videoPTS",
+            "audioHostTime"
+          ]
+        },
+        "cue": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "source",
+            "kind"
+          ],
+          "properties": {
+            "source": {
+              "type": "string",
+              "pattern": "^[a-z][A-Za-z0-9]*$"
+            },
+            "kind": {
+              "enum": [
+                "proxy",
+                "measured"
+              ]
+            }
+          }
+        },
+        "window": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "lengthMs",
+            "inclusion"
+          ],
+          "properties": {
+            "lengthMs": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 86400000
+            },
+            "inclusion": {
+              "enum": [
+                "touchDownClosed"
+              ]
+            }
+          }
+        },
+        "preserveRawEvents": {
+          "type": "boolean"
+        },
+        "geometry": {
+          "const": "freezePerAttempt"
+        }
+      }
+    },
+    "safety": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "requiredConditions",
+        "unknownHandling",
+        "platformPolicy"
+      ],
+      "properties": {
+        "requiredConditions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][A-Za-z0-9]*(\\.[a-z][A-Za-z0-9]*)+$"
+          },
+          "uniqueItems": true
+        },
+        "unknownHandling": {
+          "const": "notSatisfied"
+        },
+        "platformPolicy": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "ref"
+          ],
+          "properties": {
+            "ref": {
+              "type": "string",
+              "pattern": "^[a-z][A-Za-z0-9]*(\\.[a-z][A-Za-z0-9]*)+@(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$"
+            }
+          }
+        }
+      }
+    },
+    "measurements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "ref"
+        ],
+        "properties": {
+          "ref": {
+            "type": "string",
+            "pattern": "^[a-z][A-Za-z0-9]*(\\.[a-z][A-Za-z0-9]*)+@(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$"
+          }
+        }
+      },
+      "uniqueItems": true
+    },
+    "qualityGates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "ref"
+        ],
+        "properties": {
+          "ref": {
+            "type": "string",
+            "pattern": "^[a-z][A-Za-z0-9]*(\\.[a-z][A-Za-z0-9]*)+@(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$"
+          }
+        }
+      },
+      "uniqueItems": true
+    },
+    "resultPolicy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "clinicalScoring",
+        "missingTrace",
+        "preserveExperimentalStatus"
+      ],
+      "properties": {
+        "clinicalScoring": {
+          "enum": [
+            "prohibited",
+            "allowed"
+          ]
+        },
+        "missingTrace": {
+          "const": "incompleteEvidence"
+        },
+        "preserveExperimentalStatus": {
+          "type": "boolean"
+        }
+      }
+    },
+    "presentation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "instructionRevision",
+        "instructionKeys"
+      ],
+      "properties": {
+        "instructionRevision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "instructionKeys": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      }
+    },
+    "compatibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "acquisition",
+        "measurement",
+        "scoring",
+        "longitudinal",
+        "notes"
+      ],
+      "properties": {
+        "acquisition": {
+          "enum": [
+            "equivalent",
+            "conditionallyComparable",
+            "bridgeValidationRequired",
+            "notComparable",
+            "unknown",
+            "notApplicable"
+          ]
+        },
+        "measurement": {
+          "enum": [
+            "equivalent",
+            "conditionallyComparable",
+            "bridgeValidationRequired",
+            "notComparable",
+            "unknown",
+            "notApplicable"
+          ]
+        },
+        "scoring": {
+          "enum": [
+            "equivalent",
+            "conditionallyComparable",
+            "bridgeValidationRequired",
+            "notComparable",
+            "unknown",
+            "notApplicable"
+          ]
+        },
+        "longitudinal": {
+          "enum": [
+            "equivalent",
+            "conditionallyComparable",
+            "bridgeValidationRequired",
+            "notComparable",
+            "unknown",
+            "notApplicable"
+          ]
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "publication": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "claim",
+        "publicBuild",
+        "researchBuild"
+      ],
+      "properties": {
+        "claim": {
+          "enum": [
+            "experimental",
+            "confirmed",
+            "validated"
+          ]
+        },
+        "publicBuild": {
+          "enum": [
+            "hidden",
+            "descriptiveOnly",
+            "scored"
+          ]
+        },
+        "researchBuild": {
+          "enum": [
+            "hidden",
+            "descriptiveOnly",
+            "scored"
+          ]
+        }
+      }
+    },
+    "workflow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "version",
+        "initial",
+        "states",
+        "transitions"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][A-Za-z0-9]*(\\.[a-z][A-Za-z0-9]*)+$"
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$"
+        },
+        "initial": {
+          "type": "string",
+          "pattern": "^[a-z][A-Za-z0-9]*$"
+        },
+        "states": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/state"
+          }
+        },
+        "transitions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/transition"
+          }
+        }
+      }
+    },
+    "dependencies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "ref",
+          "contentHash"
+        ],
+        "properties": {
+          "ref": {
+            "type": "string",
+            "minLength": 3
+          },
+          "contentHash": {
+            "type": "string",
+            "pattern": "^sha256:[0-9a-f]{64}$"
+          }
+        }
+      }
+    }
+  }
+}

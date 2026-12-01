@@ -1,0 +1,41 @@
+{
+  "format": "movewell.protocol-lock/1",
+  "generator": "ProtocolLibrary/compile.py 1",
+  "protocols": [
+    {
+      "contentHash": "sha256:bd661a46f3d372cf4bbc7464dd586d255758906bce44c26377861e69fe71e00c",
+      "dependencies": [
+        {
+          "contentHash": "sha256:9ce4f28100069ade18315e272765cd6dc0842e53e1088ef46899a8e4678e433e",
+          "ref": "movewell.platform.safety@1.0.0"
+        },
+        {
+          "contentHash": "sha256:dec63ab164051a7ade457829ccfd24abaf6b01bf442e306b01d62bd79a0b583f",
+          "ref": "screenTap.workflow@0.1.0"
+        },
+        {
+          "contentHash": "sha256:67e743c51effbecf3a03f0f48bd6e165df980a6e180a752b10dd5806d198bc99",
+          "ref": "touch.completeTimingWindow@1.0.0"
+        },
+        {
+          "contentHash": "sha256:20530483b218b9aa30012742e620aafd0ef8851f076a7b8d8dfc195aa0c30f2e",
+          "ref": "touch.geometryConsistency@1.0.0"
+        },
+        {
+          "contentHash": "sha256:edf9695550f0042ab10601fb542078c0183fefcddbd54769e5826878af417a44",
+          "ref": "touch.tapMetrics@1.0.0"
+        }
+      ],
+      "file": "screenTap.protocol.json",
+      "id": "moveyears.assessment.screenTap",
+      "status": "experimental",
+      "version": "0.1.1"
+    }
+  ],
+  "schema": {
+    "contentHash": "sha256:9b8c7f6589da42f947d4fa37e8b303a7d3e43b765cd634836071590dc8573362",
+    "dialect": "https://json-schema.org/draft/2020-12/schema",
+    "file": "ProtocolLibrary/schema/protocol-definition.schema.json",
+    "validator": "jsonschema>=4.18 (Draft202012Validator)"
+  }
+}
