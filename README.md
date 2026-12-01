@@ -1,31 +1,106 @@
-# MoveYears · 常动 1.0 — a personal movement intelligence platform
+<p align="center">
+  <img src=".github/readme/icon.png" width="112" alt="MoveYears app icon">
+</p>
 
-**Understand how you move. Keep doing what you love.** · 了解自己的运动能力，继续做自己喜欢的事情。
+<h1 align="center">MoveYears: Movement &amp; Mobility</h1>
 
-**MoveYears · 常动** helps an adult of any age understand how they move and how that changes over the years. It has three
-parts, each with its own colour and symbol on every screen: **Exercise** (vermilion) — fifty movements to follow with a
-3D figure, weekly plans and a stamp on each day moved; **Checks** (indigo) — the standard movement tests clinics use
-with older adults; **Records** (teal) — the videos and the results over time. Seven Siri shortcuts open a part of the
-app by voice.
+<p align="center">
+  <b>Understand how you move. Keep doing what you love.</b><br>
+  了解自己的运动能力，继续做自己喜欢的事情。
+</p>
 
-> **The name.** The product was named MoveYears · 常动 on 2026-11-29. `MoveWell` was the working name and remains where
-> it is what the app is to Xcode and to its own files — the Xcode project, target and module, the data folder —
-> and in the documents written before that date. The bundle identifier is `com.ziqingshi.moveyears` and the
-> repository and its pages are `seesaw-earth/MoveYears` (both changed the same day, before the first upload). Everything a person reads in the app says MoveYears, or 常动 in Chinese (`MoveWell/App/Brand.swift`).
+<p align="center">
+  <a href="https://apps.apple.com/us/app/moveyears-movement-mobility/id6840822598"><img src="https://img.shields.io/badge/App%20Store-Download-0D96F6?logo=apple&logoColor=white" alt="Download on the App Store"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0-blue" alt="License: AGPL-3.0"></a>
+  <img src="https://img.shields.io/badge/iOS-17%2B-black?logo=apple&logoColor=white" alt="iOS 17 or later">
+</p>
 
-**MoveYears** guides the standard movement tests that clinics use with older adults, at home, on an iPhone: Timed Up and Go, five chair stands, the 30-second chair stand, the four-stage balance test, a 4-metre walk and a tremor recording, plus seven optional neurological movement tests recorded for the doctor and never scored (arm drift and finger-to-nose, hand and foot movements, two-target tapping and spiral drawing on the touchscreen, a ten-step heel-to-toe walk, toe and heel walking), a mode for doing the tests on one's own with the phone on a stand and a TV as the screen (only the tests that are safe alone; timed tests checked frame by frame by a person before they count), the falls questions, FRAIL, SARC-F, grip and calf measurements and a ladder of twelve everyday abilities. It compares each result with the published guidelines it comes from, shows the source of every cut-off, judges changes against each test's measurement error, and prepares a report for the doctor (PDF, FHIR R4, CSV).
+<p align="center">
+  <a href="https://seesaw-earth.github.io/MoveYears/">Website</a> ·
+  <a href="https://seesaw-earth.github.io/MoveYears/privacy.html">Privacy</a> ·
+  <a href="https://seesaw-earth.github.io/MoveYears/support.html">Support</a> ·
+  <a href="https://apps.apple.com/us/app/moveyears-movement-mobility/id6840822598">App Store</a>
+</p>
 
-It is free and open source, made for the general public — the person, a family member or friend, or a health professional doing a home visit — and built to the standards a clinician would expect: protocols, cut-offs and wording follow the original instruments.
+<p align="center">
+  <a href="https://seesaw-earth.github.io/MoveYears/"><img src="docs/moveyears-promo-poster.jpg" width="820" alt="The setup: the TV shows a 3D figure, the iPhone stands in front of it and films you from about 2 metres, and you choose by raising a hand"></a>
+</p>
 
-MoveYears is built on **MoveGrow** (a baby-movement journal by the same author): the recorder, the on-device 3D pose pipeline (InstantHMR / YOLO26l-pose), the analysis queue and the localisation system are MoveGrow's. Copyright © 2026 Ziqing Shi.
+MoveYears is a free iPhone app for exercise and movement tests at home. Follow a 3D figure, film yourself if you
+want to, and see how you moved in 3D. Everything runs on the phone: no account, no cloud service, no ads or tracking.
 
-The clinical requirements and the reasoning behind them are in **`MOVEWELL_SPEC.md`** (Chinese). What has and has not been verified is in **`VALIDATION.md`**.
+## What it does
 
-## License
+- **Exercise.** 50 neck, upper-body and trunk movements, seated or standing, shown by a 3D figure you follow along
+  with. Weekly plans, your own routines, and a stamp on each day you moved.
+- **Checks.** The movement tests clinicians use with older adults, step by step with spoken instructions: Timed Up and
+  Go, chair stands, standing balance, a 4-metre walk and more. Every cut-off is shown with its published source.
+- **Records.** Your videos and results over months and years, compared with your own earlier self, and a report for
+  your doctor as PDF, FHIR R4 or CSV.
 
-AGPL-3.0 — see `LICENSE`, `THIRD_PARTY_NOTICES.md` and `LICENSE_COMPATIBILITY_NOTE.md`. The app uses the official `UltralyticsYOLO` Swift package (8.9.15) and the YOLO26l-pose Core ML model under the AGPL path.
+<p align="center">
+  <img src=".github/readme/follow.jpg" width="49%" alt="Following a 3D figure, with the front camera showing you beside it">
+  <img src=".github/readme/tracking.jpg" width="49%" alt="A filmed neck rotation with its head-turn curve, tracked in 3D">
+</p>
+<p align="center">
+  <img src=".github/readme/hand.jpg" width="49%" alt="Choosing with a raised hand: the live pose follows the wrist, a ring fills on the choice">
+  <img src=".github/readme/library.jpg" width="49%" alt="Six exercises from the library, each with the measure it is filmed for">
+</p>
 
-## What the app does
+## Set up with a TV
+
+1. **Your TV is the screen:** Screen Mirroring or a cable.
+2. **Your iPhone is the eye:** upright on a stand in front of the TV, back camera towards you.
+3. **Stand about 2 m from the phone.** For upper-body exercises you can sit at a table, about 1 m away.
+4. **Your hand is the remote:** raise it a little, move it towards a choice, hold it until the ring is full.
+
+Filming and choosing by hand are experimental and stay off until you turn on *Settings › Recorded exercise*.
+
+## How it works
+
+- **While you exercise.** A small YOLO pose model (yolo26n-pose) follows your wrists live, so you can choose by
+  hand. It is switched off while an exercise plays, so raising your arms never skips anything, and it follows only
+  the person being filmed.
+- **After you film, when you ask.** InstantHMR reconstructs your body in 3D from the video, on the phone
+  (*Records › Videos to analyse*). Each exercise is measured on the movement it is about: 12 measures in all, such
+  as a head turn against the shoulders or how high each arm rose. Zero is your own start position, the number is the
+  middle of your demonstrations, and anything under 5° or 1 cm reads "no clear movement".
+- **Checks.** Only values measured the standard way are compared with cut-offs or scored. The video's own estimates
+  are labelled experimental and shown beside them.
+
+## Privacy
+
+No account and no cloud service. Videos, results and questionnaires stay on the iPhone and leave it only when you
+share them. Read the [privacy policy](https://seesaw-earth.github.io/MoveYears/privacy.html).
+
+## Not a medical device
+
+MoveYears does not diagnose. The video measures are experimental estimates: not checked against a goniometer or a
+motion-capture system, never scored and never compared with a norm. The exercise animations are teaching
+prototypes, not a prescription.
+
+## Build from source
+
+1. Open `MoveWell.xcodeproj` in the current Xcode (iOS 17 or later). The project, target and module keep the
+   working name *MoveWell*; everything a person sees says MoveYears.
+2. Let Xcode resolve the `UltralyticsYOLO` package (8.9.15).
+3. Choose your team under *Signing & Capabilities* and change the bundle ID `com.ziqingshi.moveyears` to one of
+   your own.
+4. Build and run on an iPhone.
+
+### Models
+
+No model is stored in this repository. Each one has a pinned source and licence in
+[`MODEL_PROVENANCE.md`](MODEL_PROVENANCE.md).
+
+| Model | Used for | How it gets into the app | Without it |
+|---|---|---|---|
+| YOLO26l-pose (Ultralytics, AGPL-3.0) | 2D pose in the video analysis | The *Bundle YOLO Pose Model* build phase downloads the official release and checks its SHA-256 | The build stops |
+| InstantHMR Medium and MHR (weights: Meta SAM License; code: Apache-2.0) | The 3D body, the 3D figure and the exercise measures | Convert them as in [`INSTANTHMR.md`](INSTANTHMR.md); a build phase compiles them from `~/Downloads/coreml` | A development build analyses in 2D with YOLO26l-pose; an archive stops |
+| yolo26n-pose (Ultralytics, AGPL-3.0) | The live view: choosing by hand, the setup check | Export it as in `MODEL_PROVENANCE.md` and put it in `MoveWell/Live/Models/` | The app uses Apple Vision's body pose |
+
+<details>
+<summary><b>Checks in detail</b>: programmes, tests and standards</summary>
 
 | Program | Contents | Standards |
 |---|---|---|
@@ -76,7 +151,10 @@ moves. `motions.json` is the one copy of the motion data (`Research/exercise-lib
 
 **Where cut-offs live.** `MoveWell/Assessment/Resources/standards.json` — every number with its framework, operator, sex where relevant, and source (DOI/URL). The Swift module `MoveWell/Assessment` (Foundation only; also built as the `AssessmentKit` Swift package target) reads it, scores questionnaires and SPPB, stratifies falls risk, follows the sarcopenia pathways, and computes the video estimates from 3D or 2D pose tracks. `Research/elder-assessment` is the Python reference it is checked against.
 
-## Code map
+</details>
+
+<details>
+<summary><b>Code map</b></summary>
 
 - `MoveWell/Assessment/` — standards, scoring, body series and video measures (pure Swift, Foundation only).
 - `MoveWell/Features/Checks/` — the Checks tab (`ChecksHomeView`: the guided checks first, in one line each; then the video tests as tiles and the questionnaires as small icons with how long ago, each group folded into a row that opens in place), one test's page (`TestHubView`), test runner (`TestRunView`), a test from a video chosen in Photos (`ImportTestView`), programs (`CheckFlows`), questionnaires, result screens, abilities, Progress tab, report (`ClinicianReport`), help page, profile, voice guide.
@@ -116,38 +194,10 @@ moves. `motions.json` is the one copy of the motion data (`Research/exercise-lib
 - `DATA_RECOVERY_CONTRACT.md` — what is promised about not losing recordings, analyses and results, and how it is checked.
 - `MoveWell/Motor/` — MoveGrow's infant movement rule engine. It describes infants, so it does not run in the public MoveYears build (`LocalStore.ruleBook` is nil there); it is kept as a library and for research builds.
 
-## Open in Xcode
+</details>
 
-1. Open `MoveWell.xcodeproj` in the current Xcode (iOS 17 deployment target).
-2. Let Xcode resolve `UltralyticsYOLO` 8.9.15.
-3. Choose your team under Signing & Capabilities.
-4. Register the bundle ID `com.ziqingshi.moveyears` for your team (see `APP_STORE_SUBMISSION.md`).
-5. Build. The *Bundle YOLO Pose Model* phase downloads the pinned model on the Mac, checks its SHA-256, compiles it and bundles it; InstantHMR models are bundled when present (`INSTANTHMR.md`).
-
-> **Built in Xcode, not yet tested on a device.** A Debug build for a device passed in Xcode 27.2 (iOS 27.2 SDK) on 2026-11-26 with no errors; its three warnings are fixed in this tree. The Foundation-only core (assessment, pose pipeline, analysis queue, storage, Follow Along's timeline) also passes its checks with Swift 6.0.3 on Linux against stand-ins for Apple's frameworks. Nothing has been run on a simulator or a device yet. See `VALIDATION.md` and `IMPLEMENTATION_CHECKLIST.md`.
-
-## App identity
-
-MoveYears is a **new app**, separate from MoveGrow (different users, different data):
-
-- Display name **MoveYears** · App Store name *MoveYears: Movement & Mobility* · version **1.0**, build 2 · Health & Fitness
-- Bundle ID `com.ziqingshi.moveyears`; background tasks `com.ziqingshi.moveyears.analysis` / `.continued.*`
-- Xcode project `MoveWell.xcodeproj`, target, scheme and module **MoveWell**; app folder `MoveWell/`
-- Repository `https://github.com/seesaw-earth/MoveYears` (to create — see `PUBLISH_GITHUB.md`); website, privacy and
-  support pages from `docs/` at `https://seesaw-earth.github.io/MoveYears/`
-- Data folder on the phone: Application Support/MoveYears (excluded from backup)
-- App icon: a person walking on a ground line over MoveYears's sage green (`Scripts/make-app-icon.py` redraws it)
-
-Stored data formats inherited from MoveGrow keep their identifiers (`movegrow.pose.binary`, `movegrow.hmr3d`, the
-`.mgpose` extension) so older files, the pose tools and the fixtures stay compatible. The research builds' check
-export is `movewell.check-results/2` (was `movegrow.check-results/1`). Every durable format and its version:
-`IMPLEMENTATION_CHECKLIST.md`.
-
-In the data folder, `album.json` is the index; each recording has its video and derived files (pose tracks, hand
-track, poster frame). While a video is analysed again, its earlier analysis waits in `previous/<id>/` with a small
-journal, and goes once the new analysis is saved (or comes back if it fails).
-
-## Checks
+<details>
+<summary><b>Running the checks</b></summary>
 
 ```bash
 python3 Checks/static-check.py      # structure, privacy, standards sources, l10n (EN/简体中文/ES), Python reference tests
@@ -166,6 +216,33 @@ python3 Research/elder-assessment/tests/test_measures.py  # video measures on sy
 python3 Research/elder-assessment/tools/make_fixtures.py  # regenerate the Swift parity fixtures
 ```
 
-## Positioning
+</details>
 
-MoveYears is not a medical device and does not diagnose. It guides standard tests, compares results with published guidelines and helps people know when to talk to a doctor. Questionnaire wording is MoveYears's own rendering of FRAIL and SARC-F; for clinical or research use, replace it with the validated translations for each language (see `VALIDATION.md`).
+## Documentation
+
+| Document | What it covers |
+|---|---|
+| [`MOVEWELL_SPEC.md`](MOVEWELL_SPEC.md) | The clinical requirements and the reasoning behind them (Chinese) |
+| [`VALIDATION.md`](VALIDATION.md) | What has and has not been verified |
+| [`MODEL_PROVENANCE.md`](MODEL_PROVENANCE.md), [`INSTANTHMR.md`](INSTANTHMR.md) | Where each model comes from and how it is built in |
+| [`PROTOCOL_SCHEMA.md`](PROTOCOL_SCHEMA.md), [`PROTOCOL_RUNTIME.md`](PROTOCOL_RUNTIME.md) | How test protocols are written, compiled and run |
+| [`EXCHANGE_FORMAT.md`](EXCHANGE_FORMAT.md) | The export folder for the Mac version in preparation |
+| [`DATA_RECOVERY_CONTRACT.md`](DATA_RECOVERY_CONTRACT.md) | What is promised about not losing recordings, analyses and results |
+| [`CHANGES.md`](CHANGES.md) | What changed, round by round |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md), [`SECURITY.md`](SECURITY.md) | How to contribute and how to report a security issue |
+
+## Licence
+
+MoveYears is free software under the [GNU Affero General Public License v3.0](LICENSE), so that the complete
+application source is available on terms compatible with the Ultralytics YOLO path. Third-party code, models and
+the clinical instruments are listed in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md); see also
+[`LICENSE_COMPATIBILITY_NOTE.md`](LICENSE_COMPATIBILITY_NOTE.md).
+
+## Acknowledgements
+
+The exercise library is adapted from [Desk Break](https://github.com/shlomorsh/desk-break) by Shlomy Reshef (MIT).
+The 3D body comes from [InstantHMR](https://github.com/Naturalpad-studio/InstantHMR) and Meta's
+[MHR](https://github.com/facebookresearch/MHR); 2D pose from [Ultralytics YOLO](https://github.com/ultralytics/yolo-ios-app).
+MoveYears is built on MoveGrow, a baby-movement journal by the same author.
+
+Copyright © 2026 Ziqing Shi.
